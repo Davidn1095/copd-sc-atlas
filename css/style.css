@@ -1,0 +1,325 @@
+/* Copied from the atlas explorer (autoimmune-atlas explorer/site/css/style.css, read 2026-12-02); additions for this study at the end. */
+/* Sizes are set for a 1920 x 1080 screen at 100% zoom: one 1280 px container for the menu bar and every page. The
+   constants below hold the layout's sizes (container, UMAP sizes, table row height, cell padding). */
+:root {
+  --container: 1280px;
+  --gap: 20px;
+  --font: 13px;
+  --umap-home: 400px;
+  --home-gap: 48px;
+  --de-left: 740px;      /* the table's widest content needs 739 px */
+  --umap-de: 252px;      /* (1280 - 740 - 20 - 16) / 2 */
+  --de-gap: 16px;
+  --preview-h: 170px;
+  --cell-pad-x: 4px;
+  --group-gap: 6px;       /* extra space before each comparison group in a table */
+  --cell-pad-y: 3px;
+  --row-h: 25px;          /* table row: 13 px x 1.4 line height + 2 x 3 px padding + 1 px border, rounded up */
+  --table-rows: 20;
+  --text: #000; --muted: #595959; --line: #ddd; --bg: #fff; --up: #fbe1e1; --down: #dfe8f5;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--text); font: var(--font)/1.4 Helvetica, Arial, sans-serif; }
+a { color: inherit; }
+
+/* one centred container: the site name and every page title start at the same left edge */
+.inner, main { width: var(--container); max-width: calc(100% - 32px); margin: 0 auto; padding-left: 0; padding-right: 0; }
+header { border-bottom: 1px solid var(--line); }
+header .inner { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 28px; padding-top: 9px; padding-bottom: 9px; }
+.brand { font-weight: bold; font-size: 14px; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+nav a { color: var(--muted); text-decoration: none; padding-bottom: 1px; }
+nav a:hover { color: var(--text); }
+nav a.active { color: var(--text); border-bottom: 2px solid var(--text); }
+main { padding-top: 12px; padding-bottom: 20px; min-height: 60vh; }
+h1 { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 14px; margin: 14px 0 6px; }
+h3 { font-size: 13px; margin: 0; }
+p { margin: 4px 0 8px; }
+.lead { font-size: 14px; }
+.muted { color: #9a9a9a; }
+.err { color: #b00; }
+.empty { color: var(--muted); padding: 8px 0; }
+
+/* page layouts: the blocks of each page share the container */
+.cols { display: grid; gap: var(--gap); align-items: start; }
+
+/* home: top block in two columns, then one card per section */
+main.home { padding-top: 0; }
+.hometop { display: grid; grid-template-columns: minmax(0, 1fr) var(--umap-home); gap: var(--home-gap); padding-top: 34px; align-items: start; }
+.hometitle { font-size: 24px; font-weight: bold; line-height: 1.25; max-width: 640px; margin: 0 0 18px; }
+.homesearch .searchbox { display: flex; width: 100%; max-width: 520px; gap: 8px; }
+.homesearch .searchbox input { flex: 1; min-width: 0; height: 40px; font-size: 15px; padding: 0 12px; }
+.homesearch .searchbox button { height: 40px; padding: 0 18px; font-size: 15px; background: #000; color: #fff; border: 1px solid #000; }
+.homesearch .searchbox button:hover { background: #333; }
+.homesearch .suggest { min-width: 100%; }
+.figures { display: flex; flex-wrap: wrap; gap: 12px 44px; margin: 22px 0 20px; }
+.figure .num { font-size: 26px; font-weight: 600; line-height: 1.15; }
+.figure .lab { font-size: 12px; color: var(--muted); }
+canvas.umap.home { width: var(--umap-home); height: var(--umap-home); max-width: 100%; border: 1px solid var(--line); margin-left: auto; }
+.umapblock .legendbox { margin-left: auto; } /* under the UMAP and as wide as it: the script sizes both to the datasets table */
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
+.card { display: block; border: 1px solid var(--line); text-decoration: none; color: inherit; }
+.card:hover { border-color: #999; }
+.card .preview { height: var(--preview-h); padding: 8px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--line); }
+.card .previewplot { width: 100%; }
+canvas.previewumap { width: 154px; height: 154px; display: block; }
+.preview svg.previewsvg { display: block; width: 100%; height: 154px; } /* the whole plot, scaled to the preview area */
+.cardname { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px; font-size: 14px; font-weight: 600; }
+
+/* differential expression: left the controls, table and key; right the gene: two UMAPs, the legend and the dot plot */
+.degrid { display: grid; grid-template-columns: var(--de-left) minmax(0, 1fr); gap: var(--gap); align-items: start; }
+.detable .tablewrap { max-width: 100%; }
+.genecol > h2:first-child { margin: 0 0 6px; }
+.genecol .pair { display: grid; grid-template-columns: var(--umap-de) var(--umap-de); gap: var(--de-gap); }
+/* each UMAP carries its own key under it, no wider than the map: the scale under the expression UMAP, the legend under
+   the coloured UMAP (dot and name, wrapping into as many lines as needed) */
+.umapcell .legendbox, .umapblock .legendbox { max-width: 100%; }
+.legendbox .legend { gap: 1px 10px; line-height: 1.2; }
+.umapcell .gradient .bar { width: 100px; }
+.filtergroup { flex-wrap: wrap; width: fit-content; max-width: 100%; border: 1px solid var(--line); border-radius: 4px; padding: 5px 10px; }
+.tablekey { margin-top: 6px; }
+.tablekey .swatch { display: inline-block; width: 14px; height: 10px; margin-right: 5px; vertical-align: -1px; border: 1px solid #ccc; }
+.tablekey .swatch.up { background: var(--up); } .tablekey .swatch.down { background: var(--down); }
+.tablekey .swatch.hsle { background: var(--hsle); } .tablekey .swatch.hsjd { background: var(--hsjd); }
+.cols.pathways { grid-template-columns: auto minmax(0, 1fr); }
+.cols.composition { grid-template-columns: minmax(0, 1fr) auto; }
+/* the composition table is as tall as the plot (the script sets the height); its rows scroll under the fixed header rows */
+.cols.composition .tablewrap { overflow-x: hidden; overflow-y: auto; scrollbar-gutter: stable; }
+.cols.composition thead { position: sticky; top: 0; z-index: 1; background: #fff; }
+.cols.composition th { position: static; }
+.panelhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 26px; margin-bottom: 4px; }
+h3.sub { margin: 12px 0 4px; }
+
+/* controls */
+.controls { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 6px 0; }
+input, select, button { font: inherit; padding: 2px 5px; border: 1px solid #b5b5b5; border-radius: 3px; background: #fff; color: #000; }
+button { cursor: pointer; } button:hover { background: #f2f2f2; }
+label { white-space: nowrap; }
+.searchbox { position: relative; display: inline-flex; gap: 6px; }
+.searchbox input { width: 14rem; }
+.suggest { position: absolute; top: 100%; left: 0; background: #fff; border: 1px solid #b5b5b5; max-height: 240px; overflow: auto; z-index: 10; min-width: 14rem; }
+.suggest div { padding: 2px 6px; cursor: pointer; } .suggest div:hover { background: #eee; }
+
+/* plots */
+canvas.umap { width: 100%; aspect-ratio: 1 / 1; display: block; border: 1px solid var(--line); }
+svg.plot { display: block; max-width: 100%; height: auto; }
+svg text { font-family: Helvetica, Arial, sans-serif; fill: #000; }
+.legend { display: flex; flex-wrap: wrap; gap: 1px 10px; font-size: 11px; margin-top: 4px; }
+.legend span.key { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: 0; }
+.gradient { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; font-size: 11px; margin-top: 4px; }
+.gradient .bar { width: 120px; height: 8px; border: 1px solid var(--line); }
+.gradient .keyname { margin-left: 10px; } /* what the scale shows, apart from its end labels */
+.gradient .zero { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+/* tables */
+.tablewrap { overflow: auto; border: 1px solid var(--line); }
+.tablewrap.fit { display: inline-block; max-width: 100%; vertical-align: top; }
+.tablewrap.tall { max-height: calc(var(--table-rows) * var(--row-h) + 52px); } /* the height of its rows, up to 20, and the two header rows */
+table { border-collapse: collapse; font-size: var(--font); }
+table.fill { width: 100%; }
+th, td { padding: var(--cell-pad-y) var(--cell-pad-x); border-bottom: 1px solid #eee; text-align: right; white-space: nowrap; }
+th { border-bottom: 1px solid #999; cursor: pointer; user-select: none; background: #fff; position: sticky; top: 0; font-weight: bold; vertical-align: bottom; }
+th.group { text-align: center; border-bottom: 1px solid #777; cursor: default; position: static; }
+th.group.blank { border-bottom-color: transparent; }
+/* comparison groups: a thin vertical line before each group and more space between groups than inside them */
+th.gs, td.gs { border-left: 1px solid #bbb; padding-left: calc(var(--cell-pad-x) + var(--group-gap)); }
+th.classcol, td.classcol { min-width: calc(87px + 2 * var(--cell-pad-x)); } /* the width of "Same direction" at 13 px */
+td.l, th.l { text-align: left; }
+td.up { background: var(--up); } td.down { background: var(--down); }
+td.hsle { background: var(--hsle); } td.hsjd { background: var(--hsjd); } /* SLE vs SjD: tints of the disease colours, set by the script */
+td.deg { font-weight: bold; }
+tr.click { cursor: pointer; } tr.click:hover td { background-color: #f3f3f3; }
+/* rows of the gene shown in the right column: a 2 px black frame around the row, drawn inside the cells (inset shadows:
+   no change of layout, background or shading) */
+tr.sel td { box-shadow: inset 0 2px 0 #000, inset 0 -2px 0 #000; }
+tr.sel td:first-child { box-shadow: inset 0 2px 0 #000, inset 0 -2px 0 #000, inset 2px 0 0 #000; }
+tr.sel td:last-child { box-shadow: inset 0 2px 0 #000, inset 0 -2px 0 #000, inset -2px 0 0 #000; }
+tr.click:focus { outline: 1px dotted #000; }
+
+/* narrower windows: blocks stack, nothing is cut and no page scrolls sideways */
+@media (max-width: 1100px) {
+  .hometop, .cols.pathways, .cols.composition { grid-template-columns: minmax(0, 1fr); }
+  .degrid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .cards, .genecol .pair { grid-template-columns: minmax(0, 1fr); }
+  .figures { gap: 12px 28px; }
+}
+
+/* ---- additions for the COPD explorer ---- */
+/* the up and down tints are set by app.js from the figures' colours, as the atlas sets --hsle and --hsjd */
+.homesearch { margin-bottom: 4px; }
+.panelhead .sels { display: flex; gap: 8px; align-items: center; }
+.picker { display: inline-flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+/* gene sets: the right column scrolls sideways when its heatmap is wider than the column */
+.genecol.heat { overflow-x: auto; }
+/* home (2026-12-02): title, search, the studies table (the atlas's table rows, no box), the cards */
+main.home h1.hometitle { padding-top: 34px; }
+.studies { margin: 22px 0 6px; }
+.studies table { border-collapse: collapse; font-size: var(--font); }
+.studies th { text-align: left; border-bottom: 1px solid #999; padding: var(--cell-pad-y) 14px var(--cell-pad-y) 0; position: static; cursor: default; }
+.studies td { border: none; padding: var(--cell-pad-y) 14px var(--cell-pad-y) 0; }
+.studies td.sep { border-top: 1px solid #eee; }      /* a new cohort (from Cohort) or comparison (from Comparison) */
+.studies td.sep2 { border-top: 1px solid #bbb; }     /* a new tissue: full width, darker */
+.studies th:nth-child(4), .studies th:nth-child(5), .studies td:nth-child(4), .studies td:nth-child(5) { text-align: right; }
+.studies a { text-decoration: none; } .studies a:hover { text-decoration: underline; }
+/* 2026-12-03: home title at the cards' width, the lead paragraph, the studies table centred at its natural width; the gene
+   search in the top bar; the pathway page as the atlas's (heatmap left at its natural size, table right); the per-gene heatmap
+   at full width under the table and the UMAPs */
+main.home h1.hometitle { max-width: none; margin-bottom: 10px; }
+main.home p.homelead { font-size: 14px; margin: 0 0 4px; }
+.studies { display: flex; justify-content: center; }
+header .inner { align-items: center; }
+.navsearch { margin-left: auto; }
+.navsearch .searchbox input { width: 13rem; }
+.fullheat { margin-top: 18px; }
+.fullheat .hmwrap { overflow-x: auto; }
+.fullheat svg.plot { max-width: none; }
+.unmeasured { font-size: 11px; color: var(--muted); margin-top: 3px; }
+/* 2026-12-03 (second round): spacing on the home page, the meta-analysis rows, the table note, the gene box on the first
+   controls line, the per-gene heatmap centred at its natural size, the pathway table never cut */
+main.home p.homelead { margin-bottom: 26px; }
+.studies { margin: 0 0 8px; }
+.studies sup, .tablenote sup { font-size: 9px; }
+.tablenote { font-size: 12px; color: var(--muted); margin-top: 5px; }
+.cards { margin-top: 40px; }
+.controls .searchbox input { width: 9rem; }
+.fullheat { text-align: center; }
+.fullheat h3.sub { text-align: left; }
+.fullheat svg.plot { display: inline-block; }
+/* 2026-12-03 (third round): the meta-analysis label across Cohort to Reference; the pathway heatmap and table side by side at
+   1280 px (1920 and 1366 px screens): the table at its natural width with slightly smaller text, every column visible; the
+   heatmap scaled down to the width left, never above its natural width (js/app.js sets max-width) */
+.studies td.metalabel { white-space: normal; }
+.cols.pathways { display: flex; flex-wrap: nowrap; gap: 16px; align-items: flex-start; }
+.cols.pathways > .heat { flex: 1 1 0; min-width: 0; }
+.cols.pathways > .heat svg.plot { width: 100%; max-width: 100%; height: auto; }
+.cols.pathways > .ptab { flex: 0 0 auto; min-width: 0; }
+.cols.pathways > .ptab .tablewrap { max-width: none; }
+.cols.pathways > .ptab table { font-size: 12px; }
+.cols.pathways > .ptab th, .cols.pathways > .ptab td { padding-left: 3px; padding-right: 3px; }
+.cols.pathways { margin-top: 6px; }
+@media (max-width: 1100px) { .navsearch { margin-left: 0; } }
+/* 2026-12-03 (fourth round): composition plot and table side by side at 1280 px, the table whole (no horizontal scroll),
+   the plot scaled into the remaining width (js/app.js sets its max-width) */
+.cols.composition { display: flex; flex-wrap: nowrap; gap: 16px; align-items: flex-start; }
+.cols.composition > .compwrap { flex: 1 1 0; min-width: 0; }
+.cols.composition > .compwrap svg.compplot { width: 100%; max-width: 100%; height: auto; }
+.cols.composition > div:last-child { flex: 0 0 auto; }
+.cols.composition .tablewrap { overflow-x: visible; max-width: none; }
+.cols.composition table { font-size: 12px; }
+.cols.composition th, .cols.composition td { padding-left: 3px; padding-right: 3px; }
+/* 2026-12-03 (fifth round): Differential expression and Pathway enrichment at the other tabs' width (1280 px). Two columns:
+   the options (four rows, a block about 450 px wide; no row wraps) and the table, as wide as they need; the UMAPs stacked
+   (expression on top, cell types below, the legend under them). The heatmap below both, its panels in a grid of two. */
+.degrid2 { display: flex; flex-wrap: nowrap; gap: 20px; align-items: flex-start; }
+.degrid2 > .detable { flex: 0 1 auto; min-width: 0; }
+.degrid2 > .genecol { flex: 0 0 300px; }
+.stack { display: grid; gap: 10px; }
+.stack canvas.umap { width: 300px; height: 300px; }
+.optblock { display: inline-block; margin: 4px 0 10px; }
+.optrow { display: flex; flex-wrap: nowrap; gap: 12px; align-items: center; margin: 5px 0; white-space: nowrap; }
+.optrow .picker { flex-wrap: nowrap; gap: 12px; }
+.optrow select { max-width: none; }   /* the full comparison names; a 150 px limit cut them */
+.optrow .searchbox input { width: 11rem; }
+.fullheat { margin-top: 20px; }
+.fullheat h3.sub { margin: 0 0 6px; }
+.panelheat .phgrid { display: grid; grid-template-columns: max-content; gap: 18px 28px; align-items: start; }
+.panelheat .phgrid.two { grid-template-columns: max-content max-content; }
+.panelheat svg.plot { max-width: none; display: block; }
+.panelheat svg.phkeys { margin-top: 8px; }
+.umapwrap { position: relative; }
+.umaptip { position: absolute; pointer-events: none; background: #fff; border: 1px solid #999; padding: 2px 6px; font-size: 12px; white-space: nowrap; display: none; z-index: 5; }
+.umaptip .key, .legend .key { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+.legend > span { cursor: default; }
+/* 2026-12-03 (sixth round): with a gene the two UMAPs side by side (226 px each), the legend under both; without a gene the cell
+   type UMAP alone. Pathway enrichment: the table on the left at its natural width, the heatmap on the right scaled into the
+   rest (never above its natural width; js/app.js sets max-width), the gene set's panels in one column */
+.degrid2 { gap: 16px; }
+.degrid2 > .genecol { flex: 0 0 auto; }
+.degrid2 .stack { grid-template-columns: 226px 226px; gap: 10px; }   /* side by side (an earlier, more specific rule kept them stacked) */
+.stack canvas.umap { width: 226px; height: 226px; }
+.degrid2 .stack.one { grid-template-columns: 300px; }
+.stack.one canvas.umap { width: 300px; height: 300px; }
+.genecol > .legendbox { max-width: 462px; margin-top: 6px; }
+.stack .panelhead h3 { font-size: 12px; }
+.cols.pathways > .ptab { flex: 0 0 auto; min-width: 0; }
+.cols.pathways > .heat { flex: 1 1 0; min-width: 0; }
+.cols.pathways > .heat svg.plot { width: 100%; max-width: 100%; height: auto; }
+.cols.pathways > .heat svg.phkeys { width: auto; max-width: 100%; }
+.cols.pathways .panelheat .phgrid { grid-template-columns: minmax(0, 1fr); }
+.cols.pathways > .heat h3.sub { margin-top: 0; }
+/* heatmap SVGs never clip a label that runs past their edge (2026-12-03) */
+.panelheat svg.plot, .heat svg.plot { overflow: visible; }
+/* the two columns of panels share the page width; each panel scales to its column (never above its natural size) */
+.panelheat .phgrid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.panelheat .phgrid svg.ph { width: 100%; height: auto; }
+/* 2026-12-03 (seventh round): home, the studies table narrower (no Reference column; Comparison and the meta-analysis rows wrap)
+   with one UMAP of 420 px on its right (Tissue, Colour by; no legend) */
+.hometable { display: flex; flex-wrap: nowrap; gap: 32px; align-items: flex-start; justify-content: center; }
+.hometable > .studies { flex: 0 1 auto; min-width: 0; display: block; }
+.studies td.cmp { white-space: normal; min-width: 120px; max-width: 170px; }
+.studies td.metalabel { max-width: 300px; }
+.homeumapblock { flex: 0 0 420px; }
+.homeumapblock .optrow { margin: 0 0 6px; }
+canvas.umap.homeumap { width: 420px; height: 420px; }
+@media (max-width: 1100px) { .hometable { flex-wrap: wrap; } }
+/* composition (2026-12-03, seventh round): the plot at its natural size (labels and axes at normal size), the table in the width
+   left, scrolling sideways; replaces the fourth round's "table whole, no horizontal scroll" for this table only */
+.cols.composition > .compwrap { flex: 0 1 auto; min-width: 0; }
+.cols.composition > div:last-child { flex: 1 1 0; min-width: 240px; }
+.cols.composition .tablewrap { overflow-x: auto; max-width: 100%; display: block; }
+/* pathway enrichment (2026-12-03, seventh round): the table as tall as the heatmap block (js/app.js sets its height), with its
+   own vertical scroll; the scrollbar's room always kept so the widths do not change; with a gene set and Study All the table
+   narrower, scrolling sideways, so the panels get the width */
+.cols.pathways .tablewrap { scrollbar-gutter: stable; }
+.cols.pathways.withset > .ptab { flex: 0 1 470px; max-width: 470px; }
+.cols.pathways.withset > .ptab .tablewrap { max-width: 100%; overflow: auto; display: block; }
+.optrow select[aria-label="Gene set"] { max-width: 260px; }
+/* 2026-12-03 (eighth round): composition, the table at 11 px with at least 400 px (Cell type and four cohort columns), the plot in
+   the rest; the home table at 12 px */
+.cols.composition > div:last-child { flex: 1 1 0; min-width: 400px; }
+.cols.composition table { font-size: 11px; }
+.cols.composition th, .cols.composition td { padding-left: 2px; padding-right: 2px; }
+.studies table { font-size: 12px; }
+/* composition (2026-12-03, ninth round): the box fits the table, as tall as its rows (up to the plot's height, the script sets
+   max-height) and as wide as its columns (up to the column, then it scrolls sideways) */
+.cols.composition .tablewrap { display: inline-block; width: auto; max-width: 100%; vertical-align: top; }
+.cols.composition .tablewrap { scrollbar-gutter: auto; }   /* no room kept for a scrollbar the table does not need */
+/* pathway enrichment (2026-12-03, tenth round): two halves, the options and the table on the left, the heatmap on the right
+   from the top of the options; the heatmap never above its natural width (js/app.js sets max-width); a title with the gene set */
+.cols.pathways { display: flex; flex-wrap: nowrap; gap: 24px; align-items: flex-start; margin-top: 0; }
+.cols.pathways > .pleft, .cols.pathways > .pright { flex: 1 1 0; min-width: 0; }
+.pleft .optblock { display: block; margin-top: 0; }
+.pleft .optrow, .pleft .optrow .picker { flex-wrap: wrap; white-space: normal; }
+.pleft .ptab { margin-top: 4px; }
+.pleft .ptab .tablewrap { max-width: 100%; overflow: auto; scrollbar-gutter: stable; }
+.pleft .ptab table { font-size: 12px; }
+.pleft .ptab th, .pleft .ptab td { padding-left: 3px; padding-right: 3px; }
+.pright .heat { max-width: 100%; }
+.pright .heat svg.plot { width: 100%; max-width: 100%; height: auto; overflow: visible; }
+.pright .heat svg.phkeys { width: auto; max-width: 100%; }
+.pright .panelheat .phgrid { grid-template-columns: minmax(0, 1fr); }
+h3.heattitle { font-size: 13px; margin: 0 0 6px; }
+@media (max-width: 1100px) { .cols.pathways { flex-wrap: wrap; } .cols.pathways > .pleft, .cols.pathways > .pright { flex: 1 1 100%; } }
+/* pathway enrichment (2026-12-03, eleventh round; replaces the two halves): the options in two rows across the page, then the table
+   (left, the width left, scrolling sideways) and the heatmap (right, the width it needs at its natural size; js/app.js sets it),
+   tops level; the gene set's name centred over the heatmap */
+.cols.pathways { display: flex; flex-wrap: nowrap; gap: 16px; align-items: flex-start; margin-top: 6px; }
+.cols.pathways > .ptab { flex: 1 1 0; min-width: 0; }
+.cols.pathways > .heat { flex: 0 1 auto; min-width: 0; }
+.cols.pathways > .ptab .tablewrap { max-width: 100%; overflow: auto; scrollbar-gutter: stable; }
+.cols.pathways > .ptab table { font-size: 12px; }
+.cols.pathways > .heat svg.plot { width: 100%; max-width: 100%; height: auto; overflow: visible; }
+.cols.pathways > .heat svg.phkeys { width: auto; max-width: 100%; }
+.cols.pathways .panelheat .phgrid { grid-template-columns: minmax(0, 1fr); }
+.cols.pathways.withset > .ptab { flex: 1 1 0; max-width: none; }
+main.gene-sets .optblock { display: block; }
+main.gene-sets .optrow { flex-wrap: wrap; }
+h3.heattitle { text-align: center; }
+@media (max-width: 1100px) { .cols.pathways { flex-wrap: wrap; } .cols.pathways > .ptab, .cols.pathways > .heat { flex: 1 1 100%; } }
+.cols.pathways > .ptab .tablewrap { display: inline-block; vertical-align: top; }   /* the box as wide as the table (2026-12-03) */
+.cols.pathways.withset > .ptab .tablewrap { display: inline-block; }
+.cols.pathways > .ptab .tablewrap { scrollbar-gutter: auto; }   /* no room kept for a scrollbar the table does not need */
