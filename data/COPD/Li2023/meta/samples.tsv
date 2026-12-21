@@ -1,0 +1,13 @@
+sample_id	donor_id	condition	copd_severity	control_quality	geo_group	compartment	procurement	n_cells
+GSM7105665	2018jz13	copd	mild	NA	mild COPD	parenchyma	cancer_resection	2937
+GSM7105666	2018jz15	copd	mild	NA	mild COPD	parenchyma	cancer_resection	4334
+GSM7105667	2018jz61	copd	mild	NA	mild COPD	parenchyma	cancer_resection	4091
+GSM7105668	2018jz63	copd	mild	NA	mild COPD	parenchyma	cancer_resection	2051
+GSM7105669	2018jz14	copd	moderate	NA	moderate COPD	parenchyma	cancer_resection	2890
+GSM7105670	A4-SI-GA-A4-01	copd	moderate	NA	moderate COPD	parenchyma	cancer_resection	1865
+GSM7105671	2018jz39	copd	moderate	NA	moderate COPD	parenchyma	cancer_resection	1360
+GSM7105672	2018jz62	copd	moderate	NA	moderate COPD	parenchyma	cancer_resection	1228
+GSM7105661	2018jz60	healthy	NA	smoker	no COPD	parenchyma	cancer_resection	5321
+GSM7105662	2018jz47	healthy	NA	smoker	no COPD	parenchyma	cancer_resection	1723
+GSM7105663	2018jz36	healthy	NA	smoker	no COPD	parenchyma	cancer_resection	1931
+GSM7105664	C4	healthy	NA	smoker	no COPD	parenchyma	cancer_resection	4188

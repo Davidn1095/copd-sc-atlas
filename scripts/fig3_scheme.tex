@@ -1,0 +1,88 @@
+\documentclass{article}
+\usepackage[active,tightpage]{preview}
+\setlength\PreviewBorder{0pt}
+\usepackage{tikz}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\usetikzlibrary{arrows.meta, positioning, calc}
+\PreviewEnvironment{tikzpicture}
+
+% ---------------------------------------------------------------------------
+% Figure 2A: the analysis scheme (compiled with pdfLaTeX, TeX Live 2024).
+% Row 1: the COPD datasets to annotation (steps 00 to 03). Row 2: the atlas, the comparisons, the fork from the comparisons
+% (cell-type counts to scCODA, step 10; gene counts to pseudobulk DE, step 05), the meta-analysis (step 06), pathway enrichment
+% (step 07) and the agreement between comparisons (step 08). The arrow from Meta-analysis to Agreement is the leave-one-out
+% margin of step 08.
+% Every node has a white fill and a black 0.9 pt border, rounded corners of 2 pt, a title at 7 pt with the details at 6 pt
+% underneath; arrow labels at 6 pt on the horizontal segments; 0.7 pt arrows with Stealth tips and 3 pt rounded corners.
+% ---------------------------------------------------------------------------
+\newcommand{\sub}{\fontsize{6}{7.2}\selectfont}
+\newlength{\rowgap}\setlength{\rowgap}{0.8cm}
+\newlength{\gap}\setlength{\gap}{0.45cm}        % between Differential Expression and Pathway Enrichment
+\newlength{\elbow}\setlength{\elbow}{0.2cm}    % the connecting line from Annotation, this far under row 1
+\newcommand{\rowtwoshift}{-249.22pt}                   % row 2 offset, set from the build log so that both rows share a centre
+
+\begin{document}
+\begin{tikzpicture}[
+    every node/.style={text=black, font=\fontsize{7}{8.4}\selectfont},
+    box/.style={rectangle, rounded corners=2pt, draw=black, fill=white, line width=0.9pt,
+                minimum width=3.6cm, minimum height=0.8cm, align=center, inner sep=3pt},
+    fitbox/.style={box, minimum width=0pt, inner xsep=0.275cm},
+    arrow/.style={-{Stealth[length=4pt,width=3pt]}, draw=black, line width=0.7pt, rounded corners=3pt},
+    lab/.style={font=\fontsize{6}{7.2}\selectfont, inner sep=1.5pt, align=center}
+]
+
+% ---------- Row 1: datasets to annotation ----------
+\node[fitbox] (input) {scRNA-seq Datasets\\[1pt]\sub COPD and control, 4 tissues};
+\node[fitbox, right=\rowgap of input] (qc) {Quality Control\\[1pt]\sub scanpy, DecontX, scDblFinder};
+\node[fitbox, right=\rowgap of qc] (int) {Integration and Clustering\\[1pt]\sub scVI, Leiden};
+\node[fitbox, right=\rowgap of int] (annot) {Annotation\\[1pt]\sub CellTypist, markers};
+
+% ---------- Row 2: atlas, comparisons and results ----------
+% xshift centres row 2 under row 1 (extents in the build log)
+\node[fitbox, anchor=west] (atlas) at ([xshift=\rowtwoshift,yshift=-2.15cm]$(input.west)!0.5!(annot.east)$) {COPD Atlas};
+\node[fitbox, right=\rowgap of atlas] (cmp) {Comparisons\\[1pt]\sub cases vs controls, by tissue source};
+\node[fitbox, anchor=south west] at ([xshift=1.6cm,yshift=0.25cm]cmp.east) (comp) {Composition\\[1pt]\sub scCODA};
+\node[fitbox, anchor=north west] at ([xshift=1.6cm,yshift=-0.25cm]cmp.east) (de)
+  {Differential Expression\\[1pt]\sub pseudobulk, limma-voom};
+\node[fitbox, right=\gap of de] (meta) {Meta-analysis\\[1pt]\sub random effects,\\\sub per comparison group};
+\node[fitbox, right=\gap of meta] (pw) {Pathway Enrichment\\[1pt]\sub GSEA, Hallmark};
+% Agreement above Meta-analysis and Pathway Enrichment, level with Composition (bottoms aligned, same height), from Differential
+% Expression's right edge to Pathway Enrichment's
+\path let \p1 = (de.north east), \p2 = (pw.north east), \p3 = (comp.south) in
+  node[box, minimum width=\x2-\x1, anchor=south west] (agr) at (\x1, \y3) {Agreement Between Comparisons};
+
+% ---------- Arrows ----------
+\draw[arrow] (input.east) -- (qc.west);
+\draw[arrow] (qc.east) -- (int.west);
+\draw[arrow] (int.east) -- (annot.west);
+\draw[arrow] (annot.south) -- ++(0,-\elbow) -| (atlas.north);
+\draw[arrow] (atlas.east) -- (cmp.west);
+\coordinate (fork) at ([xshift=0.2cm]cmp.east);
+\draw[draw=black, line width=0.7pt] (cmp.east) -- (fork);
+\draw[arrow] (fork) -- (fork |- comp.west)
+              -- node[lab, above, midway] (ctlab) {cell-type\\counts} (comp.west);
+\draw[arrow] (fork) -- (fork |- de.west)
+              -- node[lab, below, midway] {gene\\counts} (de.west);
+\draw[arrow] (de.east) -- (meta.west);
+\draw[arrow] (meta.east) -- (pw.west);
+% Differential Expression -> Pathway Enrichment, under Meta-analysis (orthogonal, rounded corners)
+\coordinate (deS) at ([xshift=-0.3cm]de.south east);
+\draw[arrow] (deS) -- ++(0,-0.3cm) -| (pw.south);
+% into Agreement: from Differential Expression (up, right a third of the way up the 0.6 cm gap, up), then straight up from
+% Meta-analysis and Pathway Enrichment
+\coordinate (deA) at ([xshift=-0.3cm]de.north east);
+\coordinate (agrB) at ([xshift=0.6cm]deA |- agr.south);
+\draw[arrow] (deA) |- ($(deA)!0.35!(agrB)$) -| (agrB);
+\draw[arrow] (meta.north) -- (meta.north |- agr.south);
+\draw[arrow] (pw.north) -- (pw.north |- agr.south);
+
+% row extents in the build log, to check the centring and the width
+\path let \p1 = (input.west), \p2 = (annot.east), \p3 = (atlas.west), \p4 = (pw.east), \p5 = (comp.east), \p6 = (agr.west) in
+  \pgfextra{\typeout{FIG3A row1 [\x1, \x2] row2 [\x3, \x4] comp east \x5 agreement west \x6}};
+% clearance between the connecting line from Annotation and the top of the "cell-type counts" label
+\path let \p1 = (annot.south), \p2 = (ctlab.north) in \pgfextra{\pgfmathsetmacro{\clr}{(\y1 - \elbow - \y2) / 72.27 * 25.4}\typeout{FIG3A clearance line to label \clr\space mm}};
+\end{tikzpicture}
+\end{document}

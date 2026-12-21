@@ -1,0 +1,123 @@
+cluster	label	reason
+leiden_1:0/sub:0	Transitional Club-AT2	annotated by the authors
+leiden_1:0/sub:1	AT2	annotated by the authors
+leiden_1:0/sub:2	AT2	annotated by the authors
+leiden_1:0/sub:3	Transitional Club-AT2	annotated by the authors
+leiden_1:0/sub:4	Club	annotated by the authors
+leiden_1:0/sub:5	Basal resting	annotated by the authors
+leiden_1:0/sub:6	Transitional Club-AT2	annotated by the authors
+leiden_1:0/sub:7	Club	annotated by the authors
+leiden_1:0/sub:8	Transitional Club-AT2	annotated by the authors
+leiden_1:0/sub:9	AT2	annotated by the authors
+leiden_1:0/sub:10	Neuroendocrine	annotated by the authors
+leiden_1:1/sub:0	AT1	annotated by the authors
+leiden_1:1/sub:1	AT1	annotated by the authors
+leiden_1:1/sub:2	AT1	annotated by the authors
+leiden_1:1/sub:3	AT1	annotated by the authors
+leiden_1:1/sub:4	AT1	annotated by the authors
+leiden_1:1/sub:6	AT1	annotated by the authors
+leiden_1:2/sub:2	Classical monocytes	annotated by the authors
+leiden_1:5/sub:0	EC venous pulmonary	annotated by the authors
+leiden_1:5/sub:1	EC general capillary	annotated by the authors
+leiden_1:5/sub:2	EC general capillary	annotated by the authors
+leiden_1:5/sub:3	EC general capillary	annotated by the authors
+leiden_1:5/sub:5	EC aerocyte capillary	annotated by the authors
+leiden_1:5/sub:6	EC arterial	annotated by the authors
+leiden_1:5/sub:7	EC venous systemic	annotated by the authors
+leiden_1:7/sub:0	Classical monocytes	annotated by the authors
+leiden_1:7/sub:1	Classical monocytes	annotated by the authors
+leiden_1:7/sub:2	Classical monocytes	annotated by the authors
+leiden_1:7/sub:3	Classical monocytes	annotated by the authors
+leiden_1:7/sub:4	Interstitial macrophages	annotated by the authors
+leiden_1:7/sub:5	Classical monocytes	annotated by the authors
+leiden_1:7/sub:6	Classical monocytes	annotated by the authors
+leiden_1:7/sub:7	Classical monocytes	annotated by the authors
+leiden_1:7/sub:8	Classical monocytes	annotated by the authors
+leiden_1:8/sub:0	Alveolar macrophages	annotated by the authors
+leiden_1:8/sub:1	Alveolar macrophages	annotated by the authors
+leiden_1:8/sub:2	Alveolar macrophages	annotated by the authors
+leiden_1:8/sub:3	Alveolar macrophages	annotated by the authors
+leiden_1:8/sub:4	Interstitial macrophages	annotated by the authors
+leiden_1:8/sub:5	Alveolar macrophages	annotated by the authors
+leiden_1:8/sub:6	Alveolar macrophages	annotated by the authors
+leiden_1:8/sub:7	Alveolar macrophages	annotated by the authors
+leiden_1:8/sub:8	Alveolar macrophages	annotated by the authors
+leiden_1:9	Alveolar macrophages	annotated by the authors
+leiden_1:10	Interstitial macrophages	annotated by the authors
+leiden_1:11	NK cells	annotated by the authors
+leiden_1:12	Multiciliated	annotated by the authors
+leiden_1:13	AT2	annotated by the authors
+leiden_1:15	Alveolar macrophages	annotated by the authors
+leiden_1:16/sub:0	Interstitial macrophages	annotated by the authors
+leiden_1:16/sub:1	Interstitial macrophages	annotated by the authors
+leiden_1:16/sub:2	DC2	annotated by the authors
+leiden_1:16/sub:3	DC2	annotated by the authors
+leiden_1:16/sub:4	DC2	annotated by the authors
+leiden_1:16/sub:5	Interstitial macrophages	annotated by the authors
+leiden_1:16/sub:6	Interstitial macrophages	annotated by the authors
+leiden_1:16/sub:7	Interstitial macrophages	annotated by the authors
+leiden_1:17	Mast cells	annotated by the authors
+leiden_1:18/sub:0	Alveolar macrophages	annotated by the authors
+leiden_1:18/sub:1	Alveolar macrophages	annotated by the authors
+leiden_1:18/sub:2	Macrophages	annotated by the authors
+leiden_1:18/sub:3	Alveolar macrophages	annotated by the authors
+leiden_1:18/sub:4	Alveolar macrophages	annotated by the authors
+leiden_1:18/sub:5	Macrophages	annotated by the authors
+leiden_1:18/sub:6	Alveolar macrophages	annotated by the authors
+leiden_1:19	Non-classical monocytes	annotated by the authors
+leiden_1:23/sub:9	Alveolar macrophages	annotated by the authors
+leiden_1:24/sub:0	DC1	annotated by the authors
+leiden_1:24/sub:1	Migratory DCs	annotated by the authors
+leiden_1:24/sub:2	DC1	annotated by the authors
+leiden_1:24/sub:3	DC1	annotated by the authors
+leiden_1:24/sub:4	DC1	annotated by the authors
+leiden_1:25	Neutrophils	annotated by the authors
+leiden_1:26	Plasmacytoid DCs	annotated by the authors
+leiden_1:27	T cell lineage	annotated by the authors
+leiden_1:28	CD4 T cells	annotated by the authors
+leiden_1:29	CD8 T cells	annotated by the authors
+leiden_1:30/sub:0	T cell lineage	annotated by the authors
+leiden_1:30/sub:1	CD8 T cells	annotated by the authors
+leiden_1:30/sub:2	CD8 T cells	annotated by the authors
+leiden_1:30/sub:3	CD8 T cells	annotated by the authors
+leiden_1:30/sub:4	CD8 T cells	annotated by the authors
+leiden_1:30/sub:5	CD8 T cells	annotated by the authors
+leiden_1:30/sub:6	CD8 T cells	annotated by the authors
+leiden_1:30/sub:7	CD8 T cells	annotated by the authors
+leiden_1:31	CD4 T cells	annotated by the authors
+leiden_1:32	B cells	annotated by the authors
+leiden_1:33/sub:0	Plasma cells	annotated by the authors
+leiden_1:33/sub:1	Plasma cells	annotated by the authors
+leiden_1:33/sub:2	Plasma cells	annotated by the authors
+leiden_1:33/sub:3	Plasma cells	annotated by the authors
+leiden_1:33/sub:4	Plasma cells	annotated by the authors
+leiden_1:33/sub:6	Plasma cells	annotated by the authors
+leiden_1:33/sub:10	Plasma cells	annotated by the authors
+leiden_1:34/sub:0	Mesothelium	annotated by the authors
+leiden_1:34/sub:1	Mesothelium	annotated by the authors
+leiden_1:34/sub:3	Mesothelium	annotated by the authors
+leiden_1:34/sub:4	Mesothelium	annotated by the authors
+leiden_1:34/sub:5	Mesothelium	annotated by the authors
+leiden_1:34/sub:7	Mesothelium	annotated by the authors
+leiden_1:35/sub:1	Alveolar macrophages	annotated by the authors
+leiden_1:35/sub:2	Alveolar macrophages	annotated by the authors
+leiden_1:35/sub:3	Alveolar macrophages	annotated by the authors
+leiden_1:36/sub:0	Smooth muscle	annotated by the authors
+leiden_1:36/sub:1	Smooth muscle	annotated by the authors
+leiden_1:36/sub:2	Pericytes	annotated by the authors
+leiden_1:36/sub:3	Smooth muscle	annotated by the authors
+leiden_1:36/sub:4	Smooth muscle	annotated by the authors
+leiden_1:36/sub:5	Smooth muscle	annotated by the authors
+leiden_1:36/sub:6	Smooth muscle	annotated by the authors
+leiden_1:36/sub:7	Smooth muscle	annotated by the authors
+leiden_1:42	Lymphatic EC mature	annotated by the authors
+leiden_1:43/sub:0	Adventitial fibroblasts	annotated by the authors
+leiden_1:43/sub:1	Alveolar fibroblasts	annotated by the authors
+leiden_1:43/sub:2	Myofibroblasts	annotated by the authors
+leiden_1:43/sub:3	Alveolar fibroblasts	annotated by the authors
+leiden_1:43/sub:4	Alveolar fibroblasts	annotated by the authors
+leiden_1:43/sub:5	Alveolar fibroblasts	annotated by the authors
+leiden_1:43/sub:6	Adventitial fibroblasts	annotated by the authors
+leiden_1:43/sub:7	Alveolar fibroblasts	annotated by the authors
+leiden_1:43/sub:8	Adventitial fibroblasts	annotated by the authors
+leiden_1:53	Alveolar epithelium	annotated by the authors

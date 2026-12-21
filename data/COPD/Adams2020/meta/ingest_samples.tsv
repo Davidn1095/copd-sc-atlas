@@ -1,0 +1,7 @@
+# Adams 2020 (GSE136831; Sci Adv 2020, PMID 32832599): the COPD + Control subset of a whole-lung IPF/COPD/Control atlas. One row
+# per Disease_Identity of the authors' per-cell metadata; rows with drop = yes are not analysed (IPF). Donors: Control 28
+# (38 libraries), COPD 18 (24 libraries). Controls are unused organ-donor lungs with no smoking data; COPD lungs are explants.
+Disease_Identity	drop	condition	control_quality	tissue	compartment	dataset_id
+Control	no	healthy	organ_donor_no_smoking_data	whole_lung	whole_lung	Adams2020
+COPD	no	copd	NA	whole_lung	whole_lung	Adams2020
+IPF	yes	NA	NA	NA	NA	Adams2020

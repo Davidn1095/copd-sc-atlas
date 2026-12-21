@@ -1,0 +1,38 @@
+# Jimenez-Gracia 2026 (GSE248688) donors (32: 12 asthma, 12 COPD, 8 healthy), joined onto the cells by the donor_id of
+# meta/percell_donor_map.tsv. condition: asthma | copd | healthy. healthy_arm: the arm a healthy donor was pooled with and matched to.
+# ARMS pools (with the asthma donors): never-smoker women aged 47-55, matched to asthma; SEO pools (with the COPD donors):
+# SEO112/123/129/132, former smokers, 2 M / 2 F, aged 57-71, matched to COPD (former smokers, GOLD 3-4). The COPD contrast uses SEO.
+# control_quality: never_smoker | former_smoker for the healthy donors.
+donor_id	disease	smokingStatus	condition	healthy_arm	control_quality
+ARMS024	asthma	never-smoker	asthma	NA	NA
+ARMS033	asthma	never-smoker	asthma	NA	NA
+ARMS043	asthma	never-smoker	asthma	NA	NA
+ARMS048	asthma	never-smoker	asthma	NA	NA
+ARMS050	asthma	never-smoker	asthma	NA	NA
+ARMS068	asthma	former-smoker	asthma	NA	NA
+ARMS072	asthma	former-smoker	asthma	NA	NA
+ARMS076	asthma	never-smoker	asthma	NA	NA
+ARMS090	asthma	never-smoker	asthma	NA	NA
+ARMS093	asthma	never-smoker	asthma	NA	NA
+ARMS094	asthma	never-smoker	asthma	NA	NA
+ARMS097	healthy	never-smoker	healthy	ARMS	never_smoker
+ARMS102	healthy	never-smoker	healthy	ARMS	never_smoker
+ARMS103	asthma	never-smoker	asthma	NA	NA
+ARMS125	healthy	never-smoker	healthy	ARMS	never_smoker
+ARMS139	healthy	never-smoker	healthy	ARMS	never_smoker
+SEO112	healthy	former-smoker	healthy	SEO	former_smoker
+SEO123	healthy	former-smoker	healthy	SEO	former_smoker
+SEO129	healthy	former-smoker	healthy	SEO	former_smoker
+SEO132	healthy	former-smoker	healthy	SEO	former_smoker
+SEO162	COPD	former-smoker	copd	NA	NA
+SEO165	COPD	former-smoker	copd	NA	NA
+SEO167	COPD	former-smoker	copd	NA	NA
+SEO177	COPD	former-smoker	copd	NA	NA
+SEO181	COPD	former-smoker	copd	NA	NA
+SEO182	COPD	former-smoker	copd	NA	NA
+SEO184	COPD	former-smoker	copd	NA	NA
+SEO190	COPD	former-smoker	copd	NA	NA
+SEO199	COPD	former-smoker	copd	NA	NA
+SEO220	COPD	former-smoker	copd	NA	NA
+SEO223	COPD	former-smoker	copd	NA	NA
+SEO228	COPD	former-smoker	copd	NA	NA

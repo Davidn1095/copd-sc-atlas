@@ -1,0 +1,17 @@
+sample_id	donor_id	condition	control_quality	compartment	tissue	geo_group	n_cells
+GSM5282538	JK05	copd	NA	parenchyma	lung_parenchyma	COPD patients	2889
+GSM5282539	JK07	copd	NA	parenchyma	lung_parenchyma	COPD patients	3560
+GSM5282540	JK08	copd	NA	parenchyma	lung_parenchyma	COPD patients	3146
+GSM5282541	JK09	copd	NA	parenchyma	lung_parenchyma	COPD patients	4532
+GSM5282542	JK10	copd	NA	parenchyma	lung_parenchyma	COPD patients	2327
+GSM7882055	JK19	copd	NA	parenchyma	lung_parenchyma	COPD patients	4111
+GSM7882056	JK21	copd	NA	parenchyma	lung_parenchyma	COPD patients	1754
+GSM7882057	JK24	copd	NA	parenchyma	lung_parenchyma	COPD patients	1945
+GSM7882059	JK27	copd	NA	parenchyma	lung_parenchyma	COPD patients	3597
+GSM5282544	JK03	healthy	smoker	parenchyma	lung_parenchyma	Non-COPD smokers	6033
+GSM5282545	JK04	healthy	smoker	parenchyma	lung_parenchyma	Non-COPD smokers	8290
+GSM5282546	JK06	healthy	never_smoker	parenchyma	lung_parenchyma	Never smokers	3635
+GSM5282547	JK11	healthy	never_smoker	parenchyma	lung_parenchyma	Never smokers	5008
+GSM5282548	JK12	healthy	never_smoker	parenchyma	lung_parenchyma	Never smokers	5288
+GSM7882058	JK26	healthy	smoker	parenchyma	lung_parenchyma	Non-COPD smokers	9163
+GSM7882060	JK29	healthy	smoker	parenchyma	lung_parenchyma	Non-COPD smokers	5019

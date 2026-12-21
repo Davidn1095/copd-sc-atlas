@@ -1,0 +1,9 @@
+41591_2023_2327_MOESM3_ESM.xlsx: Supplementary Tables of Sikkema L et al. An integrated cell atlas of the lung in health and
+disease. Nat Med 2023;29:1563-1577, doi 10.1038/s41591-023-02327-2 (open access, CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/). Redistributed unchanged; MD5 706b9520d913f56fada0192b2275350b.
+Source: https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-023-02327-2/MediaObjects/41591_2023_2327_MOESM3_ESM.xlsx
+
+Used: Supplementary Table 6, sheet "6 - marker genes", the marker genes of the 61 HLCA cell types (ann_finest_level), columns
+<type>_marker, <type>_marker_for and <type>_marker_reference; a hierarchical marker set, first the compartment (e.g. Epithelial),
+then the coarse type (e.g. Alveolar epithelium), then the cell type. 185 distinct genes, 3-10 per type.
+lib/config.py curated_markers() maps names absent from GRCh38-2024-A through HGNC.

@@ -1,0 +1,14 @@
+# Liegeois 2022, per-donor clinical values from paper Table 1. Table 1 columns HD1-HD9 are linked to the GEO samples (Hum*) by
+# patient status, age and sex, which agree with GEO; GOLD equals the GEO field.
+# Descriptive only (Table 1): these fields enter no model. smoking: never, former, current, or ever (current or former not stated); severity: GOLD grade as the paper gives it.
+# Smokers in Table 1 are current smokers. fev1_pct_pred and fev1_fvc in %. Group summaries do not depend on the HD2/HD3 assignment.
+donor_id	paper_id	age	sex	smoking	pack_years	fev1_pct_pred	fev1_fvc	gold	link	source
+Hum3	HD1	60	F	never	0	123	89.9		status, age and sex unique	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum8	HD2	56	M	never	0	98	74.0		by order: Hum8 and Hum10 (both 56 M non-smokers) match HD2 and HD3 alike; assigned in GSM order	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum10	HD3	56	M	never	0	108	78.0		by order: Hum8 and Hum10 (both 56 M non-smokers) match HD2 and HD3 alike; assigned in GSM order	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum4	HD4	56	F	current	13	106	88.7		status, age and sex unique	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum5	HD5	56	M	current	41	94	80.0		status, age and sex unique	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum7	HD6	40	M	current	24	96	84.0		status, age and sex unique	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum9	HD7	63	M	current	40	45	47.0	III	status, age and sex unique	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum11	HD8	60	M	current	35	63	59.0	II	status, age and sex unique	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)
+Hum12	HD9	65	M	current	55	81	64.0	II	status, age and sex unique	paper Table 1 (data/COPD/Liegeois2022/paper/audit_sources/liegeois_GSE183974.txt)

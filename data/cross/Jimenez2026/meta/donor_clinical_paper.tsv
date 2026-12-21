@@ -1,0 +1,24 @@
+# Jimenez-Gracia 2026, per-donor GOLD grade from Supplementary Table 1, joined by patient ID (SCGT02_<donor_id>); age, sex and
+# smoking of the same rows equal meta/samples.tsv for all 20 COPD and healthy donors.
+# Descriptive only (Table 1): these fields enter no model. smoking: never, former, current, or ever (current or former not stated); severity: GOLD grade as the paper gives it.
+donor_id	gold	age	sex	smoking	source
+SEO162	GOLD 4	63	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO165	GOLD 3	65	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO167	GOLD 3	76	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO177	GOLD 4	62	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO181	GOLD 4	74	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO182	GOLD 3	60	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO184	GOLD 4	54	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO190	GOLD 4	71	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO199	GOLD 4	79	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO220	GOLD 3	73	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO223	GOLD 3	57	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO228	GOLD 4	72	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+ARMS097		49	female	never	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+ARMS102		47	female	never	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+ARMS125		55	female	never	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+ARMS139		47	female	never	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO112		57	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO123		67	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO129		71	male	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus
+SEO132		63	female	former	Supplementary Table 1, sheet by sample ID after QC (data/cross/Jimenez2026/paper/Supplementary_Table_1.xlsx; Supplementary_Table_1__bySampleID_afterQC.tsv), diseaseStatus

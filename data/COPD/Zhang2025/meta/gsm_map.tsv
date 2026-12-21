@@ -1,0 +1,68 @@
+gsm	title	h5_file	donor_id	condition	copd_raw	subject_group	gold	smoke	lobe	age	sex	tissue	emphysema	packyear
+GSM9102249	s61-emphysematous-copd	GSM9102249_s61_filtered_feature_bc_matrix.h5	ua014	copd	COPD	patients with emphysematous COPD	GOLD 1	Former	LUL	73	M	Lung	E-COPD	40
+GSM9102250	s74-emphysematous-copd	GSM9102250_s74_filtered_feature_bc_matrix.h5	ua45	copd	COPD	patients with emphysematous COPD	GOLD 1	Former	RLL	71	M	Lung	E-COPD	25
+GSM9102251	s80-emphysematous-copd	GSM9102251_s80_filtered_feature_bc_matrix.h5	copd1	copd	COPD	patients with emphysematous COPD	GOLD 2	Former	LUL	68	M	Lung	E-COPD	20
+GSM9102252	s1-emphysematous-copd	GSM9102252_s1_filtered_feature_bc_matrix.h5	copd2	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LUL	67	M	Lung	E-COPD	20
+GSM9102253	s10-emphysematous-copd	GSM9102253_s10_filtered_feature_bc_matrix.h5	copd6	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LUL	55	F	Lung	E-COPD	17
+GSM9102254	s11-emphysematous-copd	GSM9102254_s11_filtered_feature_bc_matrix.h5	copd10	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LUL	62	M	Lung	E-COPD	100
+GSM9102255	s2-emphysematous-copd	GSM9102255_s2_filtered_feature_bc_matrix.h5	cood8	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LUL	68	M	Lung	E-COPD	40
+GSM9102256	s23-emphysematous-copd	GSM9102256_s23_filtered_feature_bc_matrix.h5	copd5	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	RLL	68	M	Lung	E-COPD	37
+GSM9102257	s3-emphysematous-copd	GSM9102257_s3_filtered_feature_bc_matrix.h5	copd3	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	RUL	67	M	Lung	E-COPD	15
+GSM9102258	s76-emphysematous-copd	GSM9102258_s76_filtered_feature_bc_matrix.h5	copd2	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	RUL	67	M	Lung	E-COPD	20
+GSM9102259	s77-emphysematous-copd	GSM9102259_s77_filtered_feature_bc_matrix.h5	copd4	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LLL	68	M	Lung	E-COPD	80
+GSM9102260	s78-emphysematous-copd	GSM9102260_s78_filtered_feature_bc_matrix.h5	copd6	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LLL	55	F	Lung	E-COPD	17
+GSM9102261	s79-emphysematous-copd	GSM9102261_s79_filtered_feature_bc_matrix.h5	copd8	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LLL	68	M	Lung	E-COPD	40
+GSM9102262	s81-emphysematous-copd	GSM9102262_s81_filtered_feature_bc_matrix.h5	copd7	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LUL	67	F	Lung	E-COPD	30
+GSM9102263	s9-emphysematous-copd	GSM9102263_s9_filtered_feature_bc_matrix.h5	copd4	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	RUL	68	M	Lung	E-COPD	80
+GSM9102264	s93-emphysematous-copd	GSM9102264_s93_filtered_feature_bc_matrix.h5	copd10	copd	COPD	patients with emphysematous COPD	GOLD 4	Former	LLL	62	M	Lung	E-COPD	100
+GSM9102265	s12-control	GSM9102265_s12_filtered_feature_bc_matrix.h5	dnaz1	healthy	Control	patients with no history of COPD	Control	Never	LLL	62	M	Lung	Control	0
+GSM9102266	s13-control	GSM9102266_s13_filtered_feature_bc_matrix.h5	dnaz4	healthy	Control	patients with no history of COPD	Control	Never	RLL	27	M	Lung	Control	0
+GSM9102267	s14-control	GSM9102267_s14_filtered_feature_bc_matrix.h5	dnaz6	healthy	Control	patients with no history of COPD	Control	Never	LLL	50	M	Lung	Control	0
+GSM9102268	s15-control	GSM9102268_s15_filtered_feature_bc_matrix.h5	dnaz7	healthy	Control	patients with no history of COPD	Control	Never	RLL	52	F	Lung	Control	0
+GSM9102269	s16-control	GSM9102269_s16_filtered_feature_bc_matrix.h5	dnaz2	healthy	Control	patients with no history of COPD	Control	Never	LUL	36	M	Lung	Control	0
+GSM9102270	s17-control	GSM9102270_s17_filtered_feature_bc_matrix.h5	dnaz4	healthy	Control	patients with no history of COPD	Control	Never	RUL	27	M	Lung	Control	0
+GSM9102271	s18-control		dnaz5	healthy	Control	patients with no history of COPD	Control	Never	LUL	31	F	Lung	Control	0
+GSM9102272	s19-control	GSM9102272_s19_filtered_feature_bc_matrix.h5	dnaz6	healthy	Control	patients with no history of COPD	Control	Never	LUL	50	M	Lung	Control	0
+GSM9102273	s20-control	GSM9102273_s20_filtered_feature_bc_matrix.h5	dnaz7	healthy	Control	patients with no history of COPD	Control	Never	LLL	52	F	Lung	Control	0
+GSM9102274	s21-control	GSM9102274_s21_filtered_feature_bc_matrix.h5	dnaz1	healthy	Control	patients with no history of COPD	Control	Never	LUL	62	M	Lung	Control	0
+GSM9102275	s22-control	GSM9102275_s22_filtered_feature_bc_matrix.h5	dnaz4	healthy	Control	patients with no history of COPD	Control	Never	RML	27	M	Lung	Control	0
+GSM9102276	s50-control	GSM9102276_s50_filtered_feature_bc_matrix.h5	ua69	healthy	Control	patients with no history of COPD	Control	Former	RUL	78	F	Lung	Control	20
+GSM9102277	s53-control	GSM9102277_s53_filtered_feature_bc_matrix.h5	ua74	healthy	Control	patients with no history of COPD	Control	Former	RUL	80	F	Lung	Control	25
+GSM9102278	s6-control	GSM9102278_s6_filtered_feature_bc_matrix.h5	ua43	healthy	Control	patients with no history of COPD	Control	Current	RML	62	M	Lung	Control	50
+GSM9102279	s63-control	GSM9102279_s63_filtered_feature_bc_matrix.h5	ua61	healthy	Control	patients with no history of COPD	Control	Former	RLL	64	M	Lung	Control	12
+GSM9102280	s64-control	GSM9102280_s64_filtered_feature_bc_matrix.h5	ua66	healthy	Control	patients with no history of COPD	Control	Current	RUL	77	F	Lung	Control	15
+GSM9102281	s65-control	GSM9102281_s65_filtered_feature_bc_matrix.h5	ua65	healthy	Control	patients with no history of COPD	Control	Never	LLL	23	M	Lung	Control	0
+GSM9102282	s68-control	GSM9102282_s68_filtered_feature_bc_matrix.h5	ua60	healthy	Control	patients with no history of COPD	Control	Former	RUL	75	F	Lung	Control	15
+GSM9102283	s69-control	GSM9102283_s69_filtered_feature_bc_matrix.h5	ua16	healthy	Control	patients with no history of COPD	Control	Former	RUL	77	F	Lung	Control	25
+GSM9102284	s70-control	GSM9102284_s70_filtered_feature_bc_matrix.h5	ua35	healthy	Control	patients with no history of COPD	Control	Never	LLL	55	M	Lung	Control	0
+GSM9102285	s71-control	GSM9102285_s71_filtered_feature_bc_matrix.h5	ua39	healthy	Control	patients with no history of COPD	Control	Former	LUL	72	M	Lung	Control	45
+GSM9102286	s72-control	GSM9102286_s72_filtered_feature_bc_matrix.h5	ua56	healthy	Control	patients with no history of COPD	Control	Never	LLL	59	F	Lung	Control	0
+GSM9102287	s75-control	GSM9102287_s75_filtered_feature_bc_matrix.h5	ua42	healthy	Control	patients with no history of COPD	Control	Current	RLL	72	M	Lung	Control	25
+GSM9102288	s82-control	GSM9102288_s82_filtered_feature_bc_matrix.h5	ua27	healthy	Control	patients with no history of COPD	Control	Former	LUL	74	M	Lung	Control	60
+GSM9102289	s84-control	GSM9102289_s84_filtered_feature_bc_matrix.h5	ua30	healthy	Control	patients with no history of COPD	Control	Never	LLL	62	F	Lung	Control	0
+GSM9102290	s85-control	GSM9102290_s85_filtered_feature_bc_matrix.h5	ua32	healthy	Control	patients with no history of COPD	Control	Current	LUL	70	F	Lung	Control	55
+GSM9102291	s87-control	GSM9102291_s87_filtered_feature_bc_matrix.h5	ua36	healthy	Control	patients with no history of COPD	Control	Current	RUL	63	F	Lung	Control	20
+GSM9102292	s89-control	GSM9102292_s89_filtered_feature_bc_matrix.h5	ua51	healthy	Control	patients with no history of COPD	Control	Former	LUL	63	F	Lung	Control	38
+GSM9102293	s91-control	GSM9102293_s91_filtered_feature_bc_matrix.h5	ua59	healthy	Control	patients with no history of COPD	Control	Former	RUL	53	F	Lung	Control	15
+GSM9102294	s5-nonemphysematous-copd	GSM9102294_s5_filtered_feature_bc_matrix.h5	ua41	copd	COPD	patients with nonemphysematous COPD	GOLD 0	Current	RUL	71	M	Lung	NE-COPD	12
+GSM9102295	s51-nonemphysematous-copd	GSM9102295_s51_filtered_feature_bc_matrix.h5	ua70	copd	COPD	patients with nonemphysematous COPD	GOLD 0	Former	LLL	72	M	Lung	NE-COPD	55
+GSM9102296	s66-nonemphysematous-copd	GSM9102296_s66_filtered_feature_bc_matrix.h5	ua64	copd	COPD	patients with nonemphysematous COPD	GOLD 0	Former	LUL	74	M	Lung	NE-COPD	52
+GSM9102297	s7-nonemphysematous-copd	GSM9102297_s7_filtered_feature_bc_matrix.h5	ua44	copd	COPD	patients with nonemphysematous COPD	GOLD 0	Former	RUL	70	F	Lung	NE-COPD	25
+GSM9102298	s73-nonemphysematous-copd	GSM9102298_s73_filtered_feature_bc_matrix.h5	ua58	copd	COPD	patients with nonemphysematous COPD	GOLD 0	Former	LUL	75	M	Lung	NE-COPD	40
+GSM9102299	s92-nonemphysematous-copd	GSM9102299_s92_filtered_feature_bc_matrix.h5	ua46	copd	COPD	patients with nonemphysematous COPD	GOLD 0	Former	RUL	60	F	Lung	NE-COPD	16
+GSM9102300	s95-nonemphysematous-copd	GSM9102300_s95_filtered_feature_bc_matrix.h5	ua37	copd	COPD	patients with nonemphysematous COPD	GOLD 0	Current	RUL	77	M	Lung	NE-COPD	27
+GSM9102301	s49-nonemphysematous-copd	GSM9102301_s49_filtered_feature_bc_matrix.h5	ua72	copd	COPD	patients with nonemphysematous COPD	GOLD 1	Current	RUL	52	F	Lung	NE-COPD	16
+GSM9102302	s52-nonemphysematous-copd	GSM9102302_s52_filtered_feature_bc_matrix.h5	ua73	copd	COPD	patients with nonemphysematous COPD	GOLD 1	Former	RLL	67	M	Lung	NE-COPD	40
+GSM9102303	s55-nonemphysematous-copd	GSM9102303_s55_filtered_feature_bc_matrix.h5	ua96	copd	COPD	patients with nonemphysematous COPD	GOLD 1	Former	LUL	72	M	Lung	NE-COPD	80
+GSM9102304	s59-nonemphysematous-copd		ua44_102	copd	COPD	patients with nonemphysematous COPD	GOLD 1	Former	RUL	83	F	Lung	NE-COPD	10
+GSM9102305	s60-nonemphysematous-copd	GSM9102305_s60_filtered_feature_bc_matrix.h5	ua95	copd	COPD	patients with nonemphysematous COPD	GOLD 1	Former	RLL	78	F	Lung	NE-COPD	1
+GSM9102306	s88-nonemphysematous-copd	GSM9102306_s88_filtered_feature_bc_matrix.h5	ua50	copd	COPD	patients with nonemphysematous COPD	GOLD 1	Former	RUL	78	F	Lung	NE-COPD	20
+GSM9102307	s4-nonemphysematous-copd	GSM9102307_s4_filtered_feature_bc_matrix.h5	ua38	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Former	RLL	63	F	Lung	NE-COPD	54
+GSM9102308	s56-nonemphysematous-copd	GSM9102308_s56_filtered_feature_bc_matrix.h5	ua90	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Current	RUL	75	F	Lung	NE-COPD	25
+GSM9102309	s57-nonemphysematous-copd	GSM9102309_s57_filtered_feature_bc_matrix.h5	ua94	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Current	RUL	69	M	Lung	NE-COPD	28
+GSM9102310	s58-nonemphysematous-copd	GSM9102310_s58_filtered_feature_bc_matrix.h5	ua100	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Former	RLL	75	M	Lung	NE-COPD	70
+GSM9102311	s62-nonemphysematous-copd	GSM9102311_s62_filtered_feature_bc_matrix.h5	ua5	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Current	LLL	58	M	Lung	NE-COPD	45
+GSM9102312	s8-nonemphysematous-copd	GSM9102312_s8_filtered_feature_bc_matrix.h5	ua48	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Former	LLL	67	M	Lung	NE-COPD	42
+GSM9102313	s83-nonemphysematous-copd	GSM9102313_s83_filtered_feature_bc_matrix.h5	ua28	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Current	RUL	67	M	Lung	NE-COPD	55
+GSM9102314	s90-nonemphysematous-copd	GSM9102314_s90_filtered_feature_bc_matrix.h5	ua53	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Current	LLL	73	M	Lung	NE-COPD	61
+GSM9102315	s94-nonemphysematous-copd	GSM9102315_s94_filtered_feature_bc_matrix.h5	ua26	copd	COPD	patients with nonemphysematous COPD	GOLD 2	Never	RUL	62	F	Lung	NE-COPD	0

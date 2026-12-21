@@ -1,0 +1,92 @@
+cluster	label	reason
+leiden_1:0/sub:0	Classical monocytes	annotated by the authors
+leiden_1:0/sub:1	Classical monocytes	annotated by the authors
+leiden_1:0/sub:2	Classical monocytes	annotated by the authors
+leiden_1:0/sub:3	Classical monocytes	annotated by the authors
+leiden_1:0/sub:4	Classical monocytes	annotated by the authors
+leiden_1:0/sub:5	Non-classical monocytes	annotated by the authors
+leiden_1:0/sub:6	Classical monocytes	annotated by the authors
+leiden_1:1	B cells	annotated by the authors
+leiden_1:2	T cell lineage	annotated by the authors
+leiden_1:4/sub:0	Blood vessels	annotated by the authors
+leiden_1:4/sub:1	EC general capillary	annotated by the authors
+leiden_1:4/sub:2	EC general capillary	annotated by the authors
+leiden_1:4/sub:3	EC general capillary	annotated by the authors
+leiden_1:4/sub:4	EC aerocyte capillary	annotated by the authors
+leiden_1:4/sub:5	EC aerocyte capillary	annotated by the authors
+leiden_1:4/sub:6	EC arterial	annotated by the authors
+leiden_1:5	EC venous systemic	annotated by the authors
+leiden_1:6	Lymphatic EC mature	annotated by the authors
+leiden_1:7	Deuterosomal	annotated by the authors
+leiden_1:8	Multiciliated	annotated by the authors
+leiden_1:9	Multiciliated	annotated by the authors
+leiden_1:10	T cell lineage	annotated by the authors
+leiden_1:11	CD4 T cells	annotated by the authors
+leiden_1:12/sub:0	NK cells	annotated by the authors
+leiden_1:12/sub:1	NK cells	annotated by the authors
+leiden_1:12/sub:2	NK cells	annotated by the authors
+leiden_1:12/sub:3	T cell lineage	annotated by the authors
+leiden_1:12/sub:4	T cell lineage	annotated by the authors
+leiden_1:12/sub:5	NK cells	annotated by the authors
+leiden_1:13/sub:0	Basal resting	annotated by the authors
+leiden_1:13/sub:1	Basal resting	annotated by the authors
+leiden_1:13/sub:2	Basal resting	annotated by the authors
+leiden_1:13/sub:3	Suprabasal	annotated by the authors
+leiden_1:13/sub:4	Basal resting	annotated by the authors
+leiden_1:13/sub:6	Basal resting	annotated by the authors
+leiden_1:13/sub:7	Suprabasal	annotated by the authors
+leiden_1:13/sub:8	Ionocyte	annotated by the authors
+leiden_1:13/sub:9	Basal resting	annotated by the authors
+leiden_1:14/sub:0	Club	annotated by the authors
+leiden_1:14/sub:1	Club	annotated by the authors
+leiden_1:14/sub:2	Goblet	annotated by the authors
+leiden_1:14/sub:3	Transitional Club-AT2	annotated by the authors
+leiden_1:14/sub:4	Club	annotated by the authors
+leiden_1:14/sub:5	Club	annotated by the authors
+leiden_1:14/sub:6	Club	annotated by the authors
+leiden_1:14/sub:7	Goblet	annotated by the authors
+leiden_1:15/sub:1	Plasma cells	annotated by the authors
+leiden_1:15/sub:2	Plasma cells	annotated by the authors
+leiden_1:15/sub:3	Plasma cells	annotated by the authors
+leiden_1:15/sub:4	Plasma cells	annotated by the authors
+leiden_1:16/sub:0	DC2	annotated by the authors
+leiden_1:16/sub:1	Interstitial macrophages	annotated by the authors
+leiden_1:16/sub:2	Interstitial macrophages	annotated by the authors
+leiden_1:16/sub:3	DC1	annotated by the authors
+leiden_1:16/sub:4	Alveolar macrophages	annotated by the authors
+leiden_1:16/sub:5	Alveolar macrophages	annotated by the authors
+leiden_1:16/sub:6	Alveolar macrophages	annotated by the authors
+leiden_1:16/sub:7	Plasmacytoid DCs	annotated by the authors
+leiden_1:19	Mast cells	annotated by the authors
+leiden_1:20/sub:0	Smooth muscle	annotated by the authors
+leiden_1:20/sub:1	Smooth muscle	annotated by the authors
+leiden_1:20/sub:2	Smooth muscle	annotated by the authors
+leiden_1:20/sub:3	Smooth muscle	annotated by the authors
+leiden_1:20/sub:4	Smooth muscle	annotated by the authors
+leiden_1:20/sub:5	Smooth muscle	annotated by the authors
+leiden_1:20/sub:6	Smooth muscle	annotated by the authors
+leiden_1:20/sub:7	Pericytes	annotated by the authors
+leiden_1:21/sub:0	Fibroblasts	annotated by the authors
+leiden_1:21/sub:1	Fibroblasts	annotated by the authors
+leiden_1:21/sub:2	Fibroblasts	annotated by the authors
+leiden_1:21/sub:3	Fibroblasts	annotated by the authors
+leiden_1:21/sub:5	Adventitial fibroblasts	annotated by the authors
+leiden_1:21/sub:6	Fibroblasts	annotated by the authors
+leiden_1:21/sub:7	Alveolar fibroblasts	annotated by the authors
+leiden_1:21/sub:8	Myofibroblasts	annotated by the authors
+leiden_1:22	Schwann cells	annotated by the authors
+leiden_1:23	Smooth muscle	annotated by the authors
+leiden_1:24	Multiciliated	annotated by the authors
+leiden_1:25	Macrophages	annotated by the authors
+leiden_1:26	AT2	annotated by the authors
+leiden_1:27	Neuroendocrine	annotated by the authors
+leiden_1:28/sub:0	Smooth muscle	annotated by the authors
+leiden_1:28/sub:1	Smooth muscle	annotated by the authors
+leiden_1:28/sub:2	Chondrocytes	annotated by the authors
+leiden_1:28/sub:3	Smooth muscle	annotated by the authors
+leiden_1:28/sub:4	Smooth muscle	annotated by the authors
+leiden_1:28/sub:5	Smooth muscle	annotated by the authors
+leiden_1:28/sub:6	Smooth muscle	annotated by the authors
+leiden_1:30	Neutrophils	annotated by the authors
+leiden_1:31	AT1	annotated by the authors
+leiden_1:32	SMG serous	annotated by the authors

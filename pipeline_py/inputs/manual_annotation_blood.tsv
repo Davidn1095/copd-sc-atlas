@@ -1,0 +1,61 @@
+cluster	label	reason
+leiden_1:0	CD16+ NK cells	annotated by the authors
+leiden_1:1/sub:0	CD16- NK cells	annotated by the authors
+leiden_1:1/sub:1	CD16+ NK cells	annotated by the authors
+leiden_1:1/sub:2	CD16+ NK cells	annotated by the authors
+leiden_1:1/sub:3	CD16+ NK cells	annotated by the authors
+leiden_1:1/sub:4	CD16+ NK cells	annotated by the authors
+leiden_1:1/sub:5	CD16+ NK cells	annotated by the authors
+leiden_1:2/sub:0	Tem/Temra cytotoxic T cells	annotated by the authors
+leiden_1:2/sub:1	Cytotoxic T cells	annotated by the authors
+leiden_1:2/sub:2	Tem/Temra cytotoxic T cells	annotated by the authors
+leiden_1:2/sub:3	Cytotoxic T cells	annotated by the authors
+leiden_1:2/sub:4	Cytotoxic T cells	annotated by the authors
+leiden_1:2/sub:5	Cytotoxic T cells	annotated by the authors
+leiden_1:2/sub:6	Cytotoxic T cells	annotated by the authors
+leiden_1:2/sub:7	Cytotoxic T cells	annotated by the authors
+leiden_1:3/sub:0	gamma-delta T cells	annotated by the authors
+leiden_1:3/sub:1	gamma-delta T cells	annotated by the authors
+leiden_1:3/sub:2	Cytotoxic T cells	annotated by the authors
+leiden_1:3/sub:3	Cytotoxic T cells	annotated by the authors
+leiden_1:3/sub:4	gamma-delta T cells	annotated by the authors
+leiden_1:3/sub:5	MAIT cells	annotated by the authors
+leiden_1:3/sub:6	Tem/Temra cytotoxic T cells	annotated by the authors
+leiden_1:4/sub:0	Regulatory T cells	annotated by the authors
+leiden_1:4/sub:1	Tem/Trm cytotoxic T cells	annotated by the authors
+leiden_1:4/sub:2	Regulatory T cells	annotated by the authors
+leiden_1:4/sub:3	Regulatory T cells	annotated by the authors
+leiden_1:4/sub:4	Regulatory T cells	annotated by the authors
+leiden_1:4/sub:5	Regulatory T cells	annotated by the authors
+leiden_1:4/sub:6	Regulatory T cells	annotated by the authors
+leiden_1:4/sub:7	Cycling T cells	annotated by the authors
+leiden_1:4/sub:8	Cycling NK cells	annotated by the authors
+leiden_1:5	Tcm/Naive helper T cells	annotated by the authors
+leiden_1:6	T cells	annotated by the authors
+leiden_1:7	Tcm/Naive cytotoxic T cells	annotated by the authors
+leiden_1:8	Tcm/Naive helper T cells	annotated by the authors
+leiden_1:9	Tcm/Naive helper T cells	annotated by the authors
+leiden_1:11	Classical monocytes	annotated by the authors
+leiden_1:12/sub:0	Megakaryocytes/platelets	annotated by the authors
+leiden_1:12/sub:1	Platelet complexes	annotated by the authors
+leiden_1:12/sub:2	Classical monocytes	annotated by the authors
+leiden_1:12/sub:3	Classical monocytes	annotated by the authors
+leiden_1:12/sub:4	Megakaryocytes/platelets	annotated by the authors
+leiden_1:12/sub:5	Non-classical monocytes	annotated by the authors
+leiden_1:13/sub:0	DC2	annotated by the authors
+leiden_1:13/sub:1	DC2	annotated by the authors
+leiden_1:13/sub:2	DC2	annotated by the authors
+leiden_1:13/sub:3	Classical monocytes	annotated by the authors
+leiden_1:13/sub:4	DC2	annotated by the authors
+leiden_1:13/sub:5	DC2	annotated by the authors
+leiden_1:13/sub:6	DC1	annotated by the authors
+leiden_1:14	Non-classical monocytes	annotated by the authors
+leiden_1:15	Classical monocytes	annotated by the authors
+leiden_1:16	Naive B cells	annotated by the authors
+leiden_1:17	Memory B cells	annotated by the authors
+leiden_1:18	pDC	annotated by the authors
+leiden_1:19/sub:0	HSC/MPP	annotated by the authors
+leiden_1:19/sub:1	HSC/MPP	annotated by the authors
+leiden_1:19/sub:2	Basophils	annotated by the authors
+leiden_1:19/sub:3	HSC/MPP	annotated by the authors
+leiden_1:20	Plasma cells	annotated by the authors

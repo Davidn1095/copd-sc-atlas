@@ -1,0 +1,16 @@
+# Villasenor-Altamirano 2023 (Am J Respir Crit Care Med 2023, PMC10868372): Zenodo 8393742, one Seurat object
+# (pdd_copd_public_2023-09-18.RDS, md5 1b4e85a64312b4eaa998e5a8c75e8629), RNA 36,601 genes x 109,361 cells. One library per
+# subject. Viability sort only. One row per deposited disease label (the paper's five subcohorts): mild-moderate COPD 5, emphysema
+# without obstruction 5, resection controls 6, donors 4, end-stage COPD 2; the 2 subjects outside the paper's cohort (V8
+# Bronchiolitis, V33 Smoking-related ILD) are dropped. Procurement from the paper's Methods: resection (VATS for nonmetastatic lung
+# masses, >2 cm from the tumour margin) for controls, mild-moderate COPD and emphysema; organ_donor for donors; explant for
+# end-stage COPD. condition: COPD subcohorts (7), controls (resection + donors, 10); emphysema without obstruction is neither.
+# Read by pipeline_py/00_inputs.py (row Villasenor2023 of scripts/reference/ingest_cohorts.tsv). Key (first column): the per-cell disease of the deposit. Joined onto the cells by the columns that scripts/reference/ingest_cohorts.tsv names; values are text (NA = missing).
+disease	drop	disease_status	condition	procurement	tissue	compartment	control_source	dataset_id
+GOLD I/II	no	mild_moderate_copd	copd	lesion_resection	lung_parenchyma	parenchyma	resection controls (lung-mass VATS, >2 cm from tumour); organ-donor lungs recorded separately	Villasenor2023
+Healthy	no	control	healthy	lesion_resection	lung_parenchyma	parenchyma	resection controls (lung-mass VATS, >2 cm from tumour); organ-donor lungs recorded separately	Villasenor2023
+Emphysema	no	emphysema_without_obstruction	emphysema_no_obstruction	lesion_resection	lung_parenchyma	parenchyma	resection controls (lung-mass VATS, >2 cm from tumour); organ-donor lungs recorded separately	Villasenor2023
+End-stage COPD	no	end_stage_copd	copd	explant	lung_parenchyma	parenchyma	resection controls (lung-mass VATS, >2 cm from tumour); organ-donor lungs recorded separately	Villasenor2023
+Donor	no	donor	healthy	organ_donor	lung_parenchyma	parenchyma	resection controls (lung-mass VATS, >2 cm from tumour); organ-donor lungs recorded separately	Villasenor2023
+Bronchiolitis	yes	NA	NA	NA	NA	NA	NA	Villasenor2023
+Smoking-related ILD	yes	NA	NA	NA	NA	NA	NA	Villasenor2023

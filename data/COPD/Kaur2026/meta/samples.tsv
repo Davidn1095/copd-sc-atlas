@@ -1,0 +1,18 @@
+sample_id	library_title	donor_id	condition	control_quality	compartment	smoking_status	age	sex	n_cells
+GSM9152847	IR_RL_018_RUL_IR_LL_018_LLL	IR_018	copd	NA	parenchyma	Former Smoker	61	M	548
+GSM9152848	IR_RL_018	IR_018	copd	NA	parenchyma	Former Smoker	61	M	11105
+GSM9152851	IR_RL_023	IR_023	copd	NA	parenchyma	Current Smoker	57	M	2448
+GSM9152852	IR_RL_027_1	IR_027	copd	NA	parenchyma	Current Smoker	61	M	533
+GSM9152853	IR_RL_027_2	IR_027	copd	NA	parenchyma	Current Smoker	61	M	4958
+GSM9152856	IR_RL_029	IR_029	copd	NA	parenchyma	Current Smoker	60	F	12106
+GSM9152861	RL_16_Cells	RL_16	copd	NA	parenchyma	Current Smoker	47	M	3758
+GSM9152849	IR_RL_021_1	IR_021	healthy	never_smoker	parenchyma	Non Smoker	50	M	2127
+GSM9152850	IR_RL_021_2	IR_021	healthy	never_smoker	parenchyma	Non Smoker	50	M	28719
+GSM9152854	IR_RL_028_1	IR_028	healthy	never_smoker	parenchyma	Non Smoker	62	M	1369
+GSM9152855	IR_RL_028_2	IR_028	healthy	never_smoker	parenchyma	Non Smoker	62	M	6011
+GSM9152857	IR_RL_031	IR_031	healthy	never_smoker	parenchyma	Non Smoker	57	F	3931
+GSM9152846	IR_LL_032	IR_032	healthy	former_smoker	parenchyma	Former Smoker	51	F	5429
+GSM9152858	IR_RL_034_2	IR_034	healthy	current_smoker	parenchyma	Current Smoker	42	M	6504
+GSM9152859	Liberase_LUL	LIB_LUL	healthy	current_smoker	parenchyma	Current Smoker	72	F	1312
+GSM9152860	RL_15_Cells	RL_15	healthy	current_smoker	parenchyma	Current Smoker	45	F	3527
+GSM9152862	RL_17_Cells	RL_17	healthy	never_smoker	parenchyma	Non Smoker	61	F	5150

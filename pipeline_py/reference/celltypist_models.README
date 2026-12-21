@@ -1,0 +1,10 @@
+CellTypist models of step 03 (not included). Put them in $PIPELINE_OUT/reference/celltypist/data/models/ before running
+03_annotation.py, which checks each model against config.CELLTYPIST_MD5:
+
+  Immune_All_Low.pkl     v2, blood          MD5 f0ecbcf5687f2dff6dc5a46cecc9dab5
+  Immune_All_High.pkl    v2, blood          MD5 41b6e072ee369418b7a6b7f06909869f
+  Human_Lung_Atlas.pkl   v2, lung tissues   MD5 bb198782a612415e56f6565fa9401d21
+
+Human_Lung_Atlas: 61 cell types, the HLCA ann_finest_level; 5,017 genes; Sikkema et al. 2023, doi 10.1038/s41591-023-02327-2;
+https://celltypist.cog.sanger.ac.uk/models/Human_Lung_Sikkema/v2/Human_Lung_Atlas.pkl. The other two are downloaded with
+celltypist.models.download_models().

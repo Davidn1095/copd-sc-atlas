@@ -1,0 +1,62 @@
+ann_finest_level	ann_level_1	ann_level_2	ann_level_3	ann_level_4	ann_level_5
+AT0	Epithelial	Airway epithelium	Secretory	Transitional Club-AT2	AT0
+AT1	Epithelial	Alveolar epithelium	AT1	None	None
+AT2	Epithelial	Alveolar epithelium	AT2	None	None
+AT2 proliferating	Epithelial	Alveolar epithelium	AT2	AT2 proliferating	None
+Adventitial fibroblasts	Stroma	Fibroblast lineage	Fibroblasts	Adventitial fibroblasts	None
+Alveolar Mph CCL3+	Immune	Myeloid	Macrophages	Alveolar macrophages	Alveolar Mph CCL3+
+Alveolar Mph MT-positive	Immune	Myeloid	Macrophages	Alveolar macrophages	Alveolar Mph MT-positive
+Alveolar Mph proliferating	Immune	Myeloid	Macrophages	Alveolar macrophages	Alveolar Mph proliferating
+Alveolar fibroblasts	Stroma	Fibroblast lineage	Fibroblasts	Alveolar fibroblasts	None
+Alveolar macrophages	Immune	Myeloid	Macrophages	Alveolar macrophages	None
+B cells	Immune	Lymphoid	B cell lineage	B cells	None
+Basal resting	Epithelial	Airway epithelium	Basal	Basal resting	None
+CD4 T cells	Immune	Lymphoid	T cell lineage	CD4 T cells	None
+CD8 T cells	Immune	Lymphoid	T cell lineage	CD8 T cells	None
+Classical monocytes	Immune	Myeloid	Monocytes	Classical monocytes	None
+Club (nasal)	Epithelial	Airway epithelium	Secretory	Club	Club (nasal)
+Club (non-nasal)	Epithelial	Airway epithelium	Secretory	Club	Club (non-nasal)
+DC1	Immune	Myeloid	Dendritic cells	DC1	None
+DC2	Immune	Myeloid	Dendritic cells	DC2	None
+Deuterosomal	Epithelial	Airway epithelium	Multiciliated lineage	Deuterosomal	None
+EC aerocyte capillary	Endothelial	Blood vessels	EC capillary	EC aerocyte capillary	None
+EC arterial	Endothelial	Blood vessels	EC arterial	None	None
+EC general capillary	Endothelial	Blood vessels	EC capillary	EC general capillary	None
+EC venous pulmonary	Endothelial	Blood vessels	EC venous	EC venous pulmonary	None
+EC venous systemic	Endothelial	Blood vessels	EC venous	EC venous systemic	None
+Goblet (bronchial)	Epithelial	Airway epithelium	Secretory	Goblet	Goblet (bronchial)
+Goblet (nasal)	Epithelial	Airway epithelium	Secretory	Goblet	Goblet (nasal)
+Goblet (subsegmental)	Epithelial	Airway epithelium	Secretory	Goblet	Goblet (subsegmental)
+Hematopoietic stem cells	Immune	Hematopoietic stem cells	None	None	None
+Hillock-like	Epithelial	Airway epithelium	Basal	Hillock-like	None
+Interstitial Mph perivascular	Immune	Myeloid	Macrophages	Interstitial macrophages	Interstitial Mph perivascular
+Ionocyte	Epithelial	Airway epithelium	Rare	Ionocyte	None
+Lymphatic EC differentiating	Endothelial	Lymphatic EC	Lymphatic EC differentiating	None	None
+Lymphatic EC mature	Endothelial	Lymphatic EC	Lymphatic EC mature	None	None
+Lymphatic EC proliferating	Endothelial	Lymphatic EC	Lymphatic EC proliferating	None	None
+Mast cells	Immune	Myeloid	Mast cells	None	None
+Mesothelium	Stroma	Mesothelium	None	None	None
+Migratory DCs	Immune	Myeloid	Dendritic cells	Migratory DCs	None
+Monocyte-derived Mph	Immune	Myeloid	Macrophages	Interstitial macrophages	Monocyte-derived Mph
+Multiciliated (nasal)	Epithelial	Airway epithelium	Multiciliated lineage	Multiciliated	Multiciliated (nasal)
+Multiciliated (non-nasal)	Epithelial	Airway epithelium	Multiciliated lineage	Multiciliated	Multiciliated (non-nasal)
+Myofibroblasts	Stroma	Fibroblast lineage	Myofibroblasts	None	None
+NK cells	Immune	Lymphoid	Innate lymphoid cell NK	NK cells	None
+Neuroendocrine	Epithelial	Airway epithelium	Rare	Neuroendocrine	None
+Non-classical monocytes	Immune	Myeloid	Monocytes	Non-classical monocytes	None
+Peribronchial fibroblasts	Stroma	Fibroblast lineage	Fibroblasts	Peribronchial fibroblasts	None
+Pericytes	Stroma	Fibroblast lineage	Fibroblasts	Pericytes	None
+Plasma cells	Immune	Lymphoid	B cell lineage	Plasma cells	None
+Plasmacytoid DCs	Immune	Myeloid	Dendritic cells	Plasmacytoid DCs	None
+SM activated stress response	Stroma	Smooth muscle	SM activated stress response	None	None
+SMG duct	Epithelial	Submucosal Gland	Submucosal Secretory	SMG duct	None
+SMG mucous	Epithelial	Submucosal Gland	Submucosal Secretory	SMG mucous	None
+SMG serous (bronchial)	Epithelial	Submucosal Gland	Submucosal Secretory	SMG serous	SMG serous (bronchial)
+SMG serous (nasal)	Epithelial	Submucosal Gland	Submucosal Secretory	SMG serous	SMG serous (nasal)
+Smooth muscle	Stroma	Smooth muscle	None	None	None
+Smooth muscle FAM83D+	Stroma	Smooth muscle	Smooth muscle FAM83D+	None	None
+Subpleural fibroblasts	Stroma	Fibroblast lineage	Fibroblasts	Subpleural fibroblasts	None
+Suprabasal	Epithelial	Airway epithelium	Basal	Suprabasal	None
+T cells proliferating	Immune	Lymphoid	T cell lineage	T cells proliferating	None
+Tuft	Epithelial	Airway epithelium	Rare	Tuft	None
+pre-TB secretory	Epithelial	Airway epithelium	Secretory	Transitional Club-AT2	pre-TB secretory

@@ -1,0 +1,10 @@
+# Wang 2023 (GSE196638), per-donor clinical values from the paper's Table S1. Its rows are not linked to GSMs: assigned in order
+# within each arm and checked against sex from expression (xist_cpm, chrY_cpm = RPS4Y1, DDX3Y, UTY, KDM5D, EIF1AY, USP9Y). Smoking and
+# pack-years not reported.
+gsm	donor_id	condition	table_s1	age	sex	fev1_l_pct_pred	inhaled_corticosteroid	oral_steroid	xist_cpm	chrY_cpm	sex_expr
+GSM5897136	TXP24	copd	Emphysema 1	65	F	0.40/18%	yes	prednisone 10 mg daily	599.8	0.8	F
+GSM5897137	TXP25	copd	Emphysema 2	73	F	0.43/17%	yes	no	627.9	4.8	F
+GSM5897138	TXP26	copd	Emphysema 3	63	F	0.38/14%	yes	no	603.3	0.3	F
+GSM5897133	NL1	healthy	Control 1	63	M	NA	no	no	0	661.9	M
+GSM5897134	NL2	healthy	Control 2	60	M	NA	no	no	0.3	635.7	M
+GSM5897135	NL3	healthy	Control 3	61	F	NA	no	no	572.7	0.4	F

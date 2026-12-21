@@ -1,0 +1,13 @@
+# Wang 2023 (GSE196638; Immunity 2023;56(3):576-591, PMID 36822205), lung parenchyma. One row per library (= donor), GSM / label /
+# group from the SOFT record: controls NL1-NL3 (brain-dead organ donors whose lungs were rejected for transplant), COPD TXP24-TXP26
+# (explants from transplantation for COPD with severe emphysema). Both arms: distal lung, DAPI-negative live cells FACS-sorted
+# (viability only). Clinical columns (table_s1 to oral_steroid) are the paper's Table S1, which lists Control 1-3 and Emphysema 1-3
+# not linked to GSMs: assigned in order within each arm and checked against sex from expression.
+# Read by pipeline_py/00_inputs.py (row Wang2023 of scripts/reference/ingest_cohorts.tsv). Key (first column): the library. Joined onto the cells by the columns that scripts/reference/ingest_cohorts.tsv names; values are text (NA = missing).
+gsm	label	geo_group	table_s1	age	sex	fev1_l_pct_pred	inhaled_corticosteroid	oral_steroid	donor_id	condition	procurement	tissue	compartment	control_source	dataset_id
+GSM5897133	NL1	normal human lung cells	Control 1	63	M	NA	no	no	NL1	healthy	organ_donor	lung_parenchyma	parenchyma	brain-dead organ donors whose lungs were rejected for transplantation, distal lung; cases are COPD/emphysema transplant explants (UCSF)	Wang2023
+GSM5897134	NL2	normal human lung cells	Control 2	60	M	NA	no	no	NL2	healthy	organ_donor	lung_parenchyma	parenchyma	brain-dead organ donors whose lungs were rejected for transplantation, distal lung; cases are COPD/emphysema transplant explants (UCSF)	Wang2023
+GSM5897135	NL3	normal human lung cells	Control 3	61	F	NA	no	no	NL3	healthy	organ_donor	lung_parenchyma	parenchyma	brain-dead organ donors whose lungs were rejected for transplantation, distal lung; cases are COPD/emphysema transplant explants (UCSF)	Wang2023
+GSM5897136	TXP24	emphysema lung cells	Emphysema 1	65	F	0.40/18%	yes	prednisone 10 mg daily	TXP24	copd	explant	lung_parenchyma	parenchyma	brain-dead organ donors whose lungs were rejected for transplantation, distal lung; cases are COPD/emphysema transplant explants (UCSF)	Wang2023
+GSM5897137	TXP25	emphysema lung cells	Emphysema 2	73	F	0.43/17%	yes	no	TXP25	copd	explant	lung_parenchyma	parenchyma	brain-dead organ donors whose lungs were rejected for transplantation, distal lung; cases are COPD/emphysema transplant explants (UCSF)	Wang2023
+GSM5897138	TXP26	emphysema lung cells	Emphysema 3	63	F	0.38/14%	yes	no	TXP26	copd	explant	lung_parenchyma	parenchyma	brain-dead organ donors whose lungs were rejected for transplantation, distal lung; cases are COPD/emphysema transplant explants (UCSF)	Wang2023

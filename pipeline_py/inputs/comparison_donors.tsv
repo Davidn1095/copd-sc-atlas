@@ -1,0 +1,374 @@
+# Each comparison's donors by arm; current_smoking where linked to the donor and split into current and former (current,
+# not_current; blank otherwise).
+comparison	cohort	donor_id	arm	current_smoking
+Adams2020	Adams2020	052CO	case	
+Adams2020	Adams2020	056CO	case	
+Adams2020	Adams2020	137CO	case	
+Adams2020	Adams2020	152CO	case	
+Adams2020	Adams2020	153CO	case	
+Adams2020	Adams2020	178CO	case	
+Adams2020	Adams2020	184CO	case	
+Adams2020	Adams2020	186CO	case	
+Adams2020	Adams2020	192CO	case	
+Adams2020	Adams2020	193CO	case	
+Adams2020	Adams2020	194CO	case	
+Adams2020	Adams2020	207CO	case	
+Adams2020	Adams2020	217CO	case	
+Adams2020	Adams2020	235CO	case	
+Adams2020	Adams2020	237CO	case	
+Adams2020	Adams2020	238CO	case	
+Adams2020	Adams2020	23CO	case	
+Adams2020	Adams2020	8CO	case	
+Adams2020	Adams2020	001C	control	
+Adams2020	Adams2020	002C	control	
+Adams2020	Adams2020	003C	control	
+Adams2020	Adams2020	222C	control	
+Adams2020	Adams2020	034C	control	
+Adams2020	Adams2020	065C	control	
+Adams2020	Adams2020	081C	control	
+Adams2020	Adams2020	084C	control	
+Adams2020	Adams2020	092C	control	
+Adams2020	Adams2020	098C	control	
+Adams2020	Adams2020	133C	control	
+Adams2020	Adams2020	1372C	control	
+Adams2020	Adams2020	137C	control	
+Adams2020	Adams2020	160C	control	
+Adams2020	Adams2020	192C	control	
+Adams2020	Adams2020	208C	control	
+Adams2020	Adams2020	218C	control	
+Adams2020	Adams2020	226C	control	
+Adams2020	Adams2020	244C	control	
+Adams2020	Adams2020	253C	control	
+Adams2020	Adams2020	296C	control	
+Adams2020	Adams2020	388C	control	
+Adams2020	Adams2020	396C	control	
+Adams2020	Adams2020	439C	control	
+Adams2020	Adams2020	454C	control	
+Adams2020	Adams2020	465C	control	
+Adams2020	Adams2020	483C	control	
+Adams2020	Adams2020	484C	control	
+Bui2021	Bui2021	TILD013	case	not_current
+Bui2021	Bui2021	TILD050	case	
+Bui2021	Bui2021	TILD063	case	not_current
+Bui2021	Bui2021	THD0007	control	not_current
+Bui2021	Bui2021	THD0008	control	current
+Bui2021	Bui2021	THD0009	control	
+Bui2021	Bui2021	THD0012	control	not_current
+Wang2023	Wang2023	TXP24	case	
+Wang2023	Wang2023	TXP25	case	
+Wang2023	Wang2023	TXP26	case	
+Wang2023	Wang2023	NL1	control	
+Wang2023	Wang2023	NL2	control	
+Wang2023	Wang2023	NL3	control	
+Zhang2025_g4_dnaz	Zhang2025	copd2	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	copd6	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	copd10	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	copd8	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	copd5	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	copd3	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	copd4	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	copd7	case	not_current
+Zhang2025_g4_dnaz	Zhang2025	dnaz1	control	not_current
+Zhang2025_g4_dnaz	Zhang2025	dnaz4	control	not_current
+Zhang2025_g4_dnaz	Zhang2025	dnaz6	control	not_current
+Zhang2025_g4_dnaz	Zhang2025	dnaz7	control	not_current
+Zhang2025_g4_dnaz	Zhang2025	dnaz2	control	not_current
+Huang2022	Huang2022	copd.o1	case	current
+Huang2022	Huang2022	copd.o2	case	not_current
+Huang2022	Huang2022	copd.o3	case	current
+Huang2022	Huang2022	ctl.o1	control	current
+Huang2022	Huang2022	ctl.o2	control	current
+Huang2022	Huang2022	ctl.o3	control	not_current
+Huang2022	Huang2022	ctl.y1	control	not_current
+Huang2022	Huang2022	ctl.y2	control	not_current
+Huang2022	Huang2022	ctl.y3	control	not_current
+Li2023	Li2023	2018jz13	case	
+Li2023	Li2023	2018jz15	case	
+Li2023	Li2023	2018jz61	case	
+Li2023	Li2023	2018jz63	case	
+Li2023	Li2023	2018jz14	case	
+Li2023	Li2023	A4-SI-GA-A4-01	case	
+Li2023	Li2023	2018jz39	case	
+Li2023	Li2023	2018jz62	case	
+Li2023	Li2023	2018jz60	control	
+Li2023	Li2023	2018jz47	control	
+Li2023	Li2023	2018jz36	control	
+Li2023	Li2023	C4	control	
+Lv2026	Lv2026	COPD_1	case	
+Lv2026	Lv2026	COPD_2	case	
+Lv2026	Lv2026	COPD_3	case	
+Lv2026	Lv2026	COPD_4	case	
+Lv2026	Lv2026	COPD_5	case	
+Lv2026	Lv2026	COPD_6	case	
+Lv2026	Lv2026	COPD_7	case	
+Lv2026	Lv2026	COPD_8	case	
+Lv2026	Lv2026	COPD_9	case	
+Lv2026	Lv2026	COPD_10	case	
+Lv2026	Lv2026	COPD_11	case	
+Lv2026	Lv2026	CTL_1	control	
+Lv2026	Lv2026	CTL_2	control	
+Lv2026	Lv2026	CTL_3	control	
+Lv2026	Lv2026	CTL_4	control	
+Lv2026	Lv2026	CTL_5	control	
+Lv2026	Lv2026	CTL_6	control	
+Lv2026	Lv2026	CTL_7	control	
+Watanabe2022	Watanabe2022	JK05	case	not_current
+Watanabe2022	Watanabe2022	JK07	case	not_current
+Watanabe2022	Watanabe2022	JK08	case	not_current
+Watanabe2022	Watanabe2022	JK09	case	not_current
+Watanabe2022	Watanabe2022	JK10	case	not_current
+Watanabe2022	Watanabe2022	JK19	case	not_current
+Watanabe2022	Watanabe2022	JK21	case	not_current
+Watanabe2022	Watanabe2022	JK24	case	not_current
+Watanabe2022	Watanabe2022	JK27	case	not_current
+Watanabe2022	Watanabe2022	JK03	control	not_current
+Watanabe2022	Watanabe2022	JK04	control	not_current
+Watanabe2022	Watanabe2022	JK06	control	not_current
+Watanabe2022	Watanabe2022	JK11	control	not_current
+Watanabe2022	Watanabe2022	JK12	control	not_current
+Watanabe2022	Watanabe2022	JK26	control	not_current
+Watanabe2022	Watanabe2022	JK29	control	not_current
+Villasenor2023_res	Villasenor2023	V15	case	
+Villasenor2023_res	Villasenor2023	V28	case	
+Villasenor2023_res	Villasenor2023	V29	case	
+Villasenor2023_res	Villasenor2023	V35	case	
+Villasenor2023_res	Villasenor2023	V38	case	
+Villasenor2023_res	Villasenor2023	V17	control	
+Villasenor2023_res	Villasenor2023	V22	control	
+Villasenor2023_res	Villasenor2023	V23	control	
+Villasenor2023_res	Villasenor2023	V25	control	
+Villasenor2023_res	Villasenor2023	V30	control	
+Villasenor2023_res	Villasenor2023	V37	control	
+Zhang2025_g12_ua	Zhang2025	ua014	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua45	case	not_current
+Zhang2025_g12_ua	Zhang2025	copd1	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua72	case	current
+Zhang2025_g12_ua	Zhang2025	ua73	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua96	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua95	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua50	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua38	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua90	case	current
+Zhang2025_g12_ua	Zhang2025	ua94	case	current
+Zhang2025_g12_ua	Zhang2025	ua100	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua5	case	current
+Zhang2025_g12_ua	Zhang2025	ua48	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua28	case	current
+Zhang2025_g12_ua	Zhang2025	ua53	case	current
+Zhang2025_g12_ua	Zhang2025	ua26	case	not_current
+Zhang2025_g12_ua	Zhang2025	ua69	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua74	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua43	control	current
+Zhang2025_g12_ua	Zhang2025	ua61	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua66	control	current
+Zhang2025_g12_ua	Zhang2025	ua65	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua60	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua16	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua35	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua39	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua56	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua42	control	current
+Zhang2025_g12_ua	Zhang2025	ua27	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua30	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua32	control	current
+Zhang2025_g12_ua	Zhang2025	ua36	control	current
+Zhang2025_g12_ua	Zhang2025	ua51	control	not_current
+Zhang2025_g12_ua	Zhang2025	ua59	control	not_current
+Kaur2026	Kaur2026	IR_018	case	not_current
+Kaur2026	Kaur2026	IR_023	case	current
+Kaur2026	Kaur2026	IR_027	case	current
+Kaur2026	Kaur2026	IR_029	case	current
+Kaur2026	Kaur2026	RL_16	case	current
+Kaur2026	Kaur2026	IR_021	control	not_current
+Kaur2026	Kaur2026	IR_028	control	not_current
+Kaur2026	Kaur2026	IR_031	control	not_current
+Kaur2026	Kaur2026	IR_034	control	current
+Kaur2026	Kaur2026	LIB_LUL	control	current
+Kaur2026	Kaur2026	RL_15	control	current
+Kaur2026	Kaur2026	RL_17	control	not_current
+Rustam2023_od	Rustam2023	C1	case	
+Rustam2023_od	Rustam2023	C2	case	
+Rustam2023_od	Rustam2023	C3	case	not_current
+Rustam2023_od	Rustam2023	N10	control	not_current
+Rustam2023_od	Rustam2023	N12	control	not_current
+Rustam2023_od	Rustam2023	N3	control	
+Rustam2023_od	Rustam2023	N4	control	
+Rustam2023_od	Rustam2023	N5	control	not_current
+Rustam2023_od	Rustam2023	N6	control	
+Rustam2023_od	Rustam2023	N7	control	
+Rustam2023_od	Rustam2023	N8	control	
+Rustam2023_od	Rustam2023	N9	control	not_current
+Liegeois2022	Liegeois2022	Hum9	case	current
+Liegeois2022	Liegeois2022	Hum11	case	current
+Liegeois2022	Liegeois2022	Hum12	case	current
+Liegeois2022	Liegeois2022	Hum3	control	not_current
+Liegeois2022	Liegeois2022	Hum4	control	current
+Liegeois2022	Liegeois2022	Hum5	control	current
+Liegeois2022	Liegeois2022	Hum7	control	current
+Liegeois2022	Liegeois2022	Hum8	control	not_current
+Liegeois2022	Liegeois2022	Hum10	control	not_current
+Heo2025	Heo2025	GSM7950677	case	
+Heo2025	Heo2025	GSM7950678	case	
+Heo2025	Heo2025	GSM7950679	case	
+Heo2025	Heo2025	GSM7950685	case	
+Heo2025	Heo2025	GSM7950686	case	
+Heo2025	Heo2025	GSM7950688	case	
+Heo2025	Heo2025	GSM7950689	case	
+Heo2025	Heo2025	GSM7950690	case	
+Heo2025	Heo2025	GSM7950680	control	
+Heo2025	Heo2025	GSM7950681	control	
+Heo2025	Heo2025	GSM7950682	control	
+Heo2025	Heo2025	GSM7950683	control	
+Heo2025	Heo2025	GSM7950684	control	
+Heo2025	Heo2025	GSM7950687	control	
+Heo2025	Heo2025	GSM7950691	control	
+Jimenez2026	Jimenez2026	SEO167	case	not_current
+Jimenez2026	Jimenez2026	SEO182	case	not_current
+Jimenez2026	Jimenez2026	SEO165	case	not_current
+Jimenez2026	Jimenez2026	SEO177	case	not_current
+Jimenez2026	Jimenez2026	SEO162	case	not_current
+Jimenez2026	Jimenez2026	SEO181	case	not_current
+Jimenez2026	Jimenez2026	SEO184	case	not_current
+Jimenez2026	Jimenez2026	SEO190	case	not_current
+Jimenez2026	Jimenez2026	SEO220	case	not_current
+Jimenez2026	Jimenez2026	SEO199	case	not_current
+Jimenez2026	Jimenez2026	SEO228	case	not_current
+Jimenez2026	Jimenez2026	SEO223	case	not_current
+Jimenez2026	Jimenez2026	SEO112	control	not_current
+Jimenez2026	Jimenez2026	SEO123	control	not_current
+Jimenez2026	Jimenez2026	SEO129	control	not_current
+Jimenez2026	Jimenez2026	SEO132	control	not_current
+Zhang2025_g4_ua	Zhang2025	copd2	case	not_current
+Zhang2025_g4_ua	Zhang2025	copd6	case	not_current
+Zhang2025_g4_ua	Zhang2025	copd10	case	not_current
+Zhang2025_g4_ua	Zhang2025	copd8	case	not_current
+Zhang2025_g4_ua	Zhang2025	copd5	case	not_current
+Zhang2025_g4_ua	Zhang2025	copd3	case	not_current
+Zhang2025_g4_ua	Zhang2025	copd4	case	not_current
+Zhang2025_g4_ua	Zhang2025	copd7	case	not_current
+Zhang2025_g4_ua	Zhang2025	ua69	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua74	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua43	control	current
+Zhang2025_g4_ua	Zhang2025	ua61	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua66	control	current
+Zhang2025_g4_ua	Zhang2025	ua65	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua60	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua16	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua35	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua39	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua56	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua42	control	current
+Zhang2025_g4_ua	Zhang2025	ua27	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua30	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua32	control	current
+Zhang2025_g4_ua	Zhang2025	ua36	control	current
+Zhang2025_g4_ua	Zhang2025	ua51	control	not_current
+Zhang2025_g4_ua	Zhang2025	ua59	control	not_current
+Villasenor2023_ctrl	Villasenor2023	V17	case	
+Villasenor2023_ctrl	Villasenor2023	V22	case	
+Villasenor2023_ctrl	Villasenor2023	V23	case	
+Villasenor2023_ctrl	Villasenor2023	V25	case	
+Villasenor2023_ctrl	Villasenor2023	V30	case	
+Villasenor2023_ctrl	Villasenor2023	V37	case	
+Villasenor2023_ctrl	Villasenor2023	V148	control	
+Villasenor2023_ctrl	Villasenor2023	V161	control	
+Villasenor2023_ctrl	Villasenor2023	V169	control	
+Villasenor2023_ctrl	Villasenor2023	V226	control	
+Zhang2025_ua_dnaz	Zhang2025	ua69	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua74	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua43	case	current
+Zhang2025_ua_dnaz	Zhang2025	ua61	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua66	case	current
+Zhang2025_ua_dnaz	Zhang2025	ua65	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua60	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua16	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua35	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua39	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua56	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua42	case	current
+Zhang2025_ua_dnaz	Zhang2025	ua27	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua30	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua32	case	current
+Zhang2025_ua_dnaz	Zhang2025	ua36	case	current
+Zhang2025_ua_dnaz	Zhang2025	ua51	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	ua59	case	not_current
+Zhang2025_ua_dnaz	Zhang2025	dnaz1	control	not_current
+Zhang2025_ua_dnaz	Zhang2025	dnaz4	control	not_current
+Zhang2025_ua_dnaz	Zhang2025	dnaz6	control	not_current
+Zhang2025_ua_dnaz	Zhang2025	dnaz7	control	not_current
+Zhang2025_ua_dnaz	Zhang2025	dnaz2	control	not_current
+Li2023_g2g1	Li2023	2018jz14	case	
+Li2023_g2g1	Li2023	A4-SI-GA-A4-01	case	
+Li2023_g2g1	Li2023	2018jz39	case	
+Li2023_g2g1	Li2023	2018jz62	case	
+Li2023_g2g1	Li2023	2018jz13	control	
+Li2023_g2g1	Li2023	2018jz15	control	
+Li2023_g2g1	Li2023	2018jz61	control	
+Li2023_g2g1	Li2023	2018jz63	control	
+Watanabe2022_g2g1	Watanabe2022	JK09	case	not_current
+Watanabe2022_g2g1	Watanabe2022	JK10	case	not_current
+Watanabe2022_g2g1	Watanabe2022	JK19	case	not_current
+Watanabe2022_g2g1	Watanabe2022	JK05	control	not_current
+Watanabe2022_g2g1	Watanabe2022	JK07	control	not_current
+Watanabe2022_g2g1	Watanabe2022	JK08	control	not_current
+Watanabe2022_g2g1	Watanabe2022	JK21	control	not_current
+Watanabe2022_g2g1	Watanabe2022	JK24	control	not_current
+Watanabe2022_g2g1	Watanabe2022	JK27	control	not_current
+Zhang2025_g2g1	Zhang2025	copd1	case	not_current
+Zhang2025_g2g1	Zhang2025	ua38	case	not_current
+Zhang2025_g2g1	Zhang2025	ua90	case	current
+Zhang2025_g2g1	Zhang2025	ua94	case	current
+Zhang2025_g2g1	Zhang2025	ua100	case	not_current
+Zhang2025_g2g1	Zhang2025	ua5	case	current
+Zhang2025_g2g1	Zhang2025	ua48	case	not_current
+Zhang2025_g2g1	Zhang2025	ua28	case	current
+Zhang2025_g2g1	Zhang2025	ua53	case	current
+Zhang2025_g2g1	Zhang2025	ua26	case	not_current
+Zhang2025_g2g1	Zhang2025	ua014	control	not_current
+Zhang2025_g2g1	Zhang2025	ua45	control	not_current
+Zhang2025_g2g1	Zhang2025	ua72	control	current
+Zhang2025_g2g1	Zhang2025	ua73	control	not_current
+Zhang2025_g2g1	Zhang2025	ua96	control	not_current
+Zhang2025_g2g1	Zhang2025	ua95	control	not_current
+Zhang2025_g2g1	Zhang2025	ua50	control	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua38	case	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua90	case	current
+Zhang2025_g2g1_ua	Zhang2025	ua94	case	current
+Zhang2025_g2g1_ua	Zhang2025	ua100	case	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua5	case	current
+Zhang2025_g2g1_ua	Zhang2025	ua48	case	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua28	case	current
+Zhang2025_g2g1_ua	Zhang2025	ua53	case	current
+Zhang2025_g2g1_ua	Zhang2025	ua26	case	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua014	control	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua45	control	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua72	control	current
+Zhang2025_g2g1_ua	Zhang2025	ua73	control	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua96	control	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua95	control	not_current
+Zhang2025_g2g1_ua	Zhang2025	ua50	control	not_current
+Zhang2025_g4_g12	Zhang2025	copd2	case	not_current
+Zhang2025_g4_g12	Zhang2025	copd6	case	not_current
+Zhang2025_g4_g12	Zhang2025	copd10	case	not_current
+Zhang2025_g4_g12	Zhang2025	copd8	case	not_current
+Zhang2025_g4_g12	Zhang2025	copd5	case	not_current
+Zhang2025_g4_g12	Zhang2025	copd3	case	not_current
+Zhang2025_g4_g12	Zhang2025	copd4	case	not_current
+Zhang2025_g4_g12	Zhang2025	copd7	case	not_current
+Zhang2025_g4_g12	Zhang2025	ua014	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua45	control	not_current
+Zhang2025_g4_g12	Zhang2025	copd1	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua72	control	current
+Zhang2025_g4_g12	Zhang2025	ua73	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua96	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua95	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua50	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua38	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua90	control	current
+Zhang2025_g4_g12	Zhang2025	ua94	control	current
+Zhang2025_g4_g12	Zhang2025	ua100	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua5	control	current
+Zhang2025_g4_g12	Zhang2025	ua48	control	not_current
+Zhang2025_g4_g12	Zhang2025	ua28	control	current
+Zhang2025_g4_g12	Zhang2025	ua53	control	current
+Zhang2025_g4_g12	Zhang2025	ua26	control	not_current

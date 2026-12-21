@@ -1,0 +1,42 @@
+cluster	label	reason
+leiden_1:0/sub:0	CD8 T cells	annotated by the authors
+leiden_1:0/sub:1	CD4 T cells	annotated by the authors
+leiden_1:0/sub:2	CD4 T cells	annotated by the authors
+leiden_1:0/sub:3	CD4 T cells	annotated by the authors
+leiden_1:0/sub:4	CD4 T cells	annotated by the authors
+leiden_1:0/sub:5	Plasmacytoid DCs	annotated by the authors
+leiden_1:1	Alveolar macrophages	annotated by the authors
+leiden_1:2	Alveolar macrophages	annotated by the authors
+leiden_1:3	Alveolar macrophages	annotated by the authors
+leiden_1:4	Alveolar macrophages	annotated by the authors
+leiden_1:5	Alveolar macrophages	annotated by the authors
+leiden_1:6	Alveolar macrophages	annotated by the authors
+leiden_1:7	Alveolar macrophages	annotated by the authors
+leiden_1:8	Alveolar macrophages	annotated by the authors
+leiden_1:9	Alveolar macrophages	annotated by the authors
+leiden_1:10/sub:0	Macrophages	annotated by the authors
+leiden_1:10/sub:1	Macrophages	annotated by the authors
+leiden_1:10/sub:2	Alveolar macrophages	annotated by the authors
+leiden_1:10/sub:3	Alveolar macrophages	annotated by the authors
+leiden_1:10/sub:4	Macrophages	annotated by the authors
+leiden_1:10/sub:5	Interstitial macrophages	annotated by the authors
+leiden_1:10/sub:6	Interstitial macrophages	annotated by the authors
+leiden_1:11	Alveolar macrophages	annotated by the authors
+leiden_1:12	Alveolar macrophages	annotated by the authors
+leiden_1:14	Macrophages	annotated by the authors
+leiden_1:15/sub:0	DC2	annotated by the authors
+leiden_1:15/sub:1	DC2	annotated by the authors
+leiden_1:15/sub:2	Macrophages	annotated by the authors
+leiden_1:15/sub:3	DC2	annotated by the authors
+leiden_1:15/sub:4	Myeloid	annotated by the authors
+leiden_1:15/sub:5	Myeloid	annotated by the authors
+leiden_1:16	DC1	annotated by the authors
+leiden_1:17	Alveolar macrophages	annotated by the authors
+leiden_1:18	Alveolar macrophages	annotated by the authors
+leiden_1:19	Alveolar macrophages	annotated by the authors
+leiden_1:20	Migratory DCs	annotated by the authors
+leiden_1:21/sub:0	Airway epithelium	annotated by the authors
+leiden_1:21/sub:1	Multiciliated	annotated by the authors
+leiden_1:21/sub:2	Goblet	annotated by the authors
+leiden_1:21/sub:3	Airway epithelium	annotated by the authors
+leiden_1:22	Mast cells	annotated by the authors

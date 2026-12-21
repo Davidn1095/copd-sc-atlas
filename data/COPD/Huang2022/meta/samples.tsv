@@ -1,0 +1,10 @@
+sample_id	geo_title	donor_id	condition	control_quality	age_stratum	compartment	smoking_status	age	n_cells
+GSM5226822	COPD1	copd.o1	copd	NA	older	parenchyma	smoker	63	7653
+GSM5226823	COPD2	copd.o2	copd	NA	older	parenchyma	non-smoker	73	6941
+GSM5226824	COPD3	copd.o3	copd	NA	older	parenchyma	smoker	50	7088
+GSM5226825	ctl_o1	ctl.o1	healthy	smoker	older	parenchyma	smoker	73	6347
+GSM5226826	ctl_o2	ctl.o2	healthy	smoker	older	parenchyma	smoker	71	7368
+GSM5226827	ctl_o3	ctl.o3	healthy	never_smoker	older	parenchyma	non-smoker	75	8268
+GSM5226828	ctl_y1	ctl.y1	healthy	never_smoker	young	parenchyma	non-smoker	28	6357
+GSM5226829	ctl_y2	ctl.y2	healthy	never_smoker	young	parenchyma	non-smoker	35	8229
+GSM5226830	ctl_y3	ctl.y3	healthy	never_smoker	young	parenchyma	non-smoker	27	8359

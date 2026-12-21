@@ -1,0 +1,13 @@
+GRCh38-2020-A_name_checks.tsv: the 72 deposited gene names of Villasenor2023 (36), Lv2026 (19) and Huang2022 (17) that the
+symbol or HGNC route gives to a GRCh38-2024-A gene whose Ensembl ID differs from the one GRCh38-2020-A gives that name. One row
+per cohort and name: the route, the 2024-A gene matched, the 2020-A gene, the verdict and its evidence.
+Verdicts: "same gene" (the same locus under a new ID: Ensembl's ID history names the matched gene as the replacement; or the
+2020-A gene is still in Ensembl 116 and overlaps the matched gene on the same strand by at least half of the shorter; or the
+2020-A ID was retired with no replacement listed and the matched gene is new since 2020-A and is the gene HGNC's record of the
+name points to; Huang2022: the name is the 2024-A GTF's own), "different gene" (the 2020-A gene is itself a 2024-A gene; or the
+matched gene existed in 2020-A as a separate gene; or the two overlap by less than half), "merged" (two 2020-A genes merged into
+the matched gene: both deposited rows are summed into it).
+Sources: the feature list of GRCh38-2020-A and the genes of GRCh38-2024-A; Ensembl REST (rest.ensembl.org, release 116); HGNC
+complete set.
+Read by 00_inputs.py for the cohorts of config.NAME_2020A_COHORTS: a "different gene" or "merged" name is not matched by the
+symbol or HGNC routes; a "merged" name is added to its matched gene.

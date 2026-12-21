@@ -1,0 +1,22 @@
+\documentclass{article}
+\usepackage[active,tightpage]{preview}
+\setlength\PreviewBorder{0pt}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage[T1]{fontenc}
+\usepackage{tgheros}
+\renewcommand{\familydefault}{\sfdefault}
+\PreviewEnvironment{tikzpicture}
+% ---------------------------------------------------------------------------
+% Figure 2: panel A the analysis scheme (scripts/fig3_scheme.tex), panels B and C the UMAPs (scripts/fig3_atlas.R, which draws
+% their tags), stacked at their own size (no scaling, so every font keeps its size), the scheme centred over the UMAPs, its tag
+% bold at 7 pt at the top left corner. The two PDFs are given as \panelA and \panelBC:
+%   pdflatex "\def\panelA{<scheme>.pdf}\def\panelBC{<umaps>.pdf}\input{fig3.tex}"
+% ---------------------------------------------------------------------------
+\begin{document}
+\begin{tikzpicture}[tag/.style={font=\fontsize{7}{8.4}\selectfont\bfseries, anchor=north west, inner sep=0pt}]
+\node[anchor=north west, inner sep=0pt] (BC) at (0, 0) {\includegraphics{\panelBC}};
+\node[anchor=south, inner sep=0pt] (A) at ([yshift=4mm]BC.north) {\includegraphics{\panelA}};
+\node[tag] at (BC.west |- A.north) {A};
+\end{tikzpicture}
+\end{document}

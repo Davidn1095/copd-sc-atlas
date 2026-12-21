@@ -1,0 +1,12 @@
+copd-sc-atlas is distributed under the MIT licence (LICENSE), except for the parts below.
+
+pipeline_py/01_quality_control.py, 02_integration.py, 03_annotation.py, 04_integration_metrics.py,
+05_differential_expression.py, 07_gene_sets.py, 10_composition.py, lib/composition_rule.py and lib/sccoda_fit.py
+  Adapted, with changes, from the notebooks of Single-cell best practices
+  (https://github.com/theislab/single-cell-best-practices), Copyright 2021 Theislab.
+  Apache License 2.0: licenses/Apache-2.0.txt
+
+pipeline_py/lib/pi0est.R
+  The function pi0est() of the Bioconductor package qvalue 2.15.0 (https://github.com/StoreyLab/qvalue), by John D. Storey,
+  Andrew J. Bass, Alan Dabney and David Robinson; the code is unchanged, its documentation comments were removed.
+  GNU Lesser General Public License, version 3: licenses/LGPL-3.0.txt and licenses/GPL-3.0.txt

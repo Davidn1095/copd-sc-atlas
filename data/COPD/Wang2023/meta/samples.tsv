@@ -1,0 +1,7 @@
+sample_id	donor_id	condition	procurement	compartment	tissue	geo_group	n_cells
+GSM5897136	TXP24	copd	explant	parenchyma	lung_parenchyma	emphysema lung cells	15184
+GSM5897137	TXP25	copd	explant	parenchyma	lung_parenchyma	emphysema lung cells	13375
+GSM5897138	TXP26	copd	explant	parenchyma	lung_parenchyma	emphysema lung cells	14802
+GSM5897133	NL1	healthy	organ_donor	parenchyma	lung_parenchyma	normal human lung cells	12813
+GSM5897134	NL2	healthy	organ_donor	parenchyma	lung_parenchyma	normal human lung cells	7823
+GSM5897135	NL3	healthy	organ_donor	parenchyma	lung_parenchyma	normal human lung cells	9684

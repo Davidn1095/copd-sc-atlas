@@ -1,0 +1,36 @@
+step	n	detail
+identified: PubMed (free text and MeSH, union)	423	
+identified: Europe PMC	436	350 also in PubMed by PMID
+identified: data repositories (records)	704	ArrayExpress 260; figshare 142; GEO 84; NGDC BioProject 78; dbGaP 71; HCA 17; EGA 14; Zenodo 13; NGDC GSA 12; CELLxGENE 11; NGDC GSA-Human 2
+records after merging PubMed and Europe PMC by PMID	509	
+duplicates removed	38	same title: 18; same DOI: 14; preprint of a record in the set: 6
+records screened on title and abstract	471	
+excluded on title and abstract	271	E1 66; E2a 58; E2b 36; E3 41; E4 41; E5 27; E6 2
+reanalyses of others' data, listed separately (title and abstract)	140	
+full texts assessed (database records)	60	0 judged without the full text
+excluded on full text (database records)	14	E1 3; E3 2; E4 3; E5 3; E6 1; E7 2
+reanalyses of others' data, listed separately (full text)	16	
+audit tier from the database search	30	
+repository records screened	704	ArrayExpress 260; figshare 142; GEO 84; NGDC BioProject 78; dbGaP 71; HCA 17; EGA 14; Zenodo 13; NGDC GSA 12; CELLxGENE 11; NGDC GSA-Human 2
+repository records excluded	655	D1 186; D2 154; D3 115; D4 142; D5 50; D6 8
+repository datasets with COPD single-cell data	49	
+  linked to a record in the literature set	29	
+  with a publication not in the literature set	11	
+  with no publication found	9	
+publications from other methods assessed in full text	8	publications linked from repository records
+  audit tier	1	
+  excluded or reanalysis	7	E4 5; reanalysis 2
+revised search 2026-10-10: PubMed (union)	614	chronic lung disease, obstructive lung disease, single cells/nuclei added
+revised search 2026-10-10: Europe PMC	1088	single-cell terms also searched in the Methods section
+revised-search records after merging	1284	
+  already in the first search	513	all 509 first-search records, plus 4 other versions of them (Bui 2021: published version and two preprint versions; one published version of an excluded preprint)
+  duplicates within the revised search	19	
+  new records screened on title and abstract	752	
+  excluded on title and abstract	726	E1 52; E2a 265; E2b 125; E3 196; E4 85; E5 3
+  reanalyses of others' data, listed separately (title and abstract)	7	
+  full texts assessed	19	0 pending
+  excluded on full text	12	E2a 1; E3 10; E5 1
+  reanalyses of others' data, listed separately (full text)	6	
+  audit tier added	1	
+audit tier, all sources (study reports)	32	
+reanalysis tier	14	

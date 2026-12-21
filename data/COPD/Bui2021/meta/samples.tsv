@@ -1,0 +1,12 @@
+sample_id	donor_id	condition	control_quality	fraction	smoking_status	age	sex	compartment	procurement	n_cells
+F01424	TILD013	copd	NA	whole	former	70	NA	parenchyma	explant	9545
+F01425	TILD013	copd	NA	whole	former	70	NA	parenchyma	explant	8264
+F01642	TILD050	copd	NA	whole	NA	59	NA	parenchyma	explant	3397
+F01661	TILD050	copd	NA	whole	NA	59	NA	parenchyma	explant	2447
+F01825	TILD063	copd	NA	whole	former	64	NA	parenchyma	explant	9758
+F01826	TILD063	copd	NA	whole	former	64	NA	parenchyma	explant	9381
+F01403	THD0006	healthy	never_smoker	mononuclear_cells	never	35	M	parenchyma	organ_donor	1505
+F01607	THD0007	healthy	former_smoker	whole	former	57	M	parenchyma	organ_donor	9989
+F01639	THD0008	healthy	current_smoker	whole	current	53	M	parenchyma	organ_donor	7147
+F01641	THD0009	healthy	NA	whole	NA	54	F	parenchyma	organ_donor	2344
+F01874	THD0012	healthy	former_smoker	whole	former	40	M	parenchyma	organ_donor	1527

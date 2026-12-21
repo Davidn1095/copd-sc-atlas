@@ -1,0 +1,27 @@
+# One row per comparison. group: comparisons sharing the same tissue sources (one meta-analysis per group); role: main,
+# direct (Zhang 2025 GOLD 4 vs UA controls, in no meta-analysis), source_effect and between_cases (secondary analyses),
+# sensitivity. sources_inferred: Zhang 2025's controls split by lab ID prefix.
+comparison	cohort	tissue	group	role	case_label	case_source	control_label	control_source	donors_case	donors_control	sources_inferred	note
+Adams2020	Adams2020	parenchyma	explant_vs_organ_donor	main	COPD	explant	Control	organ_donor	18	28	no	
+Bui2021	Bui2021	parenchyma	explant_vs_organ_donor	main	COPD	explant	Control	organ_donor	3	4	no	
+Wang2023	Wang2023	parenchyma	explant_vs_organ_donor	main	COPD	explant	Control	organ_donor	3	3	no	
+Zhang2025_g4_dnaz	Zhang2025	parenchyma	explant_vs_organ_donor	main	COPD GOLD 4	lvrs_or_explant	DNAZ controls	organ_donor	8	5	yes	explant or LVRS cases with inferred organ donor controls
+Huang2022	Huang2022	parenchyma	resection_vs_resection	main	COPD	resection	Control	resection	3	6	no	
+Li2023	Li2023	parenchyma	resection_vs_resection	main	COPD	resection	Control	resection	8	4	no	
+Lv2026	Lv2026	parenchyma	resection_vs_resection	main	COPD	resection	Control	resection	11	7	no	
+Watanabe2022	Watanabe2022	parenchyma	resection_vs_resection	main	COPD	resection	Control	resection	9	7	no	
+Villasenor2023_res	Villasenor2023	parenchyma	resection_vs_resection	main	COPD, mild to moderate	resection	Resection controls	resection	5	6	no	the 2 explant cases are below 3 donors and not analysed
+Zhang2025_g12_ua	Zhang2025	parenchyma	resection_vs_resection	main	COPD GOLD 1-2	resection	UA controls	resection	17	18	yes	UA prefix taken as resection; copd1 (GOLD 2, COPD prefix) included
+Kaur2026	Kaur2026	parenchyma	organ_donor_vs_organ_donor	main	COPD	organ_donor	Control	organ_donor	5	7	no	
+Rustam2023_od	Rustam2023	distal_airway	organ_donor_vs_organ_donor	main	COPD, organ donor lungs	organ_donor	Control	organ_donor	3	9	no	the 2 explant cases are below 3 donors and not analysed
+Liegeois2022	Liegeois2022	bal	bronchoscopy	main	COPD	bronchoscopy	Control	bronchoscopy	3	6	no	
+Heo2025	Heo2025	blood	venipuncture	main	COPD	venipuncture	Control	venipuncture	8	7	no	
+Jimenez2026	Jimenez2026	blood	venipuncture	main	COPD	venipuncture	Control	venipuncture	12	4	no	
+Zhang2025_g4_ua	Zhang2025	parenchyma	severe_vs_resection_controls	direct	COPD GOLD 4	lvrs_or_explant	UA controls	resection	8	18	yes	direct estimate of severe disease; in no meta-analysis
+Villasenor2023_ctrl	Villasenor2023	parenchyma	source_effect	source_effect	Resection controls	resection	Organ donor controls	organ_donor	6	4	no	tissue source effect between controls
+Zhang2025_ua_dnaz	Zhang2025	parenchyma	source_effect	source_effect	UA controls	resection	DNAZ controls	organ_donor	18	5	yes	tissue source effect between controls
+Li2023_g2g1	Li2023	parenchyma	gold2_vs_gold1	between_cases	COPD GOLD 2	resection	COPD GOLD 1	resection	4	4	no	
+Watanabe2022_g2g1	Watanabe2022	parenchyma	gold2_vs_gold1	between_cases	COPD GOLD 2	resection	COPD GOLD 1	resection	3	6	no	
+Zhang2025_g2g1	Zhang2025	parenchyma	gold2_vs_gold1	between_cases	COPD GOLD 2	resection	COPD GOLD 1	resection	10	7	yes	
+Zhang2025_g2g1_ua	Zhang2025	parenchyma	gold2_vs_gold1	sensitivity	COPD GOLD 2, UA prefix	resection	COPD GOLD 1	resection	9	7	yes	sensitivity of Zhang2025_g2g1 without copd1 (COPD prefix)
+Zhang2025_g4_g12	Zhang2025	parenchyma	gold4_vs_gold12	between_cases	COPD GOLD 4	lvrs_or_explant	COPD GOLD 1-2	resection	8	17	yes	

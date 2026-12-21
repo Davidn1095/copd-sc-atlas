@@ -1,0 +1,31 @@
+sample_id	condition	tissue	region_free_text	donor_id	sex	n_cells
+N1_pre-T	healthy	pre_terminal	distal pre-terminal airways	N1	male	1080
+N1_T	healthy	terminal	terminal bronchoalveolar	N1	male	777
+N11_pre-T-A	healthy	pre_terminal	distal pre-terminal airways	N11	male	1361
+N11_pre-T-B	healthy	pre_terminal	distal pre-terminal airways	N11	male	1375
+N11_T	healthy	terminal	terminal bronchoalveolar	N11	male	2192
+N2_P	healthy	proximal	proximal airways	N2	male	1627
+N2_pre-T	healthy	pre_terminal	distal pre-terminal airways	N2	male	2779
+N2_T	healthy	terminal	terminal bronchoalveolar	N2	male	2508
+C1_COPD	copd	pre_terminal	distal pre-terminal airways	C1	female	5519
+C2_COPD	copd	pre_terminal	distal pre-terminal airways	C2	female	3599
+N3_pre-T	healthy	pre_terminal	distal pre-terminal airways	N3	male	4782
+N4_P	healthy	proximal	proximal airways	N4	male	3687
+N4_pre-T	healthy	pre_terminal	distal pre-terminal airways	N4	male	2550
+N4_T	healthy	terminal	terminal bronchoalveolar	N4	male	3486
+N5_pre-T	healthy	pre_terminal	distal pre-terminal airways	N5	female	5936
+C3_COPD	copd	pre_terminal	distal pre-terminal airways	C3	male	3987
+N6_P	healthy	proximal	proximal airways	N6	female	5958
+N6_pre-T	healthy	pre_terminal	distal pre-terminal airways	N6	female	8481
+N6_T	healthy	terminal	terminal bronchoalveolar	N6	female	6096
+N7_pre-T	healthy	pre_terminal	distal pre-terminal airways	N7	male	3334
+N8_P	healthy	proximal	proximal airways	N8	male	4552
+N8_pre-T	healthy	pre_terminal	distal pre-terminal airways	N8	male	4859
+N8_T	healthy	terminal	terminal bronchoalveolar	N8	male	6364
+N9_pre-T	healthy	pre_terminal	distal pre-terminal airways	N9	female	5037
+N10_P	healthy	proximal	proximal airways	N10	male	5320
+N10_pre-T	healthy	pre_terminal	distal pre-terminal airways	N10	male	4637
+N10_T	healthy	terminal	terminal bronchoalveolar	N10	male	4112
+C4_COPD	copd	pre_terminal	distal pre-terminal airways	C4	female	1943
+N12_pre-T	healthy	pre_terminal	distal pre-terminal airways	N12	female	3853
+C5_COPD	copd	pre_terminal	distal pre-terminal airways	C5	male	3997

@@ -1,0 +1,20 @@
+# Cohorts of the pipeline: the 14 COPD rows of results/analysis_set.tsv. tissue: the integration group (parenchyma, blood,
+# distal_airway, bal). doublets: single = one donor per library (DecontX and scDblFinder per library); pooled_cleared = a library
+# pooling several donors whose cross-donor doublets were removed by demultiplexing (DecontX per library, scDblFinder at the
+# within-donor rate); removed_by_authors = no DecontX or scDblFinder (supported by step 01, used by no cohort). 00_inputs.py stops if
+# a 'single' library holds more than one donor. accession: the cohort's repository accession, as in data/curated/cohorts.tsv.
+dataset	accession	tissue	doublets	label
+Zhang2025	GEO GSE302339	parenchyma	single	Zhang2025
+Adams2020	GEO GSE136831	parenchyma	single	Adams2020
+Lv2026	GEO GSE279570	parenchyma	single	Lv2026
+Villasenor2023	Zenodo 8393742	parenchyma	single	Villasenor2023
+Li2023	GEO GSE227691	parenchyma	single	Li2023
+Kaur2026	GEO GSE304561	parenchyma	single	Kaur2026
+Watanabe2022	GEO GSE173896	parenchyma	single	Watanabe2022
+Bui2021	GEO GSE196341 and GSE227136	parenchyma	single	Bui2021
+Huang2022	GEO GSE171541	parenchyma	single	Huang2022
+Wang2023	GEO GSE196638	parenchyma	single	Wang2023
+Rustam2023	CELLxGENE collection 4f30b962-d49b-4624-a233-64f048cf8632	distal_airway	single	Rustam2023
+Liegeois2022	GEO GSE183974	bal	single	Liegeois2022
+Jimenez2026	GEO GSE248688	blood	pooled_cleared	Jimenez2026
+Heo2025	GEO GSE249584	blood	single	Heo2025

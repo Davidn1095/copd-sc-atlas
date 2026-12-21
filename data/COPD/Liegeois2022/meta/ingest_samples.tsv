@@ -1,0 +1,15 @@
+# Liegeois 2022 (GSE183974; PMC9348561): bronchoalveolar lavage by bronchoscopy from living, consenting subjects. One row per
+# sample (= donor). GROUP LABELS: GEO's `disease state` field is inconsistent; status is GEO's `patient status`, which agrees with
+# paper Table 1 (matched by age and sex; the three COPD donors 63M GOLD III, 60M GOLD II, 65M GOLD II) and with the authors'
+# per-cell metadata. Cohort: 3 COPD v 6 controls (3 never-smokers, 3 smokers without COPD).
+# Read by pipeline_py/00_inputs.py (row Liegeois2022 of scripts/reference/ingest_cohorts.tsv). Key (first column): the library. Joined onto the cells by the columns that scripts/reference/ingest_cohorts.tsv names; values are text (NA = missing).
+gsm	donor_id	stem	status	age	sex	gold	condition	control_quality	tissue	compartment	control_source	dataset_id
+GSM5575227	Hum3	NGS19_I415_Dim_LBA_Hum3	Healthy no smoker	60	F	NA	healthy	never_smoker	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575228	Hum4	NGS19_I679_Dim_LBA_Hum4	Healthy smoker	56	F	NA	healthy	smoker	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575229	Hum5	NGS19_J028_Dim_LBA_Hum5	Healthy smoker	56	M	NA	healthy	smoker	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575230	Hum7	NGS19_J141_Dim_LBA_Hum7	Healthy smoker	40	M	NA	healthy	smoker	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575231	Hum8	NGS19_J142_Dim_LBA_Hum8	Healthy no smoker	56	M	NA	healthy	never_smoker	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575232	Hum9	NGS19_J263_Dim_LBA_Hum9	COPD	63	M	III	copd	NA	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575233	Hum10	NGS19_J264_Dim_LBA_Hum10	Healthy no smoker	56	M	NA	healthy	never_smoker	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575234	Hum11	NGS19_K359_Dim_LBA_Hum11	COPD	60	M	II	copd	NA	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022
+GSM5575235	Hum12	NGS19_K360_Dim_LBA_Hum12	COPD	65	M	II	copd	NA	balf	balf	bronchoscopy, living consenting subjects; NOT organ donor	Liegeois2022

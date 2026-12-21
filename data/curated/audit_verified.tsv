@@ -1,0 +1,449 @@
+record_id	study	variable	level	status	reason	stored_level	second_level	second_note
+PMID:32832599	Adams 2020 Sci Adv	DE unit	donor as the unit	verified		donor as the unit	donor as the unit	Data S9 caption: Results of Wilcoxon rank-sum test of average per subject gene expression, within each cell type comparing COPD to control
+PMID:32832599	Adams 2020 Sci Adv	DE covariates	no	verified		no	no	Wilcoxon rank-sum on per-subject averages, no model terms stated
+PMID:32832599	Adams 2020 Sci Adv	Multiple testing	adjusted	verified		adjusted	adjusted	Data S9 reports FDR and Bonferroni columns for the COPD v control table
+PMID:32832599	Adams 2020 Sci Adv	Age	reported	verified		reported	reported	per donor; also GEO sample field age
+PMID:32832599	Adams 2020 Sci Adv	Sex	reported	verified		reported	reported	per donor; also GEO sample field Sex
+PMID:32832599	Adams 2020 Sci Adv	GOLD grade	not found	verified		not found	not found	No GOLD grade or spirometry for the COPD donors in any source
+PMID:32832599	Adams 2020 Sci Adv	Smoking	reported	verified		reported	reported	ever/never for both groups
+PMID:32832599	Adams 2020 Sci Adv	Raw reads	open	verified		open	open	SRA runs released 2022 (after publication) but open
+PMID:32832599	Adams 2020 Sci Adv	Processed data	public	verified		public	public	also per-library .rds in RAW.tar
+PMID:32832599	Adams 2020 Sci Adv	Age per donor	available	verified		available	available	
+PMID:32832599	Adams 2020 Sci Adv	Sex per donor	available	verified		available	available	
+PMID:32832599	Adams 2020 Sci Adv	Smoking per donor	available	verified		available	available	
+PMID:32832599	Adams 2020 Sci Adv	GOLD per donor	not available	verified		not available	not available	No GOLD grade or spirometry per donor
+PMID:32832599	Adams 2020 Sci Adv	Code	not public	verified		not public	not public	Only third-party tools (scVI, pySCENIC GitHub) and the IPFCellAtlas.com viewer are named; no analysis code repository
+PMID:33106805	Bui 2021 Nat Commun	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	COPD v control: Seurat FindMarkers negbinom on cells, no donor term; code 2021_COVID19_ILD_Supplemental_figures.R line 863 copd_control_at2 <- FindMarkers(at2, ident.1 = "COPD", ident.2 = "Control", group.by = "Diagnosis2", test.use = "negbinom", latent.vars = c("dataset","Age","Ethnicity","Smoking_status"))
+PMID:33106805	Bui 2021 Nat Commun	DE covariates	yes	verified		yes	yes	
+PMID:33106805	Bui 2021 Nat Commun	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:33106805	Bui 2021 Nat Commun	Age	reported	verified		reported	reported	group summary over all donors analysed (own 39 unpublished plus reused datasets); per donor in figshare 16786072
+PMID:33106805	Bui 2021 Nat Commun	Sex	reported	verified		reported	reported	
+PMID:33106805	Bui 2021 Nat Commun	GOLD grade	not found	verified		not found	not found	No GOLD grade or spirometry in article, supplements, repo or metadata file
+PMID:33106805	Bui 2021 Nat Commun	Smoking	reported	verified		reported	reported	
+PMID:33106805	Bui 2021 Nat Commun	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	Own 39 unpublished VUMC/TGen samples: The unpublished data from VUMC/TGen (39 samples) are included in the supplementary data (Supplementary Dataset 1) as a count matrix; no read archive named. Later GEO deposits (GSE196341, GSE227136) are not named by the article
+PMID:33106805	Bui 2021 Nat Commun	Processed data	public	verified		public	public	Group labels via the annotated figshare object and ILD_meta.data / Sample_metadata files linked from the code repository; Supplementary Data 1 alone may carry no group labels (not opened: count matrix). If deposits reached only through the code repository do not count, the level would be partial
+PMID:33106805	Bui 2021 Nat Commun	Age per donor	available	verified		available	available	Reached through the code repository; not in the article or supplements
+PMID:33106805	Bui 2021 Nat Commun	Sex per donor	available	verified		available	available	
+PMID:33106805	Bui 2021 Nat Commun	Smoking per donor	available	verified		available	available	
+PMID:33106805	Bui 2021 Nat Commun	GOLD per donor	not available	verified		not available	not available	Metadata file has no GOLD or spirometry column
+PMID:33106805	Bui 2021 Nat Commun	Code	public, with the DE step	verified		public, with the DE step	public, with the DE step	
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	DE unit	no DE test	verified		no DE test	no DE test	Only cluster markers among four k-means clusters of KRT5+ cells (Fig. 4F, Table E5 Gene expression of top variable genes in clusters 1-4), pseudotime and GO of cluster 4 v cluster 1; no per-gene COPD v control test reported
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	DE covariates	no DE test	verified		no DE test	no DE test	
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Multiple testing	no DE test	verified		no DE test	no DE test	
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Age	not found	corrected	Table E1 covers all tissue donors and does not identify the 7 sequenced ones	reported	not found	Table E1 (Tissue donor information) lists 12 healthy and 8 COPD tissue donors (averages 41.50 and 62,875) but does not mark which were sequenced (4 healthy nonsmokers, 3 GOLD IV); values for the sequenced donors not identifiable
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Sex	not found	corrected	as Age	reported	not found	Table E1 covers all tissue donors without marking the sequenced ones (see Age)
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	GOLD grade	reported	verified		reported	reported	single grade stated for all COPD donors
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Smoking	not found	corrected	smoking given for the control group only (nonsmokers); the sequenced COPD donors are not identifiable	reported	not found	Given for the control group only (nonsmokers); smoking of the three sequenced COPD donors not identifiable in Table E1
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Raw reads	controlled access or deposited, not released	set by the authors	an accession exists (GSE158942, PRJNA667065) and the reads are withheld (GDPR)	not deposited or on request	controlled access or not released	Accessions exist (GSE158942, BioSamples SAMN16351955-59) but no reads released
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Processed data	partial	verified		partial	partial	Two healthy GSMs for four healthy donors and COPD donors pooled in one column; dataset declared incomplete
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Age per donor	not available	verified		not available	not available	Table E1 per donor but without identifiers linking to the sequenced samples; GEO records have no age
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Sex per donor	not available	verified		not available	not available	as Age per donor
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Smoking per donor	not available	verified		not available	not available	as Age per donor
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	GOLD per donor	available	verified		available	available	
+PMID:33789072	Wijk 2021 Am J Respir Cell Mol Biol	Code	not public	verified		not public	not public	Only Seurat, slingshot and souporcell (third-party) URLs given; no analysis code named
+PMID:33823868	Li 2021 Respir Res	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Additional file 2 Table S2 has Seurat FindMarkers columns (p_val avg_logFC pct.1 pct.2 p_val_adj) per cluster
+PMID:33823868	Li 2021 Respir Res	DE covariates	no	verified		no	no	Wilcoxon on cells, no covariates
+PMID:33823868	Li 2021 Respir Res	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:33823868	Li 2021 Respir Res	Age	reported	verified		reported	reported	
+PMID:33823868	Li 2021 Respir Res	Sex	reported	verified		reported	reported	
+PMID:33823868	Li 2021 Respir Res	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	scRNA donors described only as severe COPD with FEV1/FVC and FEV1% per donor (spirometry without grade); GOLD stages appear only for the immunoblot and LTRC cohorts (Table 2, Fig. 2)
+PMID:33823868	Li 2021 Respir Res	Smoking	reported	verified		reported	reported	
+PMID:33823868	Li 2021 Respir Res	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	GEO GSE167295 (SRA SRP307609) cites this PMID but the article does not name or link it; controls there are from GSE128033
+PMID:33823868	Li 2021 Respir Res	Processed data	not public	verified		not public	not public	No deposit named; additional files hold DE tables only. GSE167295 exists but is not named by the article
+PMID:33823868	Li 2021 Respir Res	Age per donor	available	verified		available	available	
+PMID:33823868	Li 2021 Respir Res	Sex per donor	available	verified		available	available	
+PMID:33823868	Li 2021 Respir Res	Smoking per donor	available	verified		available	available	
+PMID:33823868	Li 2021 Respir Res	GOLD per donor	available	verified		available	available	spirometry per donor, no grade
+PMID:33823868	Li 2021 Respir Res	Code	not public	verified		not public	not public	No code repository named
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	DE unit	no DE test	verified		no DE test	no DE test	scRNA-seq: cluster markers (FindMarkers ident.1 = cluster, only.pos), cluster proportions by group; bulk DESeq2 compares AM subsets and monocytes, not COPD v control; code has no FindMarkers by group
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	DE covariates	no DE test	verified		no DE test	no DE test	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Multiple testing	no DE test	verified		no DE test	no DE test	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Age	reported	verified		reported	reported	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Sex	reported	verified		reported	reported	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	GOLD grade	reported	verified		reported	reported	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Smoking	reported	verified		reported	reported	controls: 3 healthy nonsmokers and 3 smokers without COPD
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Raw reads	open	verified		open	open	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Processed data	public	verified		public	public	GEO field disease state is inconsistent with patient status (e.g. Hum4 Healthy smoker / COPD); patient status matches Table 1
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Age per donor	available	verified		available	available	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Sex per donor	available	verified		available	available	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Smoking per donor	available	verified		available	available	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	GOLD per donor	available	verified		available	available	
+PMID:35522264	Liégeois 2022 Am J Respir Cell Mol Biol	Code	public, without the DE step	verified		public, without the DE step	public, without the DE step	no COPD v control test (no DE test)
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Fig. 2D legend: PIGR expression in COPD explants and organ donors ... *P < 0.001 and **P < 0.0001 (negative binomial regression); FindMarkers on cells, no donor term
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	DE covariates	no	verified		no	no	Habermann main analysis has no latent variables (latent.vars only in a robustness check); none stated by Blackburn
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Multiple testing	adjusted	verified		adjusted	adjusted	Blackburn Fig. 2D legend gives *P < 0.001 and **P < 0.0001 without saying adjusted; correction comes only from the cited method
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Age	reported	verified		reported	reported	controls: 2 Unknown
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Sex	reported	verified		reported	reported	controls: 3 Unknown
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	COPD scRNA-seq donors described by FEV1/FVC, FEV1, FVC, TLC, DLCO group summaries only; no GOLD grade
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Smoking	reported	verified		reported	reported	
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Raw reads	open	verified		open	open	Study sequenced the COPD donors; controls reused from GSE135893 (Habermann 2020)
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Processed data	public	verified		public	public	All donors the study sequenced are COPD; controls available as published in GSE135893 (named via Habermann)
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Age per donor	not available	verified		not available	not available	Table E1 gives group summaries; GEO records have no age
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Sex per donor	not available	verified		not available	not available	Group counts only
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Smoking per donor	not available	verified		not available	not available	Group summaries only
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	GOLD per donor	not available	verified		not available	not available	Spirometry as group summaries only
+PMID:35687143	Blackburn 2022 Am J Respir Cell Mol Biol	Code	public, without the DE step	verified		public, without the DE step	public, without the DE step	copd_dataset_integration.R integrates data and plots VlnPlot(copd_control_epi, features = c('PIGR'), split.by = 'diagnosis'); no FindMarkers COPD v control
+PMID:35979364	Baßler 2022 Front Immunol	DE unit	donor as the unit	verified		donor as the unit	donor as the unit	Per macrophage state COPD vs control test; significance from an exact permutation of patient labels, so donors are the units of inference (cell-level Wilcoxon only builds the per-pair statistic). Method implemented in Zenodo 10.5281/zenodo.3717776 de_analysis.py. Not a pseudobulk or mixed model in the strict sense; classified donor as the unit because the null is generated by reshuffling donors.
+PMID:35979364	Baßler 2022 Front Immunol	DE covariates	no	verified		no	no	Rank-based permutation test with group label only; no age, sex, smoking or batch terms.
+PMID:35979364	Baßler 2022 Front Immunol	Multiple testing	nominal p only	verified		nominal p only	nominal p only	Selection by statistic cutoff plus top-300 ranking by unadjusted permutation p; Table S5 reports only unadjusted p-values. The g:SCS correction applies to GO enrichment, not the gene test.
+PMID:35979364	Baßler 2022 Front Immunol	Age	reported	verified		reported	reported	Per donor ages for all controls and patients, scRNA-seq donors flagged in columns 10X BAL / Seq-Well BAL.
+PMID:35979364	Baßler 2022 Front Immunol	Sex	reported	verified		reported	reported	Per donor.
+PMID:35979364	Baßler 2022 Front Immunol	GOLD grade	reported	verified		reported	reported	Per donor GOLD grade (mostly 2); Methods: focus on GOLD 2 patients.
+PMID:35979364	Baßler 2022 Front Immunol	Smoking	reported	verified		reported	reported	Given per donor for controls and COPD patients.
+PMID:35979364	Baßler 2022 Front Immunol	Raw reads	controlled access or deposited, not released	verified		controlled access or not released	controlled access or not released	Data availability statement names EGAS00001004369 only.
+PMID:35979364	Baßler 2022 Front Immunol	Processed data	not public	verified		not public	not public	Supplementary Figure 7 gives instructions to access the Seq-Well dataset on FASTGenomics, but the link no longer resolves.
+PMID:35979364	Baßler 2022 Front Immunol	Age per donor	available	verified		available	available	Linked to donor IDs (Control n / Patient n) that match Table S3 cell counts per donor.
+PMID:35979364	Baßler 2022 Front Immunol	Sex per donor	available	verified		available	available	
+PMID:35979364	Baßler 2022 Front Immunol	Smoking per donor	available	verified		available	available	
+PMID:35979364	Baßler 2022 Front Immunol	GOLD per donor	available	verified		available	available	
+PMID:35979364	Baßler 2022 Front Immunol	Code	public, with the DE step	verified		public, with the DE step	public, with the DE step	Zenodo record resolves (HTTP 200, open access). FASTGenomics analysis scripts link is dead. GitHub kebass/scCOPD is not named in the article and was not used.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	DE unit	no DE test	verified		no DE test	no DE test	COPD vs control comparisons are cell proportions, closeness centrality, violin plots, CCI scores and immunostaining; FDR<0.01 genes are along pseudotime; no per-gene COPD vs control test.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	DE covariates	no DE test	verified		no DE test	no DE test	
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Multiple testing	no DE test	verified		no DE test	no DE test	
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Age	reported	verified		reported	reported	Per donor for all 16 sequenced donors.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Sex	reported	verified		reported	reported	
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	Spirometry (FEV1/FVC, FEV1, %FEV1) per donor but no GOLD grade.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Smoking	reported	verified		reported	reported	Groups are COPD, smokers without COPD and never-smokers; pack-years per donor.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Raw reads	open	verified		open	open	All 16 donors.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Processed data	partial	set by the authors	GEO: per-sample matrices for 10 donors (JK03-JK12, GSE173896_RAW.tar); GSE173896_COPD.rds.gz (12 GB, 2021) holds 12 samples JK01-JK12 (cell suffixes 1-12) and none of the 6 donors added in 2023 (JK22_19 to JK22_29, suffixes 14-19 in GSE173896_COPD_meta_new.xlsx); GSE173896_Arzamasov_raw_count_matrix.txt.gz is an unrelated bacterial count table (Glc, Lac, LNT, XGL columns). 10 of 16 donors	public	partial	Counts with disease labels for 10 of 16 donors; the 6 donors added in 2023 have cell metadata but no counts.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Age per donor	available	verified		available	available	
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Sex per donor	available	verified		available	available	
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Smoking per donor	available	verified		available	available	
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	GOLD per donor	available	verified		available	available	Spirometry per donor counts under the rule; no GOLD grade itself.
+PMID:36108172	Watanabe 2022 Am J Respir Cell Mol Biol	Code	public, without the DE step	verified		public, without the DE step	public, without the DE step	No DE test in the study; repository has COPD.R, Monocle.R, CCI.R etc.
+PMID:36127695	Pei 2022 Respir Res	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	One donor per group, so the only possible replicates are cells; the test itself is not named (Methods state only Seurat 3.0.2 and marker criteria). A strict reading that requires the test to be named would give not determined.
+PMID:36127695	Pei 2022 Respir Res	DE covariates	no	verified		no	no	No model or covariates stated; one donor per group.
+PMID:36127695	Pei 2022 Respir Res	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:36127695	Pei 2022 Respir Res	Age	reported	verified		reported	reported	scRNA-seq donors Dis6 (70) and Con4 (47).
+PMID:36127695	Pei 2022 Respir Res	Sex	reported	verified		reported	reported	Dis6 Male, Con4 Male.
+PMID:36127695	Pei 2022 Respir Res	GOLD grade	not found	corrected	the grades of Table 1 belong to exosome-only donors; blank for Dis6, the only sequenced COPD donor	reported	not found	GOLD given for Dis1-Dis5 (exosome-only donors) but blank for Dis6, the only COPD donor sequenced by scRNA-seq.
+PMID:36127695	Pei 2022 Respir Res	Smoking	reported	verified		reported	reported	Dis6 Yes, Con4 None.
+PMID:36127695	Pei 2022 Respir Res	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	
+PMID:36127695	Pei 2022 Respir Res	Processed data	not public	verified		not public	not public	
+PMID:36127695	Pei 2022 Respir Res	Age per donor	available	verified		available	available	
+PMID:36127695	Pei 2022 Respir Res	Sex per donor	available	verified		available	available	
+PMID:36127695	Pei 2022 Respir Res	Smoking per donor	available	verified		available	available	
+PMID:36127695	Pei 2022 Respir Res	GOLD per donor	not available	verified		not available	not available	No grade or spirometry for Dis6.
+PMID:36127695	Pei 2022 Respir Res	Code	not public	verified		not public	not public	No code named or linked.
+PMID:36539833	Huang 2022 Respir Res	DE unit	donor as the unit	verified		donor as the unit	donor as the unit	MAST with donor random effect fitted on cells; code COPD.R line 231 matches.
+PMID:36539833	Huang 2022 Respir Res	DE covariates	yes	verified		yes	yes	Age and smoking as donor-level covariates plus cell-level terms.
+PMID:36539833	Huang 2022 Respir Res	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:36539833	Huang 2022 Respir Res	Age	reported	verified		reported	reported	
+PMID:36539833	Huang 2022 Respir Res	Sex	reported	verified		reported	reported	All 9 donors male.
+PMID:36539833	Huang 2022 Respir Res	GOLD grade	reported	verified		reported	reported	
+PMID:36539833	Huang 2022 Respir Res	Smoking	reported	verified		reported	reported	
+PMID:36539833	Huang 2022 Respir Res	Raw reads	open	verified		open	open	9 samples, SRX10519326-SRX10519334.
+PMID:36539833	Huang 2022 Respir Res	Processed data	public	verified		public	public	Cell IDs prefixed with sample (copd.o1-3, ctl.o1-3, ctl.y1-3) so groups identifiable; all 9 donors present in cell metadata.
+PMID:36539833	Huang 2022 Respir Res	Age per donor	available	verified		available	available	
+PMID:36539833	Huang 2022 Respir Res	Sex per donor	available	verified		available	available	
+PMID:36539833	Huang 2022 Respir Res	Smoking per donor	available	verified		available	available	
+PMID:36539833	Huang 2022 Respir Res	GOLD per donor	available	verified		available	available	
+PMID:36539833	Huang 2022 Respir Res	Code	public, with the DE step	verified		public, with the DE step	public, with the DE step	
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	DE unit	both	set by the authors	COPD v control results from a donor-level test (method A, per-sample mean, Mann-Whitney, Fig 3C, Table E7) and from a test with cells as replicates (method B, MAST FindMarkers, Fig 3D, Table E8)	donor as the unit	cells as replicates	Two tests. Method B (per group, MAST FindMarkers, cells pooled, FDR) gives the ASE DEGs of Fig 3D/3E and the IFN-gamma signalling result in the abstract, so it decides. Method A (Fig 3C, Table E7) compares per-sample average expression with a two-tailed Mann-Whitney test, donors as units, nominal P<0.05. A supplementary figure legend calls the ASE DEGs a pseudobulk analysis, but the Methods describe MAST FindMarkers and decide.
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	DE covariates	no	verified		no	no	Only the cell-level detection rate term.
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Multiple testing	adjusted	corrected	method B, which sets the DE unit, uses FDR	nominal p only	adjusted	Method A (Fig 3C) uses nominal P<0.05.
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Age	reported	verified		reported	reported	
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Sex	reported	verified		reported	reported	
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	GOLD grade	not found	set by the authors	GOLD IV only for the 2 explant donors, none for the 3 organ-donor cases: not given for the whole COPD group	reported	not found	GOLD IV applies only to the explant donors (C4, C5 marked Explant in Table E1); the three COPD organ donors C1-C3 have no grade, so no grade covers all COPD scRNA-seq donors.
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Smoking	reported	verified		reported	reported	
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	CELLxGENE collection 4f30b962 cites the article DOI (115,788 cells, 17 donors, COPD and normal) but the article does not name it, so it does not count under the rules; CELLxGENE holds processed data, not reads.
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Processed data	not public	verified		not public	not public	If the uncited CELLxGENE collection 4f30b962 (DOI 10.1164/rccm.202207-1384OC, 17 donors, disease labels) were counted the level would be public.
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Age per donor	available	verified		available	available	
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Sex per donor	available	verified		available	available	
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Smoking per donor	available	verified		available	available	
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	GOLD per donor	not available	verified		not available	not available	Only the group statement that explants were GOLD IV; no per donor grade or spirometry.
+PMID:36796082	Rustam 2023 Am J Respir Crit Care Med	Code	not public	verified		not public	not public	nyuhuyang GitHub repositories seen in the folder are not named by the article.
+PMID:36822205	Wang 2023 Immunity	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Main COPD v control result is DEG analysis of TRLs in emphysema vs control lungs (Fig 1F-G, S1H-I, Supplementary Table 2), 3 v 3 donors. MAST run in Seurat v3 with FindMarkers-style output (pct.1, pct.2, p_val_adj), no donor random effect or donor term stated, so cells are the observations
+PMID:36822205	Wang 2023 Immunity	DE covariates	no	verified		no	no	No latent variable or donor-level covariate stated for the MAST test
+PMID:36822205	Wang 2023 Immunity	Multiple testing	adjusted	verified		adjusted	adjusted	Supplementary Table 2 lists 964 genes with maximum p_val_adj 0.0501, i.e. filtered on Seurat Bonferroni-adjusted p
+PMID:36822205	Wang 2023 Immunity	Age	reported	verified		reported	reported	Per donor for 3 control and 3 emphysema donors
+PMID:36822205	Wang 2023 Immunity	Sex	reported	verified		reported	reported	Per donor; controls M, M, F; emphysema F, F, F
+PMID:36822205	Wang 2023 Immunity	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	COPD donors described as transplant patients 'with radiographic evidence of severe emphysema'; FEV1/%Predicted per donor (14-18%) given without a GOLD grade
+PMID:36822205	Wang 2023 Immunity	Smoking	not found	verified		not found	not found	Supplementary Table 1 columns are Age, Sex, FEV1/%Predicted, inhaled and oral steroid, respiratory infection; no smoking status for either group
+PMID:36822205	Wang 2023 Immunity	Raw reads	open	verified		open	open	
+PMID:36822205	Wang 2023 Immunity	Processed data	public	verified		public	public	All 6 donors with group labels in GEO and in the CELLxGENE annotated objects linked in the article
+PMID:36822205	Wang 2023 Immunity	Age per donor	available	verified		available	available	Table donor labels (Control 1, Emphysema 1) are not explicitly mapped to GEO sample names (NL_1, TXP24)
+PMID:36822205	Wang 2023 Immunity	Sex per donor	available	verified		available	available	
+PMID:36822205	Wang 2023 Immunity	Smoking per donor	not available	verified		not available	not available	
+PMID:36822205	Wang 2023 Immunity	GOLD per donor	available	verified		available	available	Spirometry per COPD donor, no GOLD grade; blank for controls
+PMID:36822205	Wang 2023 Immunity	Code	not public	verified		not public	not public	Data and Code Availability names GEO accessions and the CELLxGENE browser only; no analysis code named or linked
+PMID:37215140	Li 2023 Front Immunol	DE unit	not determined	verified		not determined	not determined	A COPD v smokers-without-COPD per-gene result is reported, but the Methods give only a marker criterion (>2.5-fold vs other clusters) and say the analysis was performed by Novogene; neither test nor replicates are named; no code
+PMID:37215140	Li 2023 Front Immunol	DE covariates	no	verified		no	no	No DE model stated. Methods mention regression of total read count, original sample identity and mitochondrial read count at normalisation, which is not a stated covariate of the DE test
+PMID:37215140	Li 2023 Front Immunol	Multiple testing	not found	verified		not found	not found	No p-value type or threshold given for the scRNA-seq DE genes. 'A level of p<0.05 was accepted as significant' in Statistical analysis refers to the SPSS/Prism experimental analyses
+PMID:37215140	Li 2023 Front Immunol	Age	reported	verified		reported	reported	Per donor and per group for smokers without COPD (n=4), COPD I (n=4) and COPD II (n=4)
+PMID:37215140	Li 2023 Front Immunol	Sex	reported	verified		reported	reported	All 12 donors male
+PMID:37215140	Li 2023 Front Immunol	GOLD grade	reported	verified		reported	reported	
+PMID:37215140	Li 2023 Front Immunol	Smoking	reported	verified		reported	reported	Pack-years for both groups
+PMID:37215140	Li 2023 Front Immunol	Raw reads	open	verified		open	open	
+PMID:37215140	Li 2023 Front Immunol	Processed data	partial	corrected	one combined matrix with barcode suffixes -1 to -12 not mapped to samples: no group labels	public	partial	Only a combined unfiltered matrix is deposited (8,847,360 barcodes with suffixes -1 to -12); per-sample files are filtered barcode lists without suffix. The mapping of suffixes to samples, and so to the COPD and control groups, is not stated
+PMID:37215140	Li 2023 Front Immunol	Age per donor	available	verified		available	available	Table S1 indices (C1-S4) are not explicitly mapped to GEO sample titles (wo COPD 1 ... moderate COPD 4)
+PMID:37215140	Li 2023 Front Immunol	Sex per donor	available	verified		available	available	
+PMID:37215140	Li 2023 Front Immunol	Smoking per donor	available	verified		available	available	
+PMID:37215140	Li 2023 Front Immunol	GOLD per donor	available	verified		available	available	
+PMID:37215140	Li 2023 Front Immunol	Code	not public	verified		not public	not public	No code named or linked; analysis performed by Novogene
+PMID:37243592	Kapellos 2023 Cell Rep	DE unit	donor as the unit	verified		donor as the unit	donor as the unit	Main result (abstract, Fig 2H-L, Table S3) is blood neutrophil DE between 6 control and 7-8 COPD patients; samples are compared pairwise and significance is from permuting patient labels. Other tests: Fig 2B/Table S2 sheet 'COPDvsControl_all cells' for all immune cell types has Seurat FindMarkers output (p_val, pct.1, pct.2, p_val_adj), cells as replicates, not described in Methods; Fig 3E Ab-seq protein markers by MAST; BALF neutrophils (Table S5, mmc6) use the distribution-free method
+PMID:37243592	Kapellos 2023 Cell Rep	DE covariates	no	verified		no	no	Non-parametric permutation test with no covariates; mixed models adjusted for age, sex and ICS apply only to state-abundance correlations (Fig 7E)
+PMID:37243592	Kapellos 2023 Cell Rep	Multiple testing	nominal p only	verified		nominal p only	nominal p only	Genes listed at unadjusted permutation p < 0.05; no adjusted column and no correction stated in Methods or legends
+PMID:37243592	Kapellos 2023 Cell Rep	Age	reported	verified		reported	reported	Per patient in 5-year bands for 6 controls and 8 COPD
+PMID:37243592	Kapellos 2023 Cell Rep	Sex	reported	verified		reported	reported	
+PMID:37243592	Kapellos 2023 Cell Rep	GOLD grade	reported	verified		reported	reported	Table S1 lists GOLD2 for 7 and GOLD1 for patient 155
+PMID:37243592	Kapellos 2023 Cell Rep	Smoking	reported	verified		reported	reported	Smoking status (N/ex/Y) and pack-years for both groups
+PMID:37243592	Kapellos 2023 Cell Rep	Raw reads	controlled access or deposited, not released	verified		controlled access or not released	controlled access or not released	EGA controlled access
+PMID:37243592	Kapellos 2023 Cell Rep	Processed data	not public	verified		not public	not public	Only raw human data on EGA; GEO GSE205078 is murine; no human counts or object deposited
+PMID:37243592	Kapellos 2023 Cell Rep	Age per donor	available	verified		available	available	Age as 5-year band per patient number
+PMID:37243592	Kapellos 2023 Cell Rep	Sex per donor	available	verified		available	available	
+PMID:37243592	Kapellos 2023 Cell Rep	Smoking per donor	available	verified		available	available	
+PMID:37243592	Kapellos 2023 Cell Rep	GOLD per donor	available	verified		available	available	
+PMID:37243592	Kapellos 2023 Cell Rep	Code	not public	verified		not public	not public	The URL redirects to the company homepage https://www.fastgenomics.org/ (2026-11-26); no project, accession or code link given, so the location does not resolve to code
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	DE unit	no DE test	set by the authors	FindMarkers across conditions is run only as input to NicheNet; no per-gene COPD v control result is reported	cells as replicates	no DE test	Supplement Methods say 'Marker genes and differentially expressed genes across disease conditions were identified using the FindMarker function', but no per-gene COPD v control result is reported. Reported analyses are CD8+ cluster vs other CD8+ T cells (Fig 2C, E5, Table E3), differential abundance (scCODA, miloR), CellChat/NicheNet, GSVA scores in LTRC bulk RNA-seq, and pseudobulk cluster markers in the human-mouse comparison (Fig 6B)
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	DE covariates	no DE test	set by the authors	follows the DE unit	no	no DE test	
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Multiple testing	no DE test	set by the authors	follows the DE unit	adjusted	no DE test	
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Age	reported	verified		reported	reported	Group summaries for control and mild-moderate COPD; donors and end-stage COPD not in Table 1
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Sex	reported	verified		reported	reported	Percent female with group n (6, 5, 5)
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	GOLD grade	reported	verified		reported	reported	
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Smoking	reported	verified		reported	reported	
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	No accession named; Zenodo holds only one processed RDS file; no GEO series linked to the PMID
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Processed data	public	verified		public	public	Zenodo record described as 'scRNA-seq dataset from the paper'; the 3.3 GB object was not downloaded, so per-donor content and disease labels were not opened
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Age per donor	not available	verified		not available	not available	Age only as group mean ± SD in Table 1; Table E2 (donor_id, donor_QC) has no age
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Sex per donor	not available	verified		not available	not available	Sex only as % female per group
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Smoking per donor	not available	set by the authors	per-donor smoking given for the controls only	available	not available	Table E2 donor_QC column 'info' gives never_smoker/smoker/distant_smoker for controls only; no per-donor smoking for COPD donors
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	GOLD per donor	available	verified		available	available	GOLD_I or GOLD_II for each of 5 mild-moderate COPD donors; end-stage COPD labelled end_stage
+PMID:37756440	Villaseñor-Altamirano 2023 Am J Respir Crit Care Med	Code	not public	verified		not public	not public	No repository named or linked
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	DE unit	no DE test	verified		no DE test	no DE test	scRNA-seq of pulmonary arteries from PH-COPD (n = 1) and donors (n = 3) is shown only as dot plots and UMAPs (Fig 3C, Fig S2); Supplementary Tables 1-2 are Pearson correlations of COL1A1/COL1A2 with proteoglycan genes within each disease; statistical tests concern qPCR, IHC and ELISA
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	DE covariates	no DE test	verified		no DE test	no DE test	
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Multiple testing	no DE test	verified		no DE test	no DE test	
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Age	not found	corrected	only the controls are described (cited Crnkovic 2022); the PH-COPD patient is not	reported	not found	Table 1 describes primary cell donors and Table 4 the ELISA plasma cohort (Control n = 21, PH-COPD n = 20), not the sequenced donors; GEO sample records give disease state only and contain no COPD sample
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Sex	not found	corrected	as Age	reported	not found	Table 1 describes primary cell donors and Table 4 the ELISA plasma cohort (Control n = 21, PH-COPD n = 20), not the sequenced donors; GEO sample records give disease state only and contain no COPD sample
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	GOLD grade	not found	verified		not found	not found	Table 1 describes primary cell donors and Table 4 the ELISA plasma cohort (Control n = 21, PH-COPD n = 20), not the sequenced donors; GEO sample records give disease state only and contain no COPD sample
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Smoking	not found	verified		not found	not found	Table 1 describes primary cell donors and Table 4 the ELISA plasma cohort (Control n = 21, PH-COPD n = 20), not the sequenced donors; GEO sample records give disease state only and contain no COPD sample
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	Control donors are in GEO GSE210248 (previous study, ref 19) and PH-PF in GSE228643, both open; the PH-COPD donor is on request
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Processed data	partial	verified		partial	partial	Control and PH-PF samples public in GEO; the single PH-COPD donor is not deposited
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Age per donor	not available	verified		not available	not available	
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Sex per donor	not available	verified		not available	not available	
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Smoking per donor	not available	verified		not available	not available	
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	GOLD per donor	not available	verified		not available	not available	
+PMID:38771138	Mutgan 2024 Am J Physiol Lung Cell Mol Physiol	Code	not public	verified		not public	not public	No code statement or repository in the article; a GitHub repository (FrancescoValzano/PhD-Project) found in the study folder is not named or linked by the article and is not counted
+PMID:39147413	Hu 2024 Eur Respir J	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Human Methods describe no DE test; the only stated test is the Table S2 header, a Wilcoxon test with cell-level percentages and no donor term (pooled cells per group). Result text: 152 up and 461 down in ATII, figure 1e. Linked GitHub code has no DE step.
+PMID:39147413	Hu 2024 Eur Respir J	DE covariates	no	verified		no	no	Wilcoxon test has no covariates.
+PMID:39147413	Hu 2024 Eur Respir J	Multiple testing	adjusted	corrected	Table S2 reports BH q-values and flags significance at qval < 0.05	nominal p only	adjusted	Figure 1e legend counts DEGs by log2fc and p<0.05 (nominal), but Table S2 reports BH q-values and flags significance by qval<0.05.
+PMID:39147413	Hu 2024 Eur Respir J	Age	reported	verified		reported	reported	Per donor for 4 healthy and 6 COPD.
+PMID:39147413	Hu 2024 Eur Respir J	Sex	reported	verified		reported	reported	Per donor.
+PMID:39147413	Hu 2024 Eur Respir J	GOLD grade	reported	verified		reported	reported	All 6 COPD donors GOLD IV.
+PMID:39147413	Hu 2024 Eur Respir J	Smoking	reported	verified		reported	reported	Controls non-smokers, COPD smokers (one 40yr marijuana smoker).
+PMID:39147413	Hu 2024 Eur Respir J	Raw reads	controlled access or deposited, not released	set by the authors	an accession exists (GSE222374, PRJNA921834) and the reads are withheld for patient privacy	not deposited or on request	controlled access or not released	Accession exists but reads are withheld; no SRA runs. Could also be read as not deposited.
+PMID:39147413	Hu 2024 Eur Respir J	Processed data	public	verified		public	public	GSE222374 holds per-sample h5ad for 6 COPD and 1 control (MK2/LTC2) plus a full annotated h5ad; the other 3 controls are per-sample mtx in GSE190889, the deposit of cited ref 36 (Heinzelmann 2022). All 10 donors with group labels.
+PMID:39147413	Hu 2024 Eur Respir J	Age per donor	available	verified		available	available	
+PMID:39147413	Hu 2024 Eur Respir J	Sex per donor	available	verified		available	available	
+PMID:39147413	Hu 2024 Eur Respir J	Smoking per donor	available	verified		available	available	Also in GitHub Pre-processing/denver_copd_samples.txt column Smoke.
+PMID:39147413	Hu 2024 Eur Respir J	GOLD per donor	available	verified		available	available	
+PMID:39147413	Hu 2024 Eur Respir J	Code	public, without the DE step	verified		public, without the DE step	public, without the DE step	Repo covers preprocessing, QC and ATII subclustering only.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	DE unit	no DE test	verified		no DE test	no DE test	Only COPD v control analysis is CellChat pathway signalling (paired Wilcoxon on pathways, P<0.05) and cell proportions; no per-gene COPD v control test.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	DE covariates	no DE test	verified		no DE test	no DE test	
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Multiple testing	no DE test	verified		no DE test	no DE test	
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Age	reported	verified		reported	reported	Atlas of new COPD samples plus three published datasets; new samples are COPD only.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Sex	reported	verified		reported	reported	
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	Table E1 gives FEV1, FVC, FEV1/FVC, TLC and DLCO summaries only; no GOLD grade.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Smoking	reported	verified		reported	reported	Letter also states all COPD samples were former smokers and controls had mixed smoking status.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Raw reads	open	verified		open	open	Covers the 6 COPD donors the study sequenced.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Processed data	public	verified		public	public	All 6 newly sequenced donors (all COPD) have per-sample counts with group label. The integrated atlas object is available only upon request.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Age per donor	available	verified		available	available	
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Sex per donor	available	verified		available	available	
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Smoking per donor	available	set by the authors	all six sequenced donors stated to be former smokers, so each donor's status is known	available	not available	Only group statements (6 former smokers, mean 40.3 pack-years) and Table E1 summaries; nothing per sample ID.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	GOLD per donor	not available	verified		not available	not available	Spirometry only as group mean (range) in Table E1.
+PMID:39356793	Blackburn 2025 Am J Respir Cell Mol Biol	Code	not public	verified		not public	not public	No study code named or linked; only the CellChat developer page is cited. CellChat objects and atlas Seurat object available upon request.
+PMID:39810158	Heo 2025 BMC Pulm Med	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Wilcoxon on cells pooled by group, no donor term; Table 4 reports pct.1/pct.2 as percentages of cells.
+PMID:39810158	Heo 2025 BMC Pulm Med	DE covariates	no	verified		no	no	
+PMID:39810158	Heo 2025 BMC Pulm Med	Multiple testing	adjusted	corrected	Table 4 reports Bonferroni p_val_adj	nominal p only	adjusted	DEGs are selected by |FC|>=1.2 and nominal p-value < 0.05 (Fig. 6 legend, Table 4 title), but Table 4 reports Bonferroni-adjusted p-values.
+PMID:39810158	Heo 2025 BMC Pulm Med	Age	reported	verified		reported	reported	Group mean (SD).
+PMID:39810158	Heo 2025 BMC Pulm Med	Sex	reported	verified		reported	reported	
+PMID:39810158	Heo 2025 BMC Pulm Med	GOLD grade	reported	verified		reported	reported	
+PMID:39810158	Heo 2025 BMC Pulm Med	Smoking	reported	verified		reported	reported	Text says control had four former and three current smokers, Table 1 says three never-smokers.
+PMID:39810158	Heo 2025 BMC Pulm Med	Raw reads	open	verified		open	open	
+PMID:39810158	Heo 2025 BMC Pulm Med	Processed data	public	verified		public	public	All 15 donors, 8 COPD and 7 control.
+PMID:39810158	Heo 2025 BMC Pulm Med	Age per donor	not available	verified		not available	not available	GEO sample characteristics hold only tissue, cell type, group and treatment.
+PMID:39810158	Heo 2025 BMC Pulm Med	Sex per donor	not available	verified		not available	not available	
+PMID:39810158	Heo 2025 BMC Pulm Med	Smoking per donor	not available	verified		not available	not available	
+PMID:39810158	Heo 2025 BMC Pulm Med	GOLD per donor	not available	verified		not available	not available	GOLD only as counts per stage; spirometry as group means.
+PMID:39810158	Heo 2025 BMC Pulm Med	Code	not public	verified		not public	not public	No code repository named or linked.
+PMID:40589761	Liu 2025 Front Immunol	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Main COPD v HS DE: macrophage subsets, Fig. 6B and Table S9 (pct.1/pct.2 of cells). Wilcoxon on pooled cells, no donor term.
+PMID:40589761	Liu 2025 Front Immunol	DE covariates	no	verified		no	no	
+PMID:40589761	Liu 2025 Front Immunol	Multiple testing	adjusted	corrected	Table S9 header reports p_val_adj, every row below 0.05	nominal p only	adjusted	Methods select DEGs by P value < 0.05 and code filters p_val < 0.05, but Table S9 reports p_val_adj and all 1337 rows have p_val_adj < 0.05; correction method not named. Borderline with nominal p only.
+PMID:40589761	Liu 2025 Front Immunol	Age	reported	verified		reported	reported	
+PMID:40589761	Liu 2025 Front Immunol	Sex	reported	verified		reported	reported	
+PMID:40589761	Liu 2025 Front Immunol	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	Only per-donor FEV1/FVC and FEV1% predicted; diagnosis per GOLD 2018 guidelines but no grade given.
+PMID:40589761	Liu 2025 Front Immunol	Smoking	reported	verified		reported	reported	Methods: all COPD patients and HS were current smokers.
+PMID:40589761	Liu 2025 Front Immunol	Raw reads	controlled access or deposited, not released	corrected	accession PRJNA1236421 named, no runs released (NCBI and ENA, 2026-11-26)	not deposited or on request	controlled access or not released	Accession named but not released.
+PMID:40589761	Liu 2025 Front Immunol	Processed data	not public	verified		not public	not public	Nothing released under PRJNA1236421; no GEO or other processed deposit.
+PMID:40589761	Liu 2025 Front Immunol	Age per donor	available	verified		available	available	
+PMID:40589761	Liu 2025 Front Immunol	Sex per donor	available	verified		available	available	
+PMID:40589761	Liu 2025 Front Immunol	Smoking per donor	available	verified		available	available	
+PMID:40589761	Liu 2025 Front Immunol	GOLD per donor	available	verified		available	available	Spirometry per donor, no grade.
+PMID:40589761	Liu 2025 Front Immunol	Code	public, with the DE step	verified		public, with the DE step	public, with the DE step	COPD v HS FindMarkers present for CD4 and CD8 T cells; the macrophage DE behind Table S9 is not in Myeloid_cell_analysis.R.
+PMID:40616101	Huang 2025 Cell Commun Signal	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	COPD v non-COPD LUAD patients (3 v 3); FindMarkers between cell groups (e.g. tC v tNC plasma cells, Fig. 6E), no donor term; test default Wilcoxon.
+PMID:40616101	Huang 2025 Cell Commun Signal	DE covariates	no	verified		no	no	
+PMID:40616101	Huang 2025 Cell Commun Signal	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:40616101	Huang 2025 Cell Commun Signal	Age	reported	verified		reported	reported	
+PMID:40616101	Huang 2025 Cell Commun Signal	Sex	reported	verified		reported	reported	
+PMID:40616101	Huang 2025 Cell Commun Signal	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	Table S5 gives FEV1 % predicted and FEV1/FVC only; TNM stage refers to the tumour.
+PMID:40616101	Huang 2025 Cell Commun Signal	Smoking	not found	verified		not found	not found	Smoking given only for the immunotherapy discovery cohort (Table 1) and mfIHC cohort, not for the scRNA-seq donors.
+PMID:40616101	Huang 2025 Cell Commun Signal	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	
+PMID:40616101	Huang 2025 Cell Commun Signal	Processed data	not public	verified		not public	not public	On request only.
+PMID:40616101	Huang 2025 Cell Commun Signal	Age per donor	available	verified		available	available	
+PMID:40616101	Huang 2025 Cell Commun Signal	Sex per donor	available	verified		available	available	
+PMID:40616101	Huang 2025 Cell Commun Signal	Smoking per donor	not available	verified		not available	not available	
+PMID:40616101	Huang 2025 Cell Commun Signal	GOLD per donor	available	verified		available	available	Spirometry per donor, no grade.
+PMID:40616101	Huang 2025 Cell Commun Signal	Code	not public	verified		not public	not public	No code repository named or linked.
+PMID:40993192	Zhang 2025 Commun Biol	DE unit	donor as the unit	verified		donor as the unit	donor as the unit	The only per-gene COPD subgroup vs control test is the MultiNicheNet DE step (muscat pseudobulk per patient) behind Fig. 8d-f and Supplementary Fig. 7. Fig. 2b and Supplementary Figs. 6 and 10 are decoupleR ORA pathway scores and GSVA scores compared by Kruskal-Wallis/Wilcoxon on patients (gene set scores, no per-gene test); rank_genes_groups in the code is cluster marker detection only. Comparison is E-COPD or NE-COPD vs control.
+PMID:40993192	Zhang 2025 Commun Biol	DE covariates	no	verified		no	no	No donor-level covariate stated in Methods; code sets covariates and batches to NA.
+PMID:40993192	Zhang 2025 Commun Biol	Multiple testing	adjusted	verified		adjusted	adjusted	Final multi_nichenet_analysis call in code uses p_val_adj = TRUE with p_val_threshold = 0.25 (an earlier exploratory call in the same script uses p_val_adj = FALSE).
+PMID:40993192	Zhang 2025 Commun Biol	Age	reported	verified		reported	reported	
+PMID:40993192	Zhang 2025 Commun Biol	Sex	reported	verified		reported	reported	
+PMID:40993192	Zhang 2025 Commun Biol	GOLD grade	reported	verified		reported	reported	
+PMID:40993192	Zhang 2025 Commun Biol	Smoking	reported	verified		reported	reported	
+PMID:40993192	Zhang 2025 Commun Biol	Raw reads	open	verified		open	open	GEO GSE302339 samples each link an SRA experiment (e.g. SRX29407658).
+PMID:40993192	Zhang 2025 Commun Biol	Processed data	public	verified		public	public	GEO holds 67 samples (16 E-COPD, 22 NE-COPD, 29 no COPD), a superset of the 62 analysed; each has a per-sample h5 and a group label. Public since Nov 13 2025.
+PMID:40993192	Zhang 2025 Commun Biol	Age per donor	available	verified		available	available	
+PMID:40993192	Zhang 2025 Commun Biol	Sex per donor	available	verified		available	available	
+PMID:40993192	Zhang 2025 Commun Biol	Smoking per donor	available	verified		available	available	
+PMID:40993192	Zhang 2025 Commun Biol	GOLD per donor	available	verified		available	available	
+PMID:40993192	Zhang 2025 Commun Biol	Code	public, with the DE step	verified		public, with the DE step	public, with the DE step	R.zip downloaded 2026-11-26 and listed: nichenet/1-3 MultiNicheNet scripts (E-COPD vs control, E-COPD vs NE-COPD, NE-COPD vs control), cd4_gsva.R, cellchat_schard.R.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	DE unit	not determined	verified		not determined	not determined	Main COPD vs control expression result (abstract: enhanced MARCO in interstitial macrophages) rests on a MARCO COPD vs control comparison in ICMs; neither test nor replicates are stated. Main text says detailed methods are in Supplementary Materials and Methods, but the only published supplement holds ICMJE forms. Other COPD vs control comparisons: Wilcoxon on cell proportions (differential abundance), SPI1 regulon score (Fig. 5C), CellChat probabilities, KEGG on an IM cluster.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	DE covariates	no	verified		no	no	No covariate stated for any expression comparison.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Multiple testing	not found	set by the authors	only a generic statement of 'multiple comparison adjustments'; no correction across genes stated	not found	nominal p only	Statistical analysis says only 'The statistical analysis included multiple comparison adjustments, biological replicates, and P values' with no correction across genes; the MARCO result is reported with an unqualified P threshold.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Age	reported	verified		reported	reported	
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Sex	reported	verified		reported	reported	
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	GOLD grade	reported	verified		reported	reported	Also Results: 'COPD group (2 mild and 9 moderate cases)'.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Smoking	reported	verified		reported	reported	Controls given as 0 smokers.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Raw reads	open	verified		open	open	Covers the 18 Microwell-seq donors. The human snHH-seq data (7 controls, 2 mild, 5 severe COPD) and spatial data are not deposited.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Processed data	partial	corrected	counts for the 18 Microwell-seq donors; the snHH-seq donors the study sequenced are not deposited	public	partial	Per-sample count matrices for all 18 Microwell-seq donors with CTL/COPD in sample titles; the snHH-seq human donors sequenced in this study have no deposit.
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Age per donor	not available	verified		not available	not available	
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Sex per donor	not available	verified		not available	not available	
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Smoking per donor	not available	verified		not available	not available	
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	GOLD per donor	not available	verified		not available	not available	
+PMID:41071173	Lv 2026 Am J Respir Cell Mol Biol	Code	not public	verified		not public	not public	No code repository named or linked.
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	DE unit	donor as the unit	verified		donor as the unit	donor as the unit	COPD (12 SCGT02 donors) vs healthy is one of the disease vs healthy contrasts; the DEG list feeds the gene universe for downstream analyses (code 03_downstream_analysis/02_gene_universe_definition/03_defining_DEG_with_edgeR.ipynb). Main COPD findings (IFITM1) come from XGBoost/SHAP classification, not a test; Spectra signature LMEM is a gene set score.
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	DE covariates	yes	verified		yes	yes	
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Age	reported	verified		reported	reported	Group summary is binned counts; exact ages per donor in bySampleID_afterQC.
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Sex	reported	verified		reported	reported	
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	GOLD grade	reported	verified		reported	reported	12 COPD donors: 5 GOLD_3, 7 GOLD_4.
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Smoking	reported	verified		reported	reported	All 12 COPD donors former-smoker; SCGT02 healthy donors 4 never-smoker and 4 former-smoker; across all healthy atlas donors smokingStatus is mostly NA (314 of 338).
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Raw reads	open	verified		open	open	COPD donors were pooled in two CellPlex 8-plex libraries (COPD_P1/P2_CellPlex_x8pool).
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Processed data	public	verified		public	public	Annotated object with per-sample disease labels; COPD rows present in the Zenodo sample metadata (12).
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Age per donor	available	verified		available	available	
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Sex per donor	available	verified		available	available	
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Smoking per donor	available	verified		available	available	
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	GOLD per donor	available	verified		available	available	
+PMID:41526507	Jiménez-Gracia 2026 Nat Med	Code	public, with the DE step	verified		public, with the DE step	public, with the DE step	Repository resolves (HEAD c5e976e5, checked 2026-11-26).
+PMID:41578022	Zhang 2026 Nat Genet	DE unit	no DE test	verified		no DE test	no DE test	Per-gene tests are between cell states (inflamed vs noninflamed, IMCHIT1 vs IM1, CTHRC1+ vs other fibroblasts; Seurat FindMarkers) or against inflamed-sender proportion (iDESC NB GLMM, group = sender proportion) and WGCNA modules vs clinical traits; COPD-related analyses are compositional (sccomp) and trait correlations. No per-gene COPD vs control test.
+PMID:41578022	Zhang 2026 Nat Genet	DE covariates	no DE test	verified		no DE test	no DE test	
+PMID:41578022	Zhang 2026 Nat Genet	Multiple testing	no DE test	verified		no DE test	no DE test	
+PMID:41578022	Zhang 2026 Nat Genet	Age	reported	verified		reported	reported	
+PMID:41578022	Zhang 2026 Nat Genet	Sex	reported	verified		reported	reported	
+PMID:41578022	Zhang 2026 Nat Genet	GOLD grade	reported	verified		reported	reported	
+PMID:41578022	Zhang 2026 Nat Genet	Smoking	reported	verified		reported	reported	Pack-years and quit-years also per group.
+PMID:41578022	Zhang 2026 Nat Genet	Raw reads	open	verified		open	open	
+PMID:41578022	Zhang 2026 Nat Genet	Processed data	partial	verified		partial	partial	Counts for all samples are public (GSE310058_COPD_snRNA-seq.tar.gz) but COPD/control group labels are held under controlled access at BioLINCC.
+PMID:41578022	Zhang 2026 Nat Genet	Age per donor	not available	verified		not available	not available	
+PMID:41578022	Zhang 2026 Nat Genet	Sex per donor	not available	verified		not available	not available	
+PMID:41578022	Zhang 2026 Nat Genet	Smoking per donor	not available	verified		not available	not available	
+PMID:41578022	Zhang 2026 Nat Genet	GOLD per donor	not available	verified		not available	not available	
+PMID:41578022	Zhang 2026 Nat Genet	Code	public, without the DE step	verified		public, without the DE step	public, without the DE step	No DE test; repository holds clustering, mediation, ligand-receptor (iDESC/NicheNet) and spatial scripts.
+PMID:41684305	Liu 2026 Adv Sci	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Weak basis: the only COPD vs control gene-level comparison is the CD8+ T cell functional enrichment across groups (supplementary); the stated test for gene expression between groups is a t-test on cells. Main result (MT-high T cell depletion) is differential abundance; MT-high DEGs are cluster markers (FindMarkers); GSVA and SCENIC are scores.
+PMID:41684305	Liu 2026 Adv Sci	DE covariates	no	verified		no	no	No covariate stated.
+PMID:41684305	Liu 2026 Adv Sci	Multiple testing	nominal p only	verified		nominal p only	nominal p only	Only GO enrichment terms are filtered by p_adj < 0.05; no correction across genes for the group DE is stated.
+PMID:41684305	Liu 2026 Adv Sci	Age	reported	verified		reported	reported	Per donor for 4 controls, 5 pre-COPD and 5 COPD; control ID 220330C3 appears twice.
+PMID:41684305	Liu 2026 Adv Sci	Sex	reported	verified		reported	reported	
+PMID:41684305	Liu 2026 Adv Sci	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	
+PMID:41684305	Liu 2026 Adv Sci	Smoking	reported	verified		reported	reported	
+PMID:41684305	Liu 2026 Adv Sci	Raw reads	controlled access or deposited, not released	verified		controlled access or not released	controlled access or not released	Live page could not be re-read on 2026-11-26 (browser verification wall); level rests on the saved 2026-10 records.
+PMID:41684305	Liu 2026 Adv Sci	Processed data	not public	verified		not public	not public	
+PMID:41684305	Liu 2026 Adv Sci	Age per donor	available	verified		available	available	
+PMID:41684305	Liu 2026 Adv Sci	Sex per donor	available	verified		available	available	
+PMID:41684305	Liu 2026 Adv Sci	Smoking per donor	available	verified		available	available	
+PMID:41684305	Liu 2026 Adv Sci	GOLD per donor	not available	verified		not available	not available	FEV1/FVC per donor in Table S2 refers to the flow-cytometry blood cohort, not the sequenced donors.
+PMID:41684305	Liu 2026 Adv Sci	Code	not public	verified		not public	not public	No code repository named or linked.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	DE unit	both	set by the authors	Methods: NEBULA mixed model with a donor random effect and pseudobulk DESeq2; Fig 5 and Table S12: per-cluster Mann-Whitney test with cells as replicates (mwu_qval)	donor as the unit	cells as replicates	The per-gene COPD vs control results shown in main Fig 5 (thresholds log2FC>|0.25| and FDR<0.05) are those of Table S12, a Mann-Whitney U test per cluster (mwu_qval); 505 of 2149 q-values are 0 and others reach 3e-43, impossible with 10 v 7 donors, so cells are the replicates. Methods also name NEBULA ('a negative binomial mixed model... consolidates gene expression data from cell groups within the same biological replicate') and DESeq2 pseudobulk, but these feed only the GSEA of Fig S6, not the main gene result. Methods do not name the Mann-Whitney DE step; code has no DE.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	DE covariates	no	verified		no	no	Mann-Whitney U per cluster has no covariates; none stated for the Fig 5 test.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Age	reported	verified		reported	reported	Group means.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Sex	reported	verified		reported	reported	
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	GOLD grade	reported	verified		reported	reported	
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Smoking	reported	verified		reported	reported	Active inhalant use (tobacco and/or cannabis) per group; controls 'reported no history of active smoking'.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	No raw-read deposit named.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Processed data	not public	verified		not public	not public	Zenodo record is restricted access and lists no open files (API 2026-11-26); embeddings and metadata are not counts.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Age per donor	not available	verified		not available	not available	Only group summaries in Table 1; Zenodo metadata restricted.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Sex per donor	not available	verified		not available	not available	Only group summaries in Table 1; Zenodo metadata restricted.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Smoking per donor	not available	verified		not available	not available	Only group summaries in Table 1; Zenodo metadata restricted.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	GOLD per donor	not available	verified		not available	not available	Only group summaries in Table 1; Zenodo metadata restricted.
+PMID:42153326	Gerayeli 2026 Am J Respir Crit Care Med	Code	public, without the DE step	verified		public, without the DE step	public, without the DE step	processing.py covers loading, QC, scVI, doublets and CellTypist annotation; no differential expression test.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Seurat FindMarkers Wilcoxon between COPD and Health cells, no donor term.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	DE covariates	no	verified		no	no	No covariate stated.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Multiple testing	adjusted	verified		adjusted	adjusted	Correction appears in figure axis labels and the NicheNet FindMarkers filter; the main DEG Methods paragraph states BH only for GO/GSEA.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Age	reported	verified		reported	reported	Per donor, all 16.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Sex	reported	verified		reported	reported	
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	Methods: 'pulmonary function findings consistent with mild to moderate COPD according to the GOLD classification' (two grades, no counts); Supplementary Table 1 gives FEV1/FVC only.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Smoking	reported	verified		reported	reported	Given for both groups for the in-house donors; NA for the 6 GSE196638 donors.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Processed data	not public	verified		not public	not public	Only the reused GSE196638 portion is public.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Age per donor	available	verified		available	available	
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Sex per donor	available	verified		available	available	
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Smoking per donor	available	verified		available	available	NA for GSE196638 donors.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	GOLD per donor	available	verified		available	available	Spirometry per in-house donor; no grade; GSE196638 donors 'COPD with emphysema'.
+PMID:42261399	Dong 2026 Int J Chron Obstruct Pulmon Dis	Code	not public	verified		not public	not public	No code named or linked.
+PMID:42475870	Shi 2026 Phytomedicine	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	Scanpy pipeline, Wilcoxon on single cells implied: with 3 v 3 PBMC donors a donor-level Wilcoxon cannot reach adjusted p<0.05 (minimum two-sided p = 0.1). Unit not stated in words; alternative reading: not determined.
+PMID:42475870	Shi 2026 Phytomedicine	DE covariates	no	verified		no	no	
+PMID:42475870	Shi 2026 Phytomedicine	Multiple testing	adjusted	verified		adjusted	adjusted	
+PMID:42475870	Shi 2026 Phytomedicine	Age	reported	verified		reported	reported	PBMC cohort 3 v 3.
+PMID:42475870	Shi 2026 Phytomedicine	Sex	reported	verified		reported	reported	
+PMID:42475870	Shi 2026 Phytomedicine	GOLD grade	reported	verified		reported	reported	
+PMID:42475870	Shi 2026 Phytomedicine	Smoking	reported	verified		reported	reported	
+PMID:42475870	Shi 2026 Phytomedicine	Raw reads	not deposited or on request	verified		not deposited or on request	not deposited or on request	No accession for the PBMC scRNA-seq; no data availability statement.
+PMID:42475870	Shi 2026 Phytomedicine	Processed data	not public	verified		not public	not public	
+PMID:42475870	Shi 2026 Phytomedicine	Age per donor	not available	verified		not available	not available	Table 1 gives group summaries only.
+PMID:42475870	Shi 2026 Phytomedicine	Sex per donor	not available	verified		not available	not available	Table 1 gives group summaries only.
+PMID:42475870	Shi 2026 Phytomedicine	Smoking per donor	not available	verified		not available	not available	Table 1 gives group summaries only.
+PMID:42475870	Shi 2026 Phytomedicine	GOLD per donor	not available	verified		not available	not available	Table 1 gives group summaries only.
+PMID:42475870	Shi 2026 Phytomedicine	Code	not public	verified		not public	not public	No code named or linked.
+PMID:42502713	Zhu 2026 MedComm	DE unit	not determined	verified		not determined	not determined	Methods (Single-Cell RNA-seq Data Processing) describe QC, Harmony, clustering and Monocle2 only; no DE method, no code.
+PMID:42502713	Zhu 2026 MedComm	DE covariates	no	verified		no	no	No DE model described.
+PMID:42502713	Zhu 2026 MedComm	Multiple testing	not found	verified		not found	not found	'significant upregulation' without p-value type or threshold for the COPD v control genes; the Monocle q<0.01 concerns pseudotime genes.
+PMID:42502713	Zhu 2026 MedComm	Age	reported	verified		reported	reported	Table S1 describes the 8 v 8 cohort; scRNA-seq on a subset (10 OMIX files).
+PMID:42502713	Zhu 2026 MedComm	Sex	reported	verified		reported	reported	8 v 8 cohort; OMIX titles give sex per sequenced sample.
+PMID:42502713	Zhu 2026 MedComm	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	Only 'moderate-to-severe COPD' and FEV1(%) 61.62±6.7 (spirometry without grade).
+PMID:42502713	Zhu 2026 MedComm	Smoking	reported	verified		reported	reported	Counts for the 8 v 8 cohort of which the sequenced donors are a subset.
+PMID:42502713	Zhu 2026 MedComm	Raw reads	controlled access or deposited, not released	verified		controlled access or not released	controlled access or not released	
+PMID:42502713	Zhu 2026 MedComm	Processed data	not public	verified		not public	not public	OMIX files controlled and unavailable; no other deposit.
+PMID:42502713	Zhu 2026 MedComm	Age per donor	available	verified		available	available	Age in file title per sequenced sample.
+PMID:42502713	Zhu 2026 MedComm	Sex per donor	available	verified		available	available	
+PMID:42502713	Zhu 2026 MedComm	Smoking per donor	not available	verified		not available	not available	
+PMID:42502713	Zhu 2026 MedComm	GOLD per donor	not available	verified		not available	not available	
+PMID:42502713	Zhu 2026 MedComm	Code	not public	verified		not public	not public	No code named or linked.
+OTHER:kaur2026	Kaur 2026 Commun Med	DE unit	donor as the unit	set by the authors	the Methods state DESeq2 pseudobulk; the audit records what the article states. Note on the code: Figure 3D.Rmd aggregates counts per cell type and group (Grp1-3), one column per group	donor as the unit	cells as replicates	Main COPD v NS test (Fig 3D) is DESeq2 'pseudobulk'; Methods do not name the replicate. The linked code sets 'sample' to the group label (Grp1-3) and aggregates counts per cell type and group, giving one pooled column per group with design ~condition: cells pooled by group, no donor replicate. Alternative reading: not determined.
+OTHER:kaur2026	Kaur 2026 Commun Med	DE covariates	no	verified		no	no	Fig 5F B-cell model adds senescence category (cell-level), not the main test.
+OTHER:kaur2026	Kaur 2026 Commun Med	Multiple testing	adjusted	verified		adjusted	adjusted	Results text says 'Significant (p < 0.05)'.
+OTHER:kaur2026	Kaur 2026 Commun Med	Age	reported	verified		reported	reported	Per sample also in GEO.
+OTHER:kaur2026	Kaur 2026 Commun Med	Sex	reported	verified		reported	reported	
+OTHER:kaur2026	Kaur 2026 Commun Med	GOLD grade	not found	verified		not found	not found	Diseased donors described as COPD with centrilobular/paraseptal emphysema, 'chronic end-stage'; no GOLD grade or spirometry.
+OTHER:kaur2026	Kaur 2026 Commun Med	Smoking	reported	verified		reported	reported	
+OTHER:kaur2026	Kaur 2026 Commun Med	Raw reads	open	verified		open	open	
+OTHER:kaur2026	Kaur 2026 Commun Med	Processed data	public	verified		public	public	Normal covers NS and Sm controls; COPD identifiable.
+OTHER:kaur2026	Kaur 2026 Commun Med	Age per donor	available	verified		available	available	
+OTHER:kaur2026	Kaur 2026 Commun Med	Sex per donor	available	verified		available	available	
+OTHER:kaur2026	Kaur 2026 Commun Med	Smoking per donor	available	verified		available	available	
+OTHER:kaur2026	Kaur 2026 Commun Med	GOLD per donor	not available	verified		not available	not available	
+OTHER:kaur2026	Kaur 2026 Commun Med	Code	public, with the DE step	verified		public, with the DE step	public, with the DE step	
+MED:35355013	Basil 2022 Nature	DE unit	cells as replicates	verified		cells as replicates	cells as replicates	COPD v normal RAS cells and AT2 cells (Extended Data Fig. 12c-h). Seurat/MAST on cells with no donor random effect. Replicates not stated explicitly; could be read as not determined.
+MED:35355013	Basil 2022 Nature	DE covariates	no	verified		no	no	Only cell-level terms regressed in SCTransform (cell cycle, percent mito, features, UMIs).
+MED:35355013	Basil 2022 Nature	Multiple testing	not found	verified		not found	not found	COPD v normal results shown only as GO plots and violin plots; no p-value type or threshold stated; no DE table in supplements.
+MED:35355013	Basil 2022 Nature	Age	reported	verified		reported	reported	Saved copy under SCRATCH/b4_files/basil_MOESM3.xlsx.
+MED:35355013	Basil 2022 Nature	Sex	reported	verified		reported	reported	
+MED:35355013	Basil 2022 Nature	GOLD grade	not found	corrected	GOLD grade rule: spirometry values or a severity word without a grade are not found	reported	not found	Methods: severe COPD based on FEV1 measurements; Supplementary Table 1 gives FEV1 (L) and FEV1 %Predicted per COPD donor, no GOLD grade.
+MED:35355013	Basil 2022 Nature	Smoking	reported	verified		reported	reported	
+MED:35355013	Basil 2022 Nature	Raw reads	open	verified		open	open	
+MED:35355013	Basil 2022 Nature	Processed data	public	verified		public	public	4 COPD and donors 1-5 peripheral plus proximal samples; per-sample h5 with diagnosis.
+MED:35355013	Basil 2022 Nature	Age per donor	available	verified		available	available	
+MED:35355013	Basil 2022 Nature	Sex per donor	available	verified		available	available	
+MED:35355013	Basil 2022 Nature	Smoking per donor	available	verified		available	available	Donor IDs match GEO sample titles (Donor n, COPD n).
+MED:35355013	Basil 2022 Nature	GOLD per donor	available	verified		available	available	Spirometry per COPD donor, no grade.
+MED:35355013	Basil 2022 Nature	Code	public, without the DE step	verified		public, without the DE step	public, without the DE step	Generic custom package and viewer; no study-specific DE script.

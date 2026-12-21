@@ -1,0 +1,13 @@
+# Huang 2022, per-donor clinical values from Additional file 3, joined to the GEO samples by name: the file's Patient IDs are
+# the GEO sample titles (COPD1 = copd.o1 ...), and their ages equal GEO's.
+# Descriptive only (Table 1): these fields enter no model. smoking: never, former, current, or ever (current or former not stated); severity: GOLD grade as the paper gives it. smoking: the file's 'Active' as current, 'Never' as never.
+donor_id	paper_id	age	sex	smoking	gold	link	source
+ctl.o1	ctrl_old1	73	M	current		Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+ctl.o2	ctrl_old2	71	M	current		Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+ctl.o3	ctrl_old3	75	M	never		Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+ctl.y1	ctrl_young1	28	M	never		Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+ctl.y2	ctrl_young2	35	M	never		Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+ctl.y3	ctrl_young3	27	M	never		Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+copd.o1	COPD1	63	M	current	II	Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+copd.o2	COPD2	73	M	never	II	Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)
+copd.o3	COPD3	50	M	current	III	Patient = GEO sample title (COPD1-COPD3, ctl_o1-o3, ctl_y1-y3), ages equal to GEO	Additional file 3 (data/COPD/Huang2022/paper/12931_2022_2293_MOESM7_ESM.xlsx, Sheet1)

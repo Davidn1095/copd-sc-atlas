@@ -1,0 +1,22 @@
+# Rustam 2023, per-donor clinical values from the paper, joined by donor_id (CELLxGENE donor_id = Table S1 Sample ID).
+# Descriptive only (Table 1): these fields enter no model. smoking: never, former, current, or ever (current or former not stated); severity: GOLD grade as the paper gives it.
+# pack_years 0 for non-smokers (NS); N3 smoked cigars (no pack-years). sex_paper agrees with CELLxGENE for every donor; for C5 the
+# expression prediction says female.
+donor_id	age	sex_paper	smoking	smoking_detail	pack_years	severity	source_age_sex_smoking_pack_years	source_severity
+N1	24	M	never	NS	0.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N2	12	M	never	NS	0.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N3	67	M	ever	Cigars			biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N4	39	M	ever	30 PY	30.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N5	66	F	never	NS	0.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N6	63	F	ever	13 PY	13.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N7	20	M	ever	0.25 PY	0.25		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N8	32	M	ever	40 PY	40.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N9	61	F	never	NS	0.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N10	37	M	never	NS	0.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N11	41	M	never	NS	0.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+N12	11	F	never	NS	0.0		biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+C1	57	F	ever	40 PY	40.0	COPD, grade not given (donor lung)	biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+C2	58	F	ever	25 PY	25.0	COPD, grade not given (donor lung)	biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+C3	41	M	former	50 PY, quit 2014	50.0	COPD, grade not given (donor lung)	biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	
+C4	56	F	ever	36 PY	36.0	GOLD IV (explant for very severe COPD)	biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	biorxiv v3 Supplementary Methods and AJRCCM Methods: explanted lungs from transplantation for very severe COPD, GOLD IV
+C5	65	M	former	35 PY, quit 2018	35.0	GOLD IV (explant for very severe COPD)	biorxiv v3 Table S1 (data/COPD/Rustam2023/paper/biorxiv_v3_TableS1_DC12.xlsx; = AJRCCM Table E1)	biorxiv v3 Supplementary Methods and AJRCCM Methods: explanted lungs from transplantation for very severe COPD, GOLD IV

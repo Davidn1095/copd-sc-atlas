@@ -1,0 +1,9 @@
+GRCh38-2020-A_features.tsv.gz (not included: copied from a GEO deposit with no stated licence, so it is not redistributed
+here). Download it into this folder before running 00_inputs.py (Lv2026 and Villasenor2023) and 03_annotation.py:
+
+  GEO GSE316482, sample GSM9453841, file GSM9453841_HC01_scRNAseq_all_cells_features.tsv.gz (a Cell Ranger output), saved as
+  GRCh38-2020-A_features.tsv.gz; uncompressed md5 283dc7ac5095a6dfbf8267dc1359757d
+
+The 36,601 features (Ensembl ID, symbol, type) of the 10x Genomics Cell Ranger reference GRCh38-2020-A, in Cell Ranger's
+order. 00_inputs.py uses it for the deposits named only by gene names of that annotation, 03_annotation.py to map CellTypist's
+older gene symbols.

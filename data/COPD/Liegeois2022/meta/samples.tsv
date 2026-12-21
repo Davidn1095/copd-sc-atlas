@@ -1,0 +1,10 @@
+sample_id	donor_id	condition	control_quality	compartment	tissue	patient_status	gold	age	sex	n_cells
+GSM5575234	Hum11	copd	NA	balf	balf	COPD	II	60	M	3979
+GSM5575235	Hum12	copd	NA	balf	balf	COPD	II	65	M	1932
+GSM5575232	Hum9	copd	NA	balf	balf	COPD	III	63	M	4320
+GSM5575233	Hum10	healthy	never_smoker	balf	balf	Healthy no smoker	NA	56	M	4156
+GSM5575227	Hum3	healthy	never_smoker	balf	balf	Healthy no smoker	NA	60	F	2682
+GSM5575228	Hum4	healthy	smoker	balf	balf	Healthy smoker	NA	56	F	2598
+GSM5575229	Hum5	healthy	smoker	balf	balf	Healthy smoker	NA	56	M	3347
+GSM5575230	Hum7	healthy	smoker	balf	balf	Healthy smoker	NA	40	M	3701
+GSM5575231	Hum8	healthy	never_smoker	balf	balf	Healthy no smoker	NA	56	M	4993

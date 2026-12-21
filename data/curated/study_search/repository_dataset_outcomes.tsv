@@ -1,0 +1,16 @@
+# repository datasets with COPD single-cell data that reach no publication assessed in full text: those without a
+# publication and those citing only a consortium paper; reanalysed, or the reason they were not
+accession	source	group	in_analysis_set	outcome	detail
+GSE326017	GEO	without a publication	no	no COPD v control	5 BAL donors without COPD or HIV group labels in GEO or BioSample
+GSE270667	GEO	without a publication	no	no publication	conference abstract only (ATS 2025); no article or preprint
+EGAS50000000720	EGA	without a publication	no	data not open	controlled access (EGA)
+HRA019896	NGDC GSA-Human	without a publication	no	data not open	labelled open but no files released pending MOST registration
+HRA019827	NGDC GSA-Human	without a publication	no	data not open	controlled access (DAC HDAC009499)
+PRJCA014045	NGDC BioProject	without a publication	no	data not open	HRA003689 not released before 2027-11-17
+PRJCA061742	NGDC BioProject	without a publication	no	data not open	HRA017824, HRA017853 and CRA041095 not released before 2028
+PRJCA073288	NGDC BioProject	without a publication	no	data not open	OMIX020947 controlled, MOST registration pending
+PRJCA072536	NGDC BioProject	without a publication	no	data not open	HRA020652 and CRA049390 not released before 2028
+GSE286781	GEO	consortium paper only	no	single donor	one ENCODE donor (ENCDO520EJG, severe emphysema), one of four lung-lobe series; the deposit cites only the ENCODE consortium paper (PMID 22955616)
+GSE286779	GEO	consortium paper only	no	single donor	one ENCODE donor (ENCDO520EJG, severe emphysema), one of four lung-lobe series; the deposit cites only the ENCODE consortium paper (PMID 22955616)
+GSE286777	GEO	consortium paper only	no	single donor	one ENCODE donor (ENCDO520EJG, severe emphysema), one of four lung-lobe series; the deposit cites only the ENCODE consortium paper (PMID 22955616)
+GSE286620	GEO	consortium paper only	no	single donor	one ENCODE donor (ENCDO520EJG, severe emphysema), one of four lung-lobe series; the deposit cites only the ENCODE consortium paper (PMID 22955616)

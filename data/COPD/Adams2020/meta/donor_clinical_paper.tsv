@@ -1,0 +1,50 @@
+# Adams 2020 (GSE136831), per-subject data of the 46 COPD and control subjects, Table S1 (Sample Demographics) of Adams et al. 2020
+# (Sci Adv 6:eaba1983, PMID 32832599); the 32 IPF subjects are left out. sex equals GEO's Sex for every subject. Joined by
+# Subject_Identity; only sex is read into the cells.
+subject	condition	group	sex	age	race	ever_smoker	libraries
+052CO	copd	COPD	Female	62	white	Yes	052CO-a
+056CO	copd	COPD	Female	57	white	Yes	056CO
+137CO	copd	COPD	Female	73	white	Yes	137CO
+152CO	copd	COPD	Male	57	white	Yes	152CO, 152CO-a
+153CO	copd	COPD	Male	62	white	Yes	153CO-a, 153CO-b
+178CO	copd	COPD	Female	58	white	Yes	178CO
+184CO	copd	COPD	Female	55	white	No	184CO-a, 184CO-b
+186CO	copd	COPD	Male	66	white	Yes	186CO-b
+192CO	copd	COPD	Male	66	white	Yes	192CO, 192CO-a, 192CO-b
+193CO	copd	COPD	Male	63	white	Yes	193CO-a, 193CO-b
+194CO	copd	COPD	Male	59	white	Yes	194CO-a
+207CO	copd	COPD	Female	60	white	Yes	207CO
+217CO	copd	COPD	Female	70	white	Yes	217CO-a
+235CO	copd	COPD	Female	61	white	Yes	235CO
+237CO	copd	COPD	Female	57	white	Yes	237CO
+238CO	copd	COPD	Male	66	white	Yes	238CO
+23CO	copd	COPD	Male	66	white	Yes	23CO
+8CO	copd	COPD	Male	65	white	Yes	8CO
+001C	healthy	Control	Male	22	white	No	001C
+002C	healthy	Control	Female	25	white	No	002C
+003C	healthy	Control	Female	67	white	No	003C
+034C	healthy	Control	Male	49	asian	Yes	034C
+065C	healthy	Control	Female	66	white	No	065C
+081C	healthy	Control	Male	20	white	No	081C
+084C	healthy	Control	Male	46	black	No	084C
+092C	healthy	Control	Male	29	latino	No	092C
+098C	healthy	Control	Female	41	white	No	098C-a, 098C-b
+133C	healthy	Control	Female	32	white	No	133C-a
+1372C	healthy	Control	Female	21	white	No	137C-a, 137C-b
+137C	healthy	Control	Male	54	white	No	137C
+160C	healthy	Control	Male	64	white	No	160C
+192C	healthy	Control	Female	62	white	No	92C, 192C-a
+208C	healthy	Control	Male	23	white	No	208C
+218C	healthy	Control	Male	29	white	No	218C-a, 218C-b, 219C-a, 219C-b
+222C	healthy	Control	Male	65	white	Yes	222C, 022C-a, 022C-b
+226C	healthy	Control	Male	32	white	Yes	226C-a, 226C-b
+244C	healthy	Control	Male	50	white	Yes	244C
+253C	healthy	Control	Female	66	white	Yes	253C
+296C	healthy	Control	Female	80	white	No	296C
+388C	healthy	Control	Male	61	white	No	388C
+396C	healthy	Control	Female	37	white	No	396C
+439C	healthy	Control	Female	66	white	No	439C, 439C-b
+454C	healthy	Control	Female	48	white	No	454C
+465C	healthy	Control	Male	56	white	No	465C
+483C	healthy	Control	Male	35	white	No	483C
+484C	healthy	Control	Male	31	white	Yes	484C
