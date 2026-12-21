@@ -1,0 +1,16 @@
+# Huang 2022 (GSE171541; Respir Res 2022, PMC9764587): COPD and age-stratified control lung tissue. One row per sample
+# (= donor); disease, age and smoking from the SOFT record. BD Rhapsody (nanowell, not droplet). 3 COPD (copd.o1-o3), 3 older
+# controls (ctl.o1-o3, age-matched and smoking-balanced) and 3 young controls (ctl.y1-y3, 27-35 y): age_stratum carries older |
+# young. Controls and cases are tumour-adjacent lung from cancer resections (>5 cm from the tumour). The COPD prefix to GEO title
+# mapping (copd.o1 = COPD1, ...) is by numeric suffix.
+# Read by pipeline_py/00_inputs.py (row Huang2022 of pipeline_py/inputs/ingest_cohorts.tsv). Joined onto the cells by the columns that pipeline_py/inputs/ingest_cohorts.tsv names; values are text (NA = missing).
+prefix	gsm	title	disease	age	smoking	condition	age_stratum	control_quality	donor_id	tissue	compartment	technology	control_source	dataset_id
+copd.o1	GSM5226822	COPD1	COPD	63	smoker	copd	older	NA	copd.o1	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+copd.o2	GSM5226823	COPD2	COPD	73	non-smoker	copd	older	NA	copd.o2	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+copd.o3	GSM5226824	COPD3	COPD	50	smoker	copd	older	NA	copd.o3	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+ctl.o1	GSM5226825	ctl_o1	healthy	73	smoker	healthy	older	smoker	ctl.o1	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+ctl.o2	GSM5226826	ctl_o2	healthy	71	smoker	healthy	older	smoker	ctl.o2	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+ctl.o3	GSM5226827	ctl_o3	healthy	75	non-smoker	healthy	older	never_smoker	ctl.o3	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+ctl.y1	GSM5226828	ctl_y1	healthy	28	non-smoker	healthy	young	never_smoker	ctl.y1	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+ctl.y2	GSM5226829	ctl_y2	healthy	35	non-smoker	healthy	young	never_smoker	ctl.y2	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022
+ctl.y3	GSM5226830	ctl_y3	healthy	27	non-smoker	healthy	young	never_smoker	ctl.y3	lung_parenchyma	parenchyma	BD Rhapsody (nanowell, NOT droplet)	lung tissue; age-stratified controls (3 older age-matched + 3 young)	Huang2022

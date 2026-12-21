@@ -32,7 +32,7 @@ if TISSUE not in set(DATASETS.tissue):
 R = OUT_ROOT / "tissues" / TISSUE / os.environ.get("ATLAS_RUN", "02_integration")
 out = R / "07_gene_sets"; out.mkdir(parents=True, exist_ok=True)
 CACHE = REPO / "data" / "references" / "msigdb" / "msigdb.2025.1.Hs.rds"
-md5 = (REPO / "data" / "references" / "msigdb" / "msigdb.2025.1.Hs.rds.md5").read_text().split()[0]
+md5 = (PIPELINE_DIR / "reference" / "msigdb.2025.1.Hs.rds.md5").read_text().split()[0]
 assert hashlib.md5(CACHE.read_bytes()).hexdigest() == md5, "MSigDB cache MD5 differs"
 # the frozen Hallmark collection, as one list of unique genes per set; fgsea in R
 ro.r(f'''suppressPackageStartupMessages(library(fgsea))

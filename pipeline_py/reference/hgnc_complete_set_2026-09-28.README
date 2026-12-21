@@ -1,0 +1,10 @@
+HGNC complete set, release 2026-09-28: the reference symbol set for gene names.
+
+File:      hgnc_complete_set_2026-09-28.txt.gz (compressed, otherwise unchanged)
+Source:    https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt
+MD5:       b1e49ff9b0e9e195603b49925daa76ca  (uncompressed)
+Contents:  45,111 approved HGNC entries; columns as published by HGNC (www.genenames.org).
+
+Used by pipeline_py/00_inputs.py, pipeline_py/lib/config.py and explorer/build_data.py: genes are mapped by Ensembl gene ID where a
+dataset deposits one, otherwise by approved symbol, then by a previous symbol and then by an alias, each only when it points to
+exactly one approved symbol.

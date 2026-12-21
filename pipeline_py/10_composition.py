@@ -24,7 +24,7 @@
 #        python 10_composition.py <tissue> --references summary        after the refits: reference_sensitivity.tsv
 #        (ATLAS_RUN=<folder of 02_integration.py>, default 02_integration; references: parenchyma and blood)
 # Input: $PIPELINE_OUT/py/tissues/<tissue>/<ATLAS_RUN>/atlas.h5ad (obs only), 03_annotation/cells_manual_annotation.tsv.gz,
-#        pipeline_py/inputs/comparisons.tsv and comparison_donors.tsv, data/references/hlca/hlca_hierarchy.tsv
+#        pipeline_py/inputs/comparisons.tsv and comparison_donors.tsv, pipeline_py/reference/hlca_hierarchy.tsv
 # Output: $PIPELINE_OUT/py/tissues/<tissue>/<ATLAS_RUN>/10_composition/
 #   <fit>/effects.tsv          per cell type: pertpy's effect table at FDR 0.2 (final parameter, HDI, SD from the MCMC
 #                               samples, inclusion probability, expected sample, log2 fold change), credible (yes/no)

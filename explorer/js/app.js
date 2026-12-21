@@ -47,7 +47,7 @@ function divColour(v, lim) {
   return `rgb(${a.map((v, j) => Math.round(v + (b[j] - v) * f)).join(",")})`;
 }
 const SET_LABEL = new Map();
-const prettySet = (s) => SET_LABEL.get(s) || s; // pw_label() of scripts/lib/labels.R, from figure_meta.R
+const prettySet = (s) => SET_LABEL.get(s) || s; // pw_label() of pipeline_py/lib/figure_labels.R, from figure_meta.R
 function fail(e) { main.replaceChildren(el("p", { class: "err" }, `Error: ${e.message}`)); console.error(e); }
 function setActive(view) { document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("active", a.dataset.view === view)); }
 let redraw = null;
@@ -308,12 +308,6 @@ function colourChoice(canvas, t, cells, focus = () => -1) {
   const draw = () => paintCategories(canvas, leg, t, cells, select.value, focus);
   select.addEventListener("change", () => { H.colourBy = select.value; draw(); });
   return { select, leg, draw };
-}
-function tissueSelect(onChange) { // the tissue, kept across pages
-  const s = el("select", { "aria-label": "Tissue" }, S.meta.tissues.map((t) => el("option", { value: t.tissue }, t.label)));
-  s.value = H.tissue;
-  s.addEventListener("change", () => { H.tissue = s.value; onChange(s.value); });
-  return s;
 }
 
 // ---------- home (a tissue selector over the UMAP) ----------
@@ -865,7 +859,6 @@ async function viewComposition() {
 }
 
 // ---------- gene sets (one result, or one gene set across all results) ----------
-const setMatch = (g, f) => !f || prettySet(g).toLowerCase().includes(f) || g.toLowerCase().includes(f);
 // trims the empty space above the 45-degree labels, measured in the page (the label estimate is
 // generous); titles (gene set panels) move down to just above the labels. No-op outside a browser.
 function fitTop(svg) {

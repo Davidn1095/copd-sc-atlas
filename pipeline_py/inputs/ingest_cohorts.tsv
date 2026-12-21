@@ -1,0 +1,53 @@
+# The cohort table of pipeline_py/00_inputs.py: one row per cohort. Per-cohort data (GSMs,
+# donors, conditions, constant metadata, provenance notes) live in each cohort's curated tables (pipeline_py/inputs/meta/<cohort>/);
+# this table says how to read the deposit and how to assemble the object. Paths are relative to the project root,
+# except input and the file options, which are relative to raw. Empty cell = not used.
+#
+# cohort         cohort ID
+# raw            deposit folder
+# format         reader: 10x (Cell Ranger triplet folder, or file prefix <prefix>barcodes.tsv.gz ...) | 10x_h5 | 10x_tar
+#                (a tar.gz holding one triplet) | dense (gene x cell text table, first column genes) | mtx (one
+#                MatrixMarket matrix, options GENES, BARCODES, CELLS) | aggr (one aggr-style raw matrix of GEM wells and
+#                per-sample called-barcode lists, options SERIES, BLOCK) | h5ad (CELLxGENE, adata.raw.X) | seurat_rds (an
+#                authors' Seurat object, RNA counts and meta.data) | bd_mex (BD Rhapsody 2.3 output, one library per row:
+#                <library>_RSEC_MolsPerCell_MEX.zip and its _Unfiltered_MEX.zip, the DecontX background).
+#                Every cohort realigned from its raw reads is read from raw/realigned/
+# input          with {column} fields of the samples table: one library per row, cells named <library>_<barcode>
+#                (the library is the samples table's first column); else one deposit file, deposit cell names kept
+# samples        the cohort's curated ingest table; first column = key (the library, or the value of `key`); a column
+#                drop = yes removes the cells of a row; every other row must keep cells
+# key            one-file inputs: the per-cell column matched against the samples key (a deposit column, or .prefix =
+#                the cell name up to its first "_")
+# joins          further tables, space-separated, each alias=<path>@<cell column>=<table column>[+<table column>]
+#                (several table columns are pasted with "_"; .cell = the cell name); a trailing ? makes the join inner
+#                (unmatched cells removed), otherwise an unmatched cell stops the reading. Columns arrive as
+#                <alias>.<column>; samples-table columns arrive under their own names
+# obs            the meta.data columns after orig.ident, nCount_RNA and nFeature_RNA, in order: name[=source][:type];
+#                source = a per-cell column (default the name; a|b = logical OR of columns); type int | num | chr (text
+#                and deposit columns are kept as they are otherwise); a first token * keeps every deposit per-cell
+#                column first (columns named again are replaced in place)
+# expect         donors per value, checked: <column>:<value>=<n>,<value>=<n> (space-separated); every cohort is also
+#                checked for a condition per cell and no donor in two conditions
+# options        KEY=VALUE, space-separated (a value with spaces as one quoted token):
+#                GENES=<file>:<symbol column>, BARCODES=<file>, CELLS=<file>:<barcode column>   format mtx
+#                SERIES=<prefix of _matrix.mtx.gz, _barcodes.tsv.gz, _features.tsv.gz>, BLOCK=<barcodes per well>   aggr
+#                REQUIRE=VERIFIED   every library folder holds a VERIFIED flag (the realignment is complete)
+#                BYTES=<n>          size of a one-file deposit
+#                LABELS=<file>      author labels keyed <sample>_<integer>, joined by order within sample as .label
+#                                   when counts and order match the cells (else NA)
+#                AGREE=<a>:<b>[,..] per-cell columns that must be identical
+cohort	raw	format	input	samples	key	joins	obs	expect	options
+Adams2020	data/COPD/Adams2020/raw	10x_h5	realigned/{Library_Identity}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Adams2020/ingest_libraries.tsv		clin=pipeline_py/inputs/meta/Adams2020/donor_clinical_paper.tsv@Subject_Identity=subject	condition control_quality donor_id=Subject_Identity sample_id=Library_Identity disease_identity=Disease_Identity sex=clin.sex tissue compartment dataset_id	condition:copd=18,healthy=28	REQUIRE=VERIFIED AGREE=condition:clin.condition
+Bui2021	data/COPD/Bui2021/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Bui2021/ingest_samples.tsv			condition control_quality donor_id sample_id=gsm gsm_id=geo_sample library_id=gsm tissue compartment smoking_status=smoking age:int sex fraction procurement control_source dataset_id	condition:copd=3,healthy=5	REQUIRE=VERIFIED
+Huang2022	data/COPD/Huang2022/raw	bd_mex	realigned/{gsm}/{gsm}_RSEC_MolsPerCell_MEX.zip	pipeline_py/inputs/meta/Huang2022/ingest_samples.tsv			condition control_quality age_stratum donor_id sample_id=gsm gsm_id=gsm geo_title=title tissue compartment technology smoking_status=smoking age:int control_source dataset_id	condition:copd=3,healthy=6 age_stratum:young=3	REQUIRE=VERIFIED
+Watanabe2022	data/COPD/Watanabe2022/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Watanabe2022/ingest_samples.tsv		clin=pipeline_py/inputs/meta/Watanabe2022/donor_clinical_paper.tsv@donor_id=donor_id	condition control_quality donor_id sample_id=gsm gsm_id=gsm tissue compartment geo_group age=clin.age:int sex=clin.sex pack_years=clin.pack_years:int smoking=clin.smoking fev1_pct_pred=clin.fev1_pct_pred:num control_source dataset_id	condition:copd=9,healthy=7	REQUIRE=VERIFIED AGREE=condition:clin.condition
+Liegeois2022	data/COPD/Liegeois2022/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Liegeois2022/ingest_samples.tsv			condition control_quality donor_id sample_id=gsm gsm_id=gsm tissue compartment patient_status=status gold age:num sex control_source dataset_id	condition:copd=3,healthy=6	REQUIRE=VERIFIED
+Wang2023	data/COPD/Wang2023/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Wang2023/ingest_samples.tsv			condition donor_id sample_id=gsm gsm_id=gsm age:int sex tissue compartment procurement geo_group control_source dataset_id	condition:copd=3,healthy=3	REQUIRE=VERIFIED
+Li2023	data/COPD/Li2023/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Li2023/ingest_samples.tsv			condition control_quality copd_severity donor_id sample_id=gsm gsm_id=gsm geo_group=group tissue compartment procurement control_source dataset_id	condition:copd=8,healthy=4	REQUIRE=VERIFIED
+Jimenez2026	data/cross/Jimenez2026/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Jimenez2026/ingest_samples.tsv		pm=pipeline_py/inputs/meta/Jimenez2026/percell_donor_map.tsv@.cell=gsm+barcode? dn=pipeline_py/inputs/meta/Jimenez2026/ingest_donors.tsv@pm.donor_id=donor_id	condition=dn.condition healthy_arm=dn.healthy_arm control_quality=dn.control_quality disease_status=pm.diseaseStatus donor_id=pm.donor_id sample_id=pm.donor_id gsm_id=gsm library=lib pool=lib multiplex tissue compartment smoking_status=pm.smokingStatus sex=pm.sex age=pm.age:num donor_assignment control_source dataset_id	condition:copd=12,healthy=4 healthy_arm:SEO=4	REQUIRE=VERIFIED
+Heo2025	data/COPD/Heo2025/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Heo2025/ingest_samples.tsv			condition donor_id sample_id=gsm gsm_id=gsm tissue compartment dataset_id	condition:copd=8,healthy=7	REQUIRE=VERIFIED
+Lv2026	data/COPD/Lv2026/raw	10x	{gsm}_{stem}_	pipeline_py/inputs/meta/Lv2026/ingest_samples.tsv			condition control_quality donor_id sample_id=gsm gsm_id=gsm tissue compartment technology procurement control_source dataset_id	condition:copd=11,healthy=7	
+Zhang2025	data/COPD/Zhang2025/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Zhang2025/ingest_samples.tsv		geo=pipeline_py/inputs/meta/Zhang2025/gsm_map.tsv@gsm=gsm	condition=geo.condition control_quality donor_id sample_id=gsm gsm_id=gsm tissue compartment subject_group=geo.subject_group gold=geo.gold smoke=geo.smoke lobe=geo.lobe emphysema=geo.emphysema age=geo.age:num sex=geo.sex packyear=geo.packyear:num dataset_id	condition:copd=32,healthy=24	REQUIRE=VERIFIED
+Kaur2026	data/COPD/Kaur2026/raw	10x_h5	realigned/{gsm}/filtered_feature_bc_matrix.h5	pipeline_py/inputs/meta/Kaur2026/ingest_samples.tsv			condition control_quality donor_id sample_id=gsm gsm_id=gsm library_title=title tissue compartment smoking_status=smoking disease_state age:int sex control_source dataset_id	condition:copd=5,healthy=8 control_quality:never_smoker=4	REQUIRE=VERIFIED
+Rustam2023	data/COPD/Rustam2023/raw	h5ad	a8e4f394-d141-4755-9a35-790c734d1dab.h5ad	pipeline_py/inputs/meta/Rustam2023/ingest_samples.tsv	donor_id	rg=pipeline_py/inputs/meta/Rustam2023/ingest_regions.tsv@tissue_free_text=tissue_free_text	* condition disease_label=disease tissue_ontology=tissue region_free_text=tissue_free_text tissue=rg.tissue cell_type=author_cell_type cell_type_pruned=author_cell_type dataset_id procurement disease=disease_cohort	condition:copd=5,healthy=12	
+Villasenor2023	data/COPD/Villasenor2023/raw	seurat_rds	pdd_copd_public_2023-09-18.RDS	pipeline_py/inputs/meta/Villasenor2023/ingest_samples.tsv	disease		condition disease_status procurement donor_id=sample_id sample_id library_id=orig.ident tissue compartment cell_viability author_qc_outlier=qc.mit.Outlier|qc.nFeat.Outlier|qc.nCount.Outlier|qc.rps.Outlier|qc.rpl.Outlier author_level_1=Level_1 author_level_2=Level_2 author_level_3=Level_3 author_level_4=Level_4:chr control_source dataset_id	disease_status:mild_moderate_copd=5,control=6,emphysema_without_obstruction=5,donor=4,end_stage_copd=2	BYTES=3285488008

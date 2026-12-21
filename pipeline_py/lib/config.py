@@ -14,9 +14,10 @@ INPUT_ROOT = DEV_ROOT / "input"
 OUT_ROOT = DEV_ROOT / "py"
 # the 10x Genomics GRCh38-2024-A Cell Ranger reference (set REF_DIR to its folder): every cohort's genes are mapped to it
 REF_DIR = Path(os.environ.get("REF_DIR", DEV_ROOT / "reference" / "refdata-gex-GRCh38-2024-A"))
-HGNC_FILE = REPO / "scripts" / "reference" / "hgnc_complete_set_2026-09-28.txt.gz"
-COHORT_TABLE = REPO / "scripts" / "reference" / "ingest_cohorts.tsv"
-ANALYSIS_SET = REPO / "results" / "analysis_set.tsv"
+HGNC_FILE = PIPELINE_DIR / "reference" / "hgnc_complete_set_2026-09-28.txt.gz"
+INPUTS = PIPELINE_DIR / "inputs"   # every curated input the code reads
+COHORT_TABLE = INPUTS / "ingest_cohorts.tsv"
+ANALYSIS_SET = INPUTS / "analysis_set.tsv"
 DATASETS = pd.read_csv(PIPELINE_DIR / "datasets.tsv", sep="\t", comment="#", dtype=str)
 
 # scDblFinder's default expected doublet rate per 1,000 cells (dbr.per1k = 0.008), always passed explicitly
@@ -138,7 +139,7 @@ CELLTYPIST_MODELS = {"blood": ("Immune_All_Low.pkl", "Immune_All_High.pkl"), "ba
 
 # the HLCA cell-type hierarchy (ann_finest_level and levels 1-5; a missing level is the string "None"); the lung labels of
 # step 03 use its names
-HLCA_HIERARCHY = REPO / "data" / "references" / "hlca" / "hlca_hierarchy.tsv"
+HLCA_HIERARCHY = PIPELINE_DIR / "reference" / "hlca_hierarchy.tsv"
 
 
 def hlca_hierarchy():
@@ -166,7 +167,7 @@ BLOOD_NO_DE_UNIT = ("Cytotoxic T cells",)
 
 # donor age recorded outside step 00's donors.tsv, read by step 05's age check and its age sensitivity analysis
 # (DE_DESIGN_AGE=1)
-AGE_FILES = {"Adams2020": {"path": REPO / "data" / "COPD" / "Adams2020" / "meta" / "donor_clinical_paper.tsv",
+AGE_FILES = {"Adams2020": {"path": INPUTS / "meta" / "Adams2020" / "donor_clinical_paper.tsv",
                            "donor_column": "subject", "age_column": "age"}}  # Table S1 of the article
 
 # Donors that leave the dataset at step 00, so that they enter no step:
@@ -180,8 +181,8 @@ REMOVED_DONORS = {"Zhang2025": ("ua37", "ua41", "ua44", "ua46", "ua58", "ua64", 
 # comparisons sharing the same tissue sources, role), inputs/comparison_donors.tsv its donors by arm (case, control) with
 # current smoking where linked to the donor. Arms are coded with the conditions of step 00 in steps 05 and 10 (case "copd",
 # control "healthy"), also for comparisons between cases or between controls, where "healthy" is only the reference arm
-COMPARISONS_FILE = PIPELINE_DIR / "inputs" / "comparisons.tsv"
-COMPARISON_DONORS_FILE = PIPELINE_DIR / "inputs" / "comparison_donors.tsv"
+COMPARISONS_FILE = INPUTS / "comparisons.tsv"
+COMPARISON_DONORS_FILE = INPUTS / "comparison_donors.tsv"
 
 
 def comparisons():

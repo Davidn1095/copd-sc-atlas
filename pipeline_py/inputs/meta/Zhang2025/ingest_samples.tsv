@@ -1,0 +1,76 @@
+# Zhang 2025 (GSE302339): primary lung parenchyma, 10x. One row per library: 66 of the 67 GSMs. GSM9102271 (control dnaz5) has no
+# deposited matrix (no h5_file); GSM9102304 (ua44_102, GOLD 1 in GEO) is left out: no deposited matrix and not in the authors'
+# analysis. The GEO fields (condition, subject_group, gold, smoke, lobe, emphysema, age, sex, packyear) are read from
+# meta/gsm_map.tsv, joined by gsm. donor_id is GEO's subject identity with one correction: cood8 (GSM9102255, lab id "COPD 8
+# LUL") is a GEO typo for copd8 (GSM9102261, "COPD8 LLL"), two lobes of one patient (identical age, sex, GOLD, FEV1, FEV1/FVC, quit
+# date and pack-years). 7 donors labelled nonemphysematous COPD are GOLD 0 with FEV1/FVC 71-101 (ua37, ua41, ua44, ua46, ua58, ua64,
+# ua70); they are removed by pipeline_py/00_inputs.py (config.REMOVED_DONORS).
+# control_quality: the controls' smoking (never / former / current smoker).
+# Read by pipeline_py/00_inputs.py (row Zhang2025 of pipeline_py/inputs/ingest_cohorts.tsv). Key (first column): the library. Joined onto the cells by the columns that pipeline_py/inputs/ingest_cohorts.tsv names; values are text (NA = missing).
+gsm	h5_file	donor_id	control_quality	tissue	compartment	dataset_id
+GSM9102249	GSM9102249_s61_filtered_feature_bc_matrix.h5	ua014	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102250	GSM9102250_s74_filtered_feature_bc_matrix.h5	ua45	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102251	GSM9102251_s80_filtered_feature_bc_matrix.h5	copd1	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102252	GSM9102252_s1_filtered_feature_bc_matrix.h5	copd2	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102253	GSM9102253_s10_filtered_feature_bc_matrix.h5	copd6	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102254	GSM9102254_s11_filtered_feature_bc_matrix.h5	copd10	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102255	GSM9102255_s2_filtered_feature_bc_matrix.h5	copd8	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102256	GSM9102256_s23_filtered_feature_bc_matrix.h5	copd5	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102257	GSM9102257_s3_filtered_feature_bc_matrix.h5	copd3	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102258	GSM9102258_s76_filtered_feature_bc_matrix.h5	copd2	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102259	GSM9102259_s77_filtered_feature_bc_matrix.h5	copd4	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102260	GSM9102260_s78_filtered_feature_bc_matrix.h5	copd6	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102261	GSM9102261_s79_filtered_feature_bc_matrix.h5	copd8	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102262	GSM9102262_s81_filtered_feature_bc_matrix.h5	copd7	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102263	GSM9102263_s9_filtered_feature_bc_matrix.h5	copd4	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102264	GSM9102264_s93_filtered_feature_bc_matrix.h5	copd10	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102265	GSM9102265_s12_filtered_feature_bc_matrix.h5	dnaz1	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102266	GSM9102266_s13_filtered_feature_bc_matrix.h5	dnaz4	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102267	GSM9102267_s14_filtered_feature_bc_matrix.h5	dnaz6	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102268	GSM9102268_s15_filtered_feature_bc_matrix.h5	dnaz7	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102269	GSM9102269_s16_filtered_feature_bc_matrix.h5	dnaz2	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102270	GSM9102270_s17_filtered_feature_bc_matrix.h5	dnaz4	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102272	GSM9102272_s19_filtered_feature_bc_matrix.h5	dnaz6	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102273	GSM9102273_s20_filtered_feature_bc_matrix.h5	dnaz7	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102274	GSM9102274_s21_filtered_feature_bc_matrix.h5	dnaz1	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102275	GSM9102275_s22_filtered_feature_bc_matrix.h5	dnaz4	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102276	GSM9102276_s50_filtered_feature_bc_matrix.h5	ua69	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102277	GSM9102277_s53_filtered_feature_bc_matrix.h5	ua74	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102278	GSM9102278_s6_filtered_feature_bc_matrix.h5	ua43	current_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102279	GSM9102279_s63_filtered_feature_bc_matrix.h5	ua61	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102280	GSM9102280_s64_filtered_feature_bc_matrix.h5	ua66	current_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102281	GSM9102281_s65_filtered_feature_bc_matrix.h5	ua65	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102282	GSM9102282_s68_filtered_feature_bc_matrix.h5	ua60	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102283	GSM9102283_s69_filtered_feature_bc_matrix.h5	ua16	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102284	GSM9102284_s70_filtered_feature_bc_matrix.h5	ua35	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102285	GSM9102285_s71_filtered_feature_bc_matrix.h5	ua39	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102286	GSM9102286_s72_filtered_feature_bc_matrix.h5	ua56	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102287	GSM9102287_s75_filtered_feature_bc_matrix.h5	ua42	current_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102288	GSM9102288_s82_filtered_feature_bc_matrix.h5	ua27	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102289	GSM9102289_s84_filtered_feature_bc_matrix.h5	ua30	never_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102290	GSM9102290_s85_filtered_feature_bc_matrix.h5	ua32	current_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102291	GSM9102291_s87_filtered_feature_bc_matrix.h5	ua36	current_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102292	GSM9102292_s89_filtered_feature_bc_matrix.h5	ua51	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102293	GSM9102293_s91_filtered_feature_bc_matrix.h5	ua59	former_smoker	lung_parenchyma	parenchyma	Zhang2025
+GSM9102294	GSM9102294_s5_filtered_feature_bc_matrix.h5	ua41	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102295	GSM9102295_s51_filtered_feature_bc_matrix.h5	ua70	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102296	GSM9102296_s66_filtered_feature_bc_matrix.h5	ua64	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102297	GSM9102297_s7_filtered_feature_bc_matrix.h5	ua44	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102298	GSM9102298_s73_filtered_feature_bc_matrix.h5	ua58	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102299	GSM9102299_s92_filtered_feature_bc_matrix.h5	ua46	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102300	GSM9102300_s95_filtered_feature_bc_matrix.h5	ua37	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102301	GSM9102301_s49_filtered_feature_bc_matrix.h5	ua72	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102302	GSM9102302_s52_filtered_feature_bc_matrix.h5	ua73	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102303	GSM9102303_s55_filtered_feature_bc_matrix.h5	ua96	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102305	GSM9102305_s60_filtered_feature_bc_matrix.h5	ua95	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102306	GSM9102306_s88_filtered_feature_bc_matrix.h5	ua50	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102307	GSM9102307_s4_filtered_feature_bc_matrix.h5	ua38	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102308	GSM9102308_s56_filtered_feature_bc_matrix.h5	ua90	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102309	GSM9102309_s57_filtered_feature_bc_matrix.h5	ua94	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102310	GSM9102310_s58_filtered_feature_bc_matrix.h5	ua100	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102311	GSM9102311_s62_filtered_feature_bc_matrix.h5	ua5	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102312	GSM9102312_s8_filtered_feature_bc_matrix.h5	ua48	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102313	GSM9102313_s83_filtered_feature_bc_matrix.h5	ua28	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102314	GSM9102314_s90_filtered_feature_bc_matrix.h5	ua53	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102315	GSM9102315_s94_filtered_feature_bc_matrix.h5	ua26	NA	lung_parenchyma	parenchyma	Zhang2025
+GSM9102271		dnaz5	never_smoker	lung_parenchyma	parenchyma	Zhang2025

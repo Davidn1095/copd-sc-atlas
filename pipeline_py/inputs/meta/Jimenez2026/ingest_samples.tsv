@@ -1,0 +1,12 @@
+# Jimenez-Gracia 2026 (GSE248688, respiratory arm, SubSeries GSE248695; Nat Med 2026, PMID 41526507). One row per library: 4
+# libraries, each an 8-donor multiplexed pool of 6 disease + 2 healthy donors (12 asthma, 12 COPD, 8 healthy). GEO carries no
+# per-cell donor assignment and the COPD libraries' 12 CMO capture rows are all zero, so donors come from the authors' per-cell
+# assignment on Zenodo 10.5281/zenodo.14851902 (meta/percell_donor_map.tsv); cells without an assignment are dropped. Healthy
+# donors are matched to the arm they were pooled with (meta/ingest_donors.tsv).
+# drop: yes for the two asthma pools (GSM7918844, GSM7918845), which are not analysed.
+# Read by pipeline_py/00_inputs.py (row Jimenez2026 of pipeline_py/inputs/ingest_cohorts.tsv). Key (first column): the library. Joined onto the cells by the columns that pipeline_py/inputs/ingest_cohorts.tsv names; values are text (NA = missing).
+gsm	hash	lib	multiplex	tissue	compartment	donor_assignment	control_source	dataset_id	drop
+GSM7918844	ydel7jem_7vfzbxy2	ASTHMA_P1	genotype	blood	blood	authors' per-cell assignment, Zenodo 10.5281/zenodo.14851902 (post-QC)	arm-matched healthy donors pooled in the SAME libraries as the cases	Jimenez2026	yes
+GSM7918845	kccuxr4e_pitw68dw	ASTHMA_P2	genotype	blood	blood	authors' per-cell assignment, Zenodo 10.5281/zenodo.14851902 (post-QC)	arm-matched healthy donors pooled in the SAME libraries as the cases	Jimenez2026	yes
+GSM7918846	mf25ll5r_cj55ewzz	COPD_P1	CellPlex_CMO	blood	blood	authors' per-cell assignment, Zenodo 10.5281/zenodo.14851902 (post-QC)	arm-matched healthy donors pooled in the SAME libraries as the cases	Jimenez2026	no
+GSM7918847	bq82lbgc_ocghqebd	COPD_P2	CellPlex_CMO	blood	blood	authors' per-cell assignment, Zenodo 10.5281/zenodo.14851902 (post-QC)	arm-matched healthy donors pooled in the SAME libraries as the cases	Jimenez2026	no

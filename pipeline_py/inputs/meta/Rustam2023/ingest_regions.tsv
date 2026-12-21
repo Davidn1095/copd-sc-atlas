@@ -1,0 +1,6 @@
+# Rustam 2023 airway regions: the deposit's tissue_free_text -> tissue (proximal | pre_terminal | terminal). An unmapped value
+# stops the reading. Read by pipeline_py/00_inputs.py (row Rustam2023 of pipeline_py/inputs/ingest_cohorts.tsv).
+tissue_free_text	tissue
+proximal airways	proximal
+distal pre-terminal airways	pre_terminal
+terminal bronchoalveolar	terminal

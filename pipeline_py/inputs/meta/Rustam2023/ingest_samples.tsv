@@ -1,0 +1,27 @@
+# Rustam 2023 (Am J Respir Crit Care Med 2023): the CELLxGENE distal-airways h5ad, already filtered, cell-called and annotated
+# by the authors (115,788 cells); adata.raw.X holds the raw UMI counts. One row per donor (CELLxGENE donor_id, N1-N12 / C1-C5).
+# condition: the deposit's disease per donor (normal -> healthy, chronic obstructive pulmonary disease -> copd).
+# procurement, from the bioRxiv preprint 2022.03.16.484543 (Supplementary Methods, Table S1): controls N1-N12 organ_donor (donor
+# lungs unused for transplant, no prior chronic lung disease; N2 12 y and N12 11 y are children), COPD C1-C3 organ_donor (lung
+# donors with documented COPD), C4-C5 explant (transplantation for very severe COPD, GOLD IV; C4 also alpha-1 antitrypsin
+# deficiency). The contrast keeps the pre-terminal region only and excludes controls N1, N2 and N11, whose libraries are 10x 3' v2
+# while every COPD library is v3.
+# Read by pipeline_py/00_inputs.py (row Rustam2023 of pipeline_py/inputs/ingest_cohorts.tsv). Key (first column): the per-cell donor_id. Joined onto the cells by the columns that pipeline_py/inputs/ingest_cohorts.tsv names; values are text (NA = missing).
+donor_id	condition	procurement	disease_cohort	dataset_id
+N1	healthy	organ_donor	COPD	Rustam2023
+N2	healthy	organ_donor	COPD	Rustam2023
+N3	healthy	organ_donor	COPD	Rustam2023
+N4	healthy	organ_donor	COPD	Rustam2023
+N5	healthy	organ_donor	COPD	Rustam2023
+N6	healthy	organ_donor	COPD	Rustam2023
+N7	healthy	organ_donor	COPD	Rustam2023
+N8	healthy	organ_donor	COPD	Rustam2023
+N9	healthy	organ_donor	COPD	Rustam2023
+N10	healthy	organ_donor	COPD	Rustam2023
+N11	healthy	organ_donor	COPD	Rustam2023
+N12	healthy	organ_donor	COPD	Rustam2023
+C1	copd	organ_donor	COPD	Rustam2023
+C2	copd	organ_donor	COPD	Rustam2023
+C3	copd	organ_donor	COPD	Rustam2023
+C4	copd	explant	COPD	Rustam2023
+C5	copd	explant	COPD	Rustam2023

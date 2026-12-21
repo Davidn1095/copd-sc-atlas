@@ -5,10 +5,6 @@
   --gap: 20px;
   --font: 13px;
   --umap-home: 400px;
-  --home-gap: 48px;
-  --de-left: 740px;      /* the table's widest content needs 739 px */
-  --umap-de: 252px;      /* (1280 - 740 - 20 - 16) / 2 */
-  --de-gap: 16px;
   --preview-h: 170px;
   --cell-pad-x: 4px;
   --group-gap: 6px;       /* extra space before each comparison group in a table */
@@ -36,8 +32,6 @@ h1 { font-size: 18px; margin: 0 0 8px; }
 h2 { font-size: 14px; margin: 14px 0 6px; }
 h3 { font-size: 13px; margin: 0; }
 p { margin: 4px 0 8px; }
-.lead { font-size: 14px; }
-.muted { color: #9a9a9a; }
 .err { color: #b00; }
 .empty { color: var(--muted); padding: 8px 0; }
 
@@ -46,18 +40,11 @@ p { margin: 4px 0 8px; }
 
 /* home: top block in two columns, then one card per section */
 main.home { padding-top: 0; }
-.hometop { display: grid; grid-template-columns: minmax(0, 1fr) var(--umap-home); gap: var(--home-gap); padding-top: 34px; align-items: start; }
 .hometitle { font-size: 24px; font-weight: bold; line-height: 1.25; max-width: 640px; margin: 0 0 18px; }
-.homesearch .searchbox { display: flex; width: 100%; max-width: 520px; gap: 8px; }
-.homesearch .searchbox input { flex: 1; min-width: 0; height: 40px; font-size: 15px; padding: 0 12px; }
-.homesearch .searchbox button { height: 40px; padding: 0 18px; font-size: 15px; background: #000; color: #fff; border: 1px solid #000; }
-.homesearch .searchbox button:hover { background: #333; }
-.homesearch .suggest { min-width: 100%; }
 .figures { display: flex; flex-wrap: wrap; gap: 12px 44px; margin: 22px 0 20px; }
 .figure .num { font-size: 26px; font-weight: 600; line-height: 1.15; }
 .figure .lab { font-size: 12px; color: var(--muted); }
 canvas.umap.home { width: var(--umap-home); height: var(--umap-home); max-width: 100%; border: 1px solid var(--line); margin-left: auto; }
-.umapblock .legendbox { margin-left: auto; } /* under the UMAP and as wide as it: the script sizes both to the datasets table */
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 28px; }
 .card { display: block; border: 1px solid var(--line); text-decoration: none; color: inherit; }
 .card:hover { border-color: #999; }
@@ -68,20 +55,16 @@ canvas.previewumap { width: 154px; height: 154px; display: block; }
 .cardname { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px; font-size: 14px; font-weight: 600; }
 
 /* differential expression: left the controls, table and key; right the gene: two UMAPs, the legend and the dot plot */
-.degrid { display: grid; grid-template-columns: var(--de-left) minmax(0, 1fr); gap: var(--gap); align-items: start; }
 .detable .tablewrap { max-width: 100%; }
 .genecol > h2:first-child { margin: 0 0 6px; }
-.genecol .pair { display: grid; grid-template-columns: var(--umap-de) var(--umap-de); gap: var(--de-gap); }
 /* each UMAP carries its own key under it, no wider than the map: the scale under the expression UMAP, the legend under
    the coloured UMAP (dot and name, wrapping into as many lines as needed) */
-.umapcell .legendbox, .umapblock .legendbox { max-width: 100%; }
+.umapcell .legendbox { max-width: 100%; }
 .legendbox .legend { gap: 1px 10px; line-height: 1.2; }
 .umapcell .gradient .bar { width: 100px; }
-.filtergroup { flex-wrap: wrap; width: fit-content; max-width: 100%; border: 1px solid var(--line); border-radius: 4px; padding: 5px 10px; }
 .tablekey { margin-top: 6px; }
 .tablekey .swatch { display: inline-block; width: 14px; height: 10px; margin-right: 5px; vertical-align: -1px; border: 1px solid #ccc; }
 .tablekey .swatch.up { background: var(--up); } .tablekey .swatch.down { background: var(--down); }
-.tablekey .swatch.hsle { background: var(--hsle); } .tablekey .swatch.hsjd { background: var(--hsjd); }
 .cols.pathways { grid-template-columns: auto minmax(0, 1fr); }
 .cols.composition { grid-template-columns: minmax(0, 1fr) auto; }
 /* the composition table is as tall as the plot (the script sets the height); its rows scroll under the fixed header rows */
@@ -124,11 +107,8 @@ th.group { text-align: center; border-bottom: 1px solid #777; cursor: default; p
 th.group.blank { border-bottom-color: transparent; }
 /* comparison groups: a thin vertical line before each group and more space between groups than inside them */
 th.gs, td.gs { border-left: 1px solid #bbb; padding-left: calc(var(--cell-pad-x) + var(--group-gap)); }
-th.classcol, td.classcol { min-width: calc(87px + 2 * var(--cell-pad-x)); } /* the width of "Same direction" at 13 px */
 td.l, th.l { text-align: left; }
 td.up { background: var(--up); } td.down { background: var(--down); }
-td.hsle { background: var(--hsle); } td.hsjd { background: var(--hsjd); } /* SLE vs SjD: tints of the disease colours, set by the script */
-td.deg { font-weight: bold; }
 tr.click { cursor: pointer; } tr.click:hover td { background-color: #f3f3f3; }
 /* rows of the gene shown in the right column: a 2 px black frame around the row, drawn inside the cells (inset shadows:
    no change of layout, background or shading) */
@@ -139,18 +119,15 @@ tr.click:focus { outline: 1px dotted #000; }
 
 /* narrower windows: blocks stack, nothing is cut and no page scrolls sideways */
 @media (max-width: 1100px) {
-  .hometop, .cols.pathways, .cols.composition { grid-template-columns: minmax(0, 1fr); }
-  .degrid { grid-template-columns: minmax(0, 1fr); }
+  .cols.pathways, .cols.composition { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 760px) {
-  .cards, .genecol .pair { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: minmax(0, 1fr); }
   .figures { gap: 12px 28px; }
 }
 
 /* ---- additions for the COPD explorer ---- */
 /* the up and down tints are set by app.js from the figures' colours */
-.homesearch { margin-bottom: 4px; }
-.panelhead .sels { display: flex; gap: 8px; align-items: center; }
 .picker { display: inline-flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
 /* gene sets: the right column scrolls sideways when its heatmap is wider than the column */
 .genecol.heat { overflow-x: auto; }
@@ -277,19 +254,8 @@ canvas.umap.homeumap { width: 420px; height: 420px; }
 .cols.composition .tablewrap { scrollbar-gutter: auto; }   /* no room kept for a scrollbar the table does not need */
 /* pathway enrichment: the table on the left, the heatmap on the right, never above its natural width */
 .cols.pathways { display: flex; flex-wrap: nowrap; gap: 24px; align-items: flex-start; margin-top: 0; }
-.cols.pathways > .pleft, .cols.pathways > .pright { flex: 1 1 0; min-width: 0; }
-.pleft .optblock { display: block; margin-top: 0; }
-.pleft .optrow, .pleft .optrow .picker { flex-wrap: wrap; white-space: normal; }
-.pleft .ptab { margin-top: 4px; }
-.pleft .ptab .tablewrap { max-width: 100%; overflow: auto; scrollbar-gutter: stable; }
-.pleft .ptab table { font-size: 12px; }
-.pleft .ptab th, .pleft .ptab td { padding-left: 3px; padding-right: 3px; }
-.pright .heat { max-width: 100%; }
-.pright .heat svg.plot { width: 100%; max-width: 100%; height: auto; overflow: visible; }
-.pright .heat svg.phkeys { width: auto; max-width: 100%; }
-.pright .panelheat .phgrid { grid-template-columns: minmax(0, 1fr); }
 h3.heattitle { font-size: 13px; margin: 0 0 6px; }
-@media (max-width: 1100px) { .cols.pathways { flex-wrap: wrap; } .cols.pathways > .pleft, .cols.pathways > .pright { flex: 1 1 100%; } }
+@media (max-width: 1100px) { .cols.pathways { flex-wrap: wrap; } }
 /* pathway enrichment: the options in two rows across the page, then the table (left, the width left, scrolling sideways) and
    the heatmap (right, the width it needs at its natural size; js/app.js sets it), tops level; the gene set's name centred over
    the heatmap */

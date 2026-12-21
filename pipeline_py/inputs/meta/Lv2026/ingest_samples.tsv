@@ -1,0 +1,24 @@
+# Lv 2026 (GSE279570; doi 10.1165/rcmb.2025-0134OC). One sample per donor, from the SOFT record: control 7 (CTL01-07), COPD 11
+# (COPD01-11); the group exists only in the sample titles, split at FEV1/FVC 70% (extract protocol). Per-arm smoking is not in the
+# deposit (not_reported). Microwell-seq, not 10x droplet: 10x-style triplets with a symbol-only features file (23,584 genes).
+# Procurement: one surgical pool for both arms (lung cancer and pulmonary nodules, tissue farthest from the lesion).
+# Read by pipeline_py/00_inputs.py (row Lv2026 of pipeline_py/inputs/ingest_cohorts.tsv). Key (first column): the library. Joined onto the cells by the columns that pipeline_py/inputs/ingest_cohorts.tsv names; values are text (NA = missing).
+gsm	stem	condition	donor_id	control_quality	tissue	compartment	technology	procurement	control_source	dataset_id
+GSM8576142	CTL_1	healthy	CTL_1	not_reported	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576143	CTL_2	healthy	CTL_2	not_reported	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576144	CTL_3	healthy	CTL_3	not_reported	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576145	CTL_4	healthy	CTL_4	not_reported	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576146	CTL_5	healthy	CTL_5	not_reported	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576147	CTL_6	healthy	CTL_6	not_reported	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576148	CTL_7	healthy	CTL_7	not_reported	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576149	COPD_1	copd	COPD_1	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576150	COPD_2	copd	COPD_2	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576151	COPD_3	copd	COPD_3	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576152	COPD_4	copd	COPD_4	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576153	COPD_5	copd	COPD_5	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576154	COPD_6	copd	COPD_6	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576155	COPD_7	copd	COPD_7	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576156	COPD_8	copd	COPD_8	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576157	COPD_9	copd	COPD_9	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576158	COPD_10	copd	COPD_10	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026
+GSM8576159	COPD_11	copd	COPD_11	NA	lung_parenchyma	parenchyma	Microwell-seq (NOT droplet)	lesion_resection	non-obstructed patients (FEV1/FVC >= 70%) from the same lung-cancer/nodule resection pool as the cases	Lv2026

@@ -1,8 +1,8 @@
-# Cohorts of the pipeline: the 14 COPD rows of results/analysis_set.tsv. tissue: the integration group (parenchyma, blood,
+# Cohorts of the pipeline: the 14 COPD rows of pipeline_py/inputs/analysis_set.tsv. tissue: the integration group (parenchyma, blood,
 # distal_airway, bal). doublets: single = one donor per library (DecontX and scDblFinder per library); pooled_cleared = a library
 # pooling several donors whose cross-donor doublets were removed by demultiplexing (DecontX per library, scDblFinder at the
 # within-donor rate); removed_by_authors = no DecontX or scDblFinder (supported by step 01, used by no cohort). 00_inputs.py stops if
-# a 'single' library holds more than one donor. accession: the cohort's repository accession, as in data/curated/cohorts.tsv.
+# a 'single' library holds more than one donor. accession: the cohort's repository accession, as in pipeline_py/inputs/review/cohorts.tsv.
 dataset	accession	tissue	doublets	label
 Zhang2025	GEO GSE302339	parenchyma	single	Zhang2025
 Adams2020	GEO GSE136831	parenchyma	single	Adams2020

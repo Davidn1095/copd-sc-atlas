@@ -1,4 +1,4 @@
-# Load test of the image's Python: version, the packages of scripts/ and pipeline_py/ at their pinned versions, a CellMapper
+# Load test of the image's Python: version, the packages of pipeline_py/ and explorer/ at their pinned versions, a CellMapper
 # label transfer on a toy embedding, and no user site on the path.
 import site, sys
 assert sys.version_info[:2] == (3, 12), sys.version

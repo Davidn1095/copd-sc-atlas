@@ -9,8 +9,8 @@
   reference/genes.tsv                   GRCh38-2024-A genes: gene_id, gene_name (the name every step uses), ref_name (the
                                         reference's), name_source, chrom, start, end (read by steps 01 and 02)
 One table-driven reader covers every format (10x, 10x_h5, dense, mtx, aggr, bd_mex, h5ad, seurat_rds). Its inputs are
-scripts/reference/ingest_cohorts.tsv (how to read each deposit; its header documents every column) and each cohort's
-meta/ingest_*.tsv (libraries, donors, conditions, joins, drop rows).
+pipeline_py/inputs/ingest_cohorts.tsv (how to read each deposit; its header documents every column) and each cohort's
+tables in pipeline_py/inputs/meta/ (libraries, donors, conditions, joins, drop rows).
 - Raw droplets are the DecontX background wherever they exist (raw_h5): Cell Ranger's raw matrix, or BD's unfiltered
   matrix (format bd_mex). A 'single' library must hold one donor (checked here).
 - Each library keeps every reference gene its deposit has; the intersection is taken at step 02.
@@ -576,7 +576,7 @@ def read_cohort(row):  # read, joins and removals, meta.data and checks
 
 
 # ============================== cohort-level settings ==============================
-def contrast_rules(ds):  # EXCLUDE and TISSUE of the cohort's de_spec in results/analysis_set.tsv
+def contrast_rules(ds):  # EXCLUDE and TISSUE of the cohort's de_spec in pipeline_py/inputs/analysis_set.tsv
     a = pd.read_csv(ANALYSIS_SET, sep="\t", comment="#", dtype=str, keep_default_na=False)
     spec = a[(a.dataset == ds) & (a.disease == "COPD")].de_spec.iloc[0]
     o = dict(t.split("=", 1) for t in spec.split())
@@ -586,7 +586,7 @@ def contrast_rules(ds):  # EXCLUDE and TISSUE of the cohort's de_spec in results
 
 def select_cells(ds, obs):
     """Cells written by this step. Jimenez2026: only the COPD donors and the SEO controls. Rustam2023: only the
-    region of the cohort's contrast (TISSUE=pre_terminal in results/analysis_set.tsv), the cohort's distal airway.
+    region of the cohort's contrast (TISSUE=pre_terminal in pipeline_py/inputs/analysis_set.tsv), the cohort's distal airway.
     The donors of config.REMOVED_DONORS are not written."""
     keep = pd.Series(True, index=obs.index)
     if ds in REMOVED_DONORS:
@@ -620,7 +620,7 @@ if __name__ == "__main__":
     ds = sys.argv[1]
     cfg = read_tab(COHORT_TABLE).set_index("cohort")
     if ds not in cfg.index or ds not in set(DATASETS.dataset):
-        sys.exit(f"{ds}: not a cohort of pipeline_py/datasets.tsv and scripts/reference/ingest_cohorts.tsv")
+        sys.exit(f"{ds}: not a cohort of pipeline_py/datasets.tsv and pipeline_py/inputs/ingest_cohorts.tsv")
     row = cfg.loc[ds]
     row["cohort"] = ds
     mode = DATASETS.set_index("dataset").doublets[ds]

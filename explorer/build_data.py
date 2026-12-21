@@ -293,7 +293,7 @@ def part_names():
     """gene symbols for the genes GRCh38-2024-A names only by their Ensembl ID (its gene_name is the ID): the HGNC approved
     symbol of that ID (an ID held by one approved entry), unless the symbol names another
     2024-A gene; the page shows the symbol, the data keep the ID. Reads the gene lists of the expression and results parts."""
-    HG = pd.read_csv(REPO / "scripts" / "reference" / "hgnc_complete_set_2026-09-28.txt.gz", sep="\t", dtype=str, quoting=3, low_memory=False)
+    HG = pd.read_csv(REPO / "pipeline_py" / "reference" / "hgnc_complete_set_2026-09-28.txt.gz", sep="\t", dtype=str, quoting=3, low_memory=False)
     HG = HG[(HG.status == "Approved") & HG.ensembl_gene_id.notna()]
     HG = HG[~HG.ensembl_gene_id.duplicated(keep=False)]
     taken = set(pd.read_csv(REPO / "data" / "pipeline_py" / "reference" / "genes.tsv", sep="\t").gene_name)
@@ -314,8 +314,8 @@ def part_meta():
             "composition_columns": M["composition_columns"], "ramps": M["ramps"], "gene_sets": M["gene_sets"], "nes_lim": M["nes_lim"],
             "gene_symbols": json.loads((PARTS / "gene_symbols.json").read_text()),
             "examples": {"gene": EXAMPLE_GENE, "gene_set": json.loads((PARTS / "examples.json").read_text())["gene_set"]}}
-    # cohort table of the home page: data/curated/cohorts.tsv and the atlas counts of the expression part
-    CO = pd.read_csv(REPO / "data" / "curated" / "cohorts.tsv", sep="\t", comment="#", dtype=str, keep_default_na=False).set_index("cohort")
+    # cohort table of the home page: pipeline_py/inputs/review/cohorts.tsv and the atlas counts of the expression part
+    CO = pd.read_csv(REPO / "pipeline_py" / "inputs" / "review" / "cohorts.tsv", sep="\t", comment="#", dtype=str, keep_default_na=False).set_index("cohort")
     CR = pd.DataFrame([r for t in TISSUES for r in rec[t]["cohort_rows"]])
     order = [c for c in M["cohort_order"] if c in set(CR.cohort)]
     tl = dict(zip(M["tissues"]["tissue"], M["tissues"]["label"]))

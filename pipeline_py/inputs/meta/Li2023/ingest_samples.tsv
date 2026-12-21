@@ -1,0 +1,17 @@
+# Li 2023 (GSE227691; Front Immunol 2023, PMC10196003): lung tissue from non-COPD smokers, mild COPD and moderate COPD. One row
+# per sample (= donor), from the SOFT record: control 4 (smokers without COPD), COPD 8 (4 mild + 4 moderate; copd_severity).
+# Procurement: lung-cancer resection at the maximum distance from the tumour, both arms, cancer stage matched.
+# Read by pipeline_py/00_inputs.py (row Li2023 of pipeline_py/inputs/ingest_cohorts.tsv). Key (first column): the library. Joined onto the cells by the columns that pipeline_py/inputs/ingest_cohorts.tsv names; values are text (NA = missing).
+gsm	stem	group	condition	copd_severity	donor_id	control_quality	tissue	compartment	procurement	control_source	dataset_id
+GSM7105661	2018jz60	no COPD	healthy	NA	2018jz60	smoker	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105662	2018jz47	no COPD	healthy	NA	2018jz47	smoker	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105663	2018jz36	no COPD	healthy	NA	2018jz36	smoker	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105664	C4	no COPD	healthy	NA	C4	smoker	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105665	2018jz13	mild COPD	copd	mild	2018jz13	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105666	2018jz15	mild COPD	copd	mild	2018jz15	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105667	2018jz61	mild COPD	copd	mild	2018jz61	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105668	2018jz63	mild COPD	copd	mild	2018jz63	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105669	2018jz14	moderate COPD	copd	moderate	2018jz14	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105670	A4-SI-GA-A4-01	moderate COPD	copd	moderate	A4-SI-GA-A4-01	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105671	2018jz39	moderate COPD	copd	moderate	2018jz39	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023
+GSM7105672	2018jz62	moderate COPD	copd	moderate	2018jz62	NA	lung_parenchyma	parenchyma	cancer_resection	smokers without COPD; lung-cancer resection, maximum distance from the tumour (both arms)	Li2023

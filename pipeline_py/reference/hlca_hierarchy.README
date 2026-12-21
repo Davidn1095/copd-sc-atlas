@@ -1,0 +1,9 @@
+hlca_hierarchy.tsv: the cell-type hierarchy of the Human Lung Cell Atlas core (ann_finest_level and levels 1 to 5; a missing
+level is the string "None"), exported from the obs table of hlca_core.h5ad.
+
+Source: hlca_core.h5ad, CELLxGENE collection 6f6d381a-7701-4781-935c-db10d30de293, dataset 066943a2-fdac-4b29-b348-40cede398e4e,
+  version 688185ad-11c2-4172-a53a-f4f1f4076860
+  https://datasets.cellxgene.cziscience.com/688185ad-11c2-4172-a53a-f4f1f4076860.h5ad (5,873,612,847 bytes, MD5
+  3d9352bec0733c42ef0ad53b125faba8)
+Paper: Sikkema et al. 2023, Nature Medicine 29:1563-1577, doi:10.1038/s41591-023-02327-2
+Used by: steps 03, 05 and 10 through lib/config.py, and the figures through their label helper.
